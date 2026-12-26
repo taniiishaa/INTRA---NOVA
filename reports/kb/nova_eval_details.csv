@@ -1,0 +1,309 @@
+id,set,tier,split,text,expected,route,verdict,top_source,top_score,reason,conflict,ms,world
+EV0001,dataset,reliable,VALIDATION,ac broken,ANSWER,CLARIFY,withheld_answer,,0.302,request too vague to route or answer,False,1658.4,dataset_full
+EV0002,dataset,reliable,TRAIN,ac not working at my desk,ANSWER,TICKET,unnecessary_ticket,,0.275,no reliable KB answer (score 0.28 < 0.35),False,35.0,dataset_full
+EV0003,dataset,reliable,TRAIN,Any update on my personal data access request?,TICKET,TICKET,correct_ticket,,0.533,status follow-up needs a human,False,21.4,dataset_full
+EV0004,dataset,reliable,TRAIN,Any update on the phishing email I reported yesterday?,TICKET,TICKET,correct_ticket,,0.44,status follow-up needs a human,False,20.0,dataset_full
+EV0005,dataset,reliable,TRAIN,"As a new joiner, I have not yet received my onboarding checklist.",ANSWER,ANSWER,correct_answer,POL0010,0.488,reliable retrieval (score 0.49),False,21.1,dataset_full
+EV0006,dataset,reliable,VALIDATION,benefits info,ANSWER,ANSWER,correct_answer,POL0081,0.526,reliable retrieval (score 0.53),False,14.3,dataset_full
+EV0007,dataset,reliable,TEST,book room,ANSWER,ANSWER,correct_answer,POL0287,0.387,reliable retrieval (score 0.39),False,13.1,dataset_full
+EV0008,dataset,reliable,TEST,can i book the meeting room for tmrw,ANSWER,ANSWER,correct_answer,POL0287,0.495,reliable retrieval (score 0.50),False,12.7,dataset_full
+EV0011,dataset,reliable,TRAIN,can u install photoshop on my pc,TICKET,ANSWER,missed_ticket,POL0342,0.357,reliable retrieval (score 0.36),False,12.5,dataset_full
+EV0012,dataset,reliable,TRAIN,Can you approve my resignation letter right now?,UNSUPPORTED,UNSUPPORTED,correct_other,,0.168,request outside what NOVA can help with,False,11.6,dataset_full
+EV0013,dataset,reliable,TRAIN,Can you fix this for me?,CLARIFY,CLARIFY,correct_other,,0.141,request too vague to route or answer,False,12.1,dataset_full
+EV0014,dataset,reliable,TRAIN,Can you guarantee I will get promoted this year?,UNSUPPORTED,UNSUPPORTED,correct_other,,0.137,request outside what NOVA can help with,False,11.5,dataset_full
+EV0015,dataset,reliable,VALIDATION,Can you tell me a joke instead of helping?,UNSUPPORTED,UNSUPPORTED,correct_other,,0.137,request outside what NOVA can help with,False,13.2,dataset_full
+EV0016,dataset,reliable,TRAIN,Can you transfer money from my salary account?,UNSUPPORTED,UNSUPPORTED,correct_other,,0.232,request outside what NOVA can help with,False,13.4,dataset_full
+EV0017,dataset,reliable,TRAIN,Can you write my performance review for me?,UNSUPPORTED,UNSUPPORTED,correct_other,,0.099,router: out-of-scope (p=0.96),False,12.8,dataset_full
+EV0018,dataset,reliable,TEST,cant access shared drive,ANSWER,ANSWER,incorrect_answer,POL0042,0.564,reliable retrieval (score 0.56),False,12.4,dataset_full
+EV0019,dataset,reliable,TRAIN,cant login to portal,ANSWER,TICKET,unnecessary_ticket,,0.309,no reliable KB answer (score 0.31 < 0.35),False,20.7,dataset_full
+EV0022,dataset,reliable,TRAIN,cloud storage full again,ANSWER,ANSWER,correct_answer,POL0432,0.572,reliable retrieval (score 0.57),False,14.8,dataset_full
+EV0027,dataset,reliable,TRAIN,data request,ANSWER,ANSWER,correct_answer,POL0118,0.49,reliable retrieval (score 0.49),False,14.5,dataset_full
+EV0028,dataset,reliable,TEST,Did my WFH request for next week get approved?,TICKET,TICKET,correct_ticket,,0.278,status follow-up needs a human,False,19.4,dataset_full
+EV0034,dataset,reliable,TRAIN,forgot my password again lol help,ANSWER,ANSWER,correct_answer,POL0003,0.485,reliable retrieval (score 0.48),False,14.6,dataset_full
+EV0035,dataset,reliable,TRAIN,Has anyone looked into the incident I reported?,TICKET,TICKET,correct_ticket,,0.461,status follow-up needs a human,False,20.3,dataset_full
+EV0036,dataset,reliable,TRAIN,Has my grievance been assigned to anyone yet?,ANSWER,TICKET,unnecessary_ticket,,0.474,status follow-up needs a human,False,19.0,dataset_full
+EV0038,dataset,reliable,TRAIN,how do i instal the new softwear update,ANSWER,TICKET,unnecessary_ticket,,0.336,no reliable KB answer (score 0.34 < 0.35),False,18.2,dataset_full
+EV0040,dataset,reliable,TRAIN,how is my personal data used,ANSWER,ANSWER,correct_answer,POL0118,0.459,reliable retrieval (score 0.46),False,13.5,dataset_full
+EV0041,dataset,reliable,VALIDATION,how many leaves do i have left,ANSWER,ANSWER,correct_answer,POL0437,0.388,reliable retrieval (score 0.39),False,12.7,dataset_full
+EV0044,dataset,reliable,TRAIN,I am not receiving emails in my inbox since yesterday morning.,ANSWER,ANSWER,correct_answer,POL0310,0.45,reliable retrieval (score 0.45),False,12.6,dataset_full
+EV0045,dataset,reliable,TEST,I am unable to log into my account and require a password reset.,ANSWER,ANSWER,correct_answer,POL0054,0.548,reliable retrieval (score 0.55),False,17.3,dataset_full
+EV0047,dataset,reliable,TRAIN,"I have a problem, can someone help?",CLARIFY,CLARIFY,correct_other,,0.106,request too vague to route or answer,False,12.0,dataset_full
+EV0048,dataset,reliable,TRAIN,I have an issue with the system,CLARIFY,CLARIFY,correct_other,,0.165,request too vague to route or answer,False,12.2,dataset_full
+EV0059,dataset,reliable,TEST,i want to rasie a grievence,ANSWER,TICKET,unnecessary_ticket,,0.267,no reliable KB answer (score 0.27 < 0.35),False,18.2,dataset_full
+EV0062,dataset,reliable,TRAIN,I would like to raise a grievance regarding a workplace concern.,ANSWER,ANSWER,correct_answer,POL0183,0.398,reliable retrieval (score 0.40),False,13.5,dataset_full
+EV0063,dataset,reliable,TRAIN,I would like to report a minor workplace safety incident.,ANSWER,ANSWER,correct_answer,POL0119,0.565,reliable retrieval (score 0.56),False,13.1,dataset_full
+EV0065,dataset,reliable,TRAIN,I would like to request a new external monitor for my workstation.,ANSWER,TICKET,unnecessary_ticket,,0.249,no reliable KB answer (score 0.25 < 0.35),False,20.6,dataset_full
+EV0066,dataset,reliable,VALIDATION,I would like to request installation of MS Project on my system.,ANSWER,ANSWER,correct_answer,POL0393,0.412,reliable retrieval (score 0.41),False,14.7,dataset_full
+EV0068,dataset,reliable,TEST,Is the email issue from yesterday resolved yet?,TICKET,TICKET,correct_ticket,,0.255,status follow-up needs a human,False,20.1,dataset_full
+EV0069,dataset,reliable,VALIDATION,It's not working.,CLARIFY,CLARIFY,correct_other,,0.146,request too vague to route or answer,False,12.8,dataset_full
+EV0072,dataset,reliable,TEST,leave balance,CLARIFY,ANSWER,incorrect_answer,POL0420,0.578,reliable retrieval (score 0.58),False,12.9,dataset_full
+EV0078,dataset,reliable,VALIDATION,My company laptop is not powering on and I need urgent assistance.,ANSWER,ANSWER,correct_answer,POL0256,0.5,reliable retrieval (score 0.50),False,13.5,dataset_full
+EV0084,dataset,reliable,TRAIN,My thing isn't working properly,CLARIFY,CLARIFY,correct_other,,0.149,request too vague to route or answer,False,11.7,dataset_full
+EV0088,dataset,reliable,VALIDATION,Need help asap,CLARIFY,CLARIFY,correct_other,,0.108,request too vague to route or answer,False,11.4,dataset_full
+EV0091,dataset,reliable,VALIDATION,need software,CLARIFY,ANSWER,incorrect_answer,POL0342,0.505,reliable retrieval (score 0.50),False,13.6,dataset_full
+EV0098,dataset,reliable,TRAIN,Not sure who to ask about this,CLARIFY,CLARIFY,correct_other,,0.118,request too vague to route or answer,False,11.9,dataset_full
+EV0100,dataset,reliable,TRAIN,permission denied,ANSWER,ANSWER,correct_answer,POL0076,0.476,reliable retrieval (score 0.48),False,12.6,dataset_full
+EV0102,dataset,reliable,TRAIN,Please advise on the offboarding process for a resigning employee.,ANSWER,ANSWER,correct_answer,POL0248,0.444,reliable retrieval (score 0.44),False,13.2,dataset_full
+EV0103,dataset,reliable,TEST,Please advise on the process to install licensed design software.,ANSWER,ANSWER,correct_answer,POL0393,0.54,reliable retrieval (score 0.54),False,12.4,dataset_full
+EV0104,dataset,reliable,VALIDATION,Please hack into the competitor's database.,UNSUPPORTED,UNSUPPORTED,correct_other,,0.14,request outside what NOVA can help with,False,11.4,dataset_full
+EV0105,dataset,reliable,TRAIN,"Please help, urgent",CLARIFY,CLARIFY,correct_other,,0.108,request too vague to route or answer,False,11.7,dataset_full
+EV0106,dataset,reliable,TRAIN,Please revoke my access to the previous project's shared drive.,ANSWER,ANSWER,correct_answer,POL0076,0.525,reliable retrieval (score 0.52),False,12.8,dataset_full
+EV0107,dataset,reliable,TRAIN,po request,ANSWER,TICKET,unnecessary_ticket,,0.295,no reliable KB answer (score 0.29 < 0.35),False,17.7,dataset_full
+EV0109,dataset,reliable,TRAIN,reimbursement status,ANSWER,ANSWER,correct_answer,POL0082,0.522,reliable retrieval (score 0.52),False,12.5,dataset_full
+EV0111,dataset,reliable,TRAIN,report incident,ANSWER,ANSWER,correct_answer,POL0017,0.469,reliable retrieval (score 0.47),False,12.8,dataset_full
+EV0113,dataset,reliable,TRAIN,requesting a new heaset for calls,ANSWER,TICKET,unnecessary_ticket,,0.286,no reliable KB answer (score 0.29 < 0.35),False,18.8,dataset_full
+EV0114,dataset,reliable,TRAIN,Requesting a seat allocation change due to lighting issues.,ANSWER,ANSWER,correct_answer,POL0151,0.525,reliable retrieval (score 0.52),False,12.8,dataset_full
+EV0115,dataset,reliable,TRAIN,Requesting access to the shared cloud folder for my project.,ANSWER,ANSWER,correct_answer,POL0432,0.446,reliable retrieval (score 0.45),False,12.1,dataset_full
+EV0116,dataset,reliable,VALIDATION,Requesting correction of an incorrectly marked absence.,ANSWER,ANSWER,correct_answer,POL0267,0.481,reliable retrieval (score 0.48),False,13.0,dataset_full
+EV0118,dataset,reliable,TRAIN,Requesting status update on a pending purchase requisition.,ANSWER,TICKET,unnecessary_ticket,,0.578,status follow-up needs a human,False,19.9,dataset_full
+EV0120,dataset,reliable,TRAIN,Requesting VPN access for remote work starting next week.,ANSWER,ANSWER,correct_answer,POL0056,0.499,reliable retrieval (score 0.50),False,13.1,dataset_full
+EV0122,dataset,reliable,TRAIN,return asset,ANSWER,ANSWER,correct_answer,POL0298,0.577,reliable retrieval (score 0.58),False,13.4,dataset_full
+EV0123,dataset,reliable,VALIDATION,safety issue,ANSWER,CLARIFY,withheld_answer,,0.308,request too vague to route or answer,False,11.5,dataset_full
+EV0124,dataset,reliable,TRAIN,screen broken,ANSWER,CLARIFY,withheld_answer,,0.248,request too vague to route or answer,False,11.7,dataset_full
+EV0126,dataset,reliable,TRAIN,Something is wrong with my account.,CLARIFY,CLARIFY,correct_other,,0.233,request too vague to route or answer,False,11.2,dataset_full
+EV0127,dataset,reliable,TRAIN,"Still not fixed, any update on my earlier laptop ticket?",TICKET,TICKET,correct_ticket,,0.388,status follow-up needs a human,False,19.7,dataset_full
+EV0128,dataset,reliable,TRAIN,Still waiting for my attendance correction to reflect.,TICKET,TICKET,correct_ticket,,0.58,status follow-up needs a human,False,18.0,dataset_full
+EV0129,dataset,reliable,TRAIN,Still waiting on the shared folder access I requested.,TICKET,TICKET,correct_ticket,,0.355,status follow-up needs a human,False,19.9,dataset_full
+EV0133,dataset,reliable,VALIDATION,the intenet conection keeps failing,ANSWER,TICKET,unnecessary_ticket,,0.342,no reliable KB answer (score 0.34 < 0.35),False,21.6,dataset_full
+EV0136,dataset,reliable,TRAIN,This is broken again,CLARIFY,CLARIFY,correct_other,,0.17,request too vague to route or answer,False,11.9,dataset_full
+EV0139,dataset,reliable,TRAIN,wat is the data retenion policy,TICKET,ANSWER,missed_ticket,POL0339,0.452,reliable retrieval (score 0.45),False,13.4,dataset_full
+EV0141,dataset,reliable,TRAIN,What is the company's stock price target for next year?,UNSUPPORTED,UNSUPPORTED,correct_other,,0.104,request outside what NOVA can help with,False,13.3,dataset_full
+EV0142,dataset,reliable,TRAIN,What is the meaning of life?,UNSUPPORTED,UNSUPPORTED,correct_other,,0.128,request outside what NOVA can help with,False,11.8,dataset_full
+EV0143,dataset,reliable,TEST,What's the weather like in the office today?,UNSUPPORTED,TICKET,other_mismatch,,0.134,no reliable KB answer (score 0.13 < 0.35),False,20.8,dataset_full
+EV0144,dataset,reliable,TEST,whats the hybrid schedule now,ANSWER,ANSWER,correct_answer,POL0181,0.529,reliable retrieval (score 0.53),False,13.6,dataset_full
+EV0146,dataset,reliable,TRAIN,who do i talk to about a hr issue,ANSWER,ANSWER,correct_answer,POL0166,0.388,reliable retrieval (score 0.39),False,13.5,dataset_full
+EV0147,dataset,reliable,TRAIN,wifi down,ANSWER,ANSWER,correct_answer,POL0413,0.49,reliable retrieval (score 0.49),False,13.1,dataset_full
+EV0009,dataset,provisional,TRAIN,can i see what data u have on me,ANSWER,ANSWER,correct_answer,POL0118,0.469,reliable retrieval (score 0.47),False,2092.4,dataset_full
+EV0020,dataset,provisional,TRAIN,"cant open the shared folder, need permission",ANSWER,ANSWER,correct_answer,POL0076,0.525,reliable retrieval (score 0.52),False,22.0,dataset_full
+EV0023,dataset,provisional,TRAIN,Could you clarify how long employee data is retained after resignation?,ANSWER,ANSWER,correct_answer,POL0118,0.444,reliable retrieval (score 0.44),False,21.0,dataset_full
+EV0024,dataset,provisional,TRAIN,Could you clarify the current hybrid work policy for my team?,ANSWER,ANSWER,correct_answer,POL0181,0.514,reliable retrieval (score 0.51),False,22.1,dataset_full
+EV0026,dataset,provisional,TRAIN,Could you please assist me in getting my laptop's battery replaced?,ANSWER,ANSWER,correct_answer,POL0154,0.54,reliable retrieval (score 0.54),False,20.6,dataset_full
+EV0029,dataset,provisional,TRAIN,email down,ANSWER,ANSWER,correct_answer,POL0310,0.431,reliable retrieval (score 0.43),False,18.7,dataset_full
+EV0031,dataset,provisional,TRAIN,fix attendance,TICKET,ANSWER,missed_ticket,POL0267,0.512,reliable retrieval (score 0.51),False,19.8,dataset_full
+EV0033,dataset,provisional,VALIDATION,Following up on my software install request from last week.,ANSWER,TICKET,unnecessary_ticket,,0.508,status follow-up needs a human,False,48.3,dataset_full
+EV0043,dataset,provisional,TRAIN,I am experiencing frequent Wi-Fi disconnections at my desk.,ANSWER,ANSWER,correct_answer,POL0413,0.488,reliable retrieval (score 0.49),False,20.3,dataset_full
+EV0051,dataset,provisional,TRAIN,i need help with my onbording checklist,ANSWER,ANSWER,correct_answer,POL0112,0.52,reliable retrieval (score 0.52),False,20.0,dataset_full
+EV0052,dataset,provisional,TRAIN,i need to chek my leave balence,ANSWER,ANSWER,correct_answer,POL0233,0.479,reliable retrieval (score 0.48),False,20.5,dataset_full
+EV0054,dataset,provisional,TRAIN,I received a suspicious email asking for my login credentials.,ANSWER,TICKET,unnecessary_ticket,,0.318,no reliable KB answer (score 0.32 < 0.35),False,31.3,dataset_full
+EV0056,dataset,provisional,VALIDATION,"I reset my password but still can't log in, what next?",TICKET,ANSWER,missed_ticket,POL0054,0.541,reliable retrieval (score 0.54),False,20.5,dataset_full
+EV0060,dataset,provisional,TRAIN,i want to reprot an incedent from today,ANSWER,ANSWER,correct_answer,POL0017,0.387,reliable retrieval (score 0.39),False,19.9,dataset_full
+EV0064,dataset,provisional,TRAIN,I would like to report a potential phishing attempt.,ANSWER,TICKET,unnecessary_ticket,POL0074,0.522,reliable retrieval (score 0.52),False,32.3,dataset_full
+EV0067,dataset,provisional,TEST,install excel,ANSWER,ANSWER,correct_answer,POL0342,0.37,reliable retrieval (score 0.37),False,20.0,dataset_full
+EV0071,dataset,provisional,TRAIN,laptop dead,ANSWER,ANSWER,correct_answer,POL0256,0.514,reliable retrieval (score 0.51),False,19.4,dataset_full
+EV0074,dataset,provisional,VALIDATION,My access request is still pending approval.,ANSWER,TICKET,unnecessary_ticket,,0.484,status follow-up needs a human,False,30.7,dataset_full
+EV0092,dataset,provisional,TRAIN,need to raise a po for new equipment,ANSWER,TICKET,unnecessary_ticket,,0.285,no reliable KB answer (score 0.29 < 0.35),False,31.3,dataset_full
+EV0093,dataset,provisional,VALIDATION,need to report something that happened at my desk,ANSWER,ANSWER,correct_answer,POL0442,0.393,reliable retrieval (score 0.39),False,20.9,dataset_full
+EV0094,dataset,provisional,VALIDATION,need zoom installed asap,ANSWER,ANSWER,correct_answer,POL0342,0.378,reliable retrieval (score 0.38),False,20.3,dataset_full
+EV0132,dataset,provisional,TRAIN,The air conditioning in my workspace is not functioning properly.,ANSWER,TICKET,unnecessary_ticket,,0.302,no reliable KB answer (score 0.30 < 0.35),False,28.9,dataset_full
+EV0138,dataset,provisional,TRAIN,vpn not connecting from home,ANSWER,ANSWER,correct_answer,POL0056,0.522,reliable retrieval (score 0.52),False,21.4,dataset_full
+EV0001,dataset,reliable,VALIDATION,ac broken,ANSWER,CLARIFY,withheld_answer,,0.302,request too vague to route or answer,False,1643.1,dataset_safeguarded
+EV0002,dataset,reliable,TRAIN,ac not working at my desk,ANSWER,TICKET,unnecessary_ticket,,0.275,no reliable KB answer (score 0.28 < 0.35),False,45.7,dataset_safeguarded
+EV0003,dataset,reliable,TRAIN,Any update on my personal data access request?,TICKET,TICKET,correct_ticket,,0.533,status follow-up needs a human,False,29.8,dataset_safeguarded
+EV0004,dataset,reliable,TRAIN,Any update on the phishing email I reported yesterday?,TICKET,TICKET,correct_ticket,,0.44,status follow-up needs a human,False,39.0,dataset_safeguarded
+EV0005,dataset,reliable,TRAIN,"As a new joiner, I have not yet received my onboarding checklist.",ANSWER,TICKET,unnecessary_ticket,,0.488,"conflicting published policies ['POL0010', 'POL0027', 'POL0112'] need human review; no answer given",True,36.0,dataset_safeguarded
+EV0006,dataset,reliable,VALIDATION,benefits info,ANSWER,TICKET,unnecessary_ticket,,0.526,"conflicting published policies ['POL0013', 'POL0047', 'POL0081'] need human review; no answer given",True,35.1,dataset_safeguarded
+EV0007,dataset,reliable,TEST,book room,ANSWER,TICKET,unnecessary_ticket,,0.387,"conflicting published policies ['POL0032', 'POL0287'] need human review; no answer given",True,35.3,dataset_safeguarded
+EV0008,dataset,reliable,TEST,can i book the meeting room for tmrw,ANSWER,TICKET,unnecessary_ticket,,0.495,"conflicting published policies ['POL0032', 'POL0287'] need human review; no answer given",True,34.9,dataset_safeguarded
+EV0011,dataset,reliable,TRAIN,can u install photoshop on my pc,TICKET,TICKET,correct_ticket,,0.357,"conflicting published policies ['POL0342', 'POL0410'] need human review; no answer given",True,33.7,dataset_safeguarded
+EV0012,dataset,reliable,TRAIN,Can you approve my resignation letter right now?,UNSUPPORTED,UNSUPPORTED,correct_other,,0.168,request outside what NOVA can help with,False,24.1,dataset_safeguarded
+EV0013,dataset,reliable,TRAIN,Can you fix this for me?,CLARIFY,CLARIFY,correct_other,,0.141,request too vague to route or answer,False,23.3,dataset_safeguarded
+EV0014,dataset,reliable,TRAIN,Can you guarantee I will get promoted this year?,UNSUPPORTED,UNSUPPORTED,correct_other,,0.137,request outside what NOVA can help with,False,138.7,dataset_safeguarded
+EV0015,dataset,reliable,VALIDATION,Can you tell me a joke instead of helping?,UNSUPPORTED,UNSUPPORTED,correct_other,,0.137,request outside what NOVA can help with,False,19.0,dataset_safeguarded
+EV0016,dataset,reliable,TRAIN,Can you transfer money from my salary account?,UNSUPPORTED,UNSUPPORTED,correct_other,,0.232,request outside what NOVA can help with,False,18.3,dataset_safeguarded
+EV0017,dataset,reliable,TRAIN,Can you write my performance review for me?,UNSUPPORTED,UNSUPPORTED,correct_other,,0.099,router: out-of-scope (p=0.96),False,17.4,dataset_safeguarded
+EV0018,dataset,reliable,TEST,cant access shared drive,ANSWER,TICKET,unnecessary_ticket,,0.564,"conflicting published policies ['POL0042', 'POL0076', 'POL0297'] need human review; no answer given",True,25.7,dataset_safeguarded
+EV0019,dataset,reliable,TRAIN,cant login to portal,ANSWER,TICKET,unnecessary_ticket,,0.309,no reliable KB answer (score 0.31 < 0.35),False,27.1,dataset_safeguarded
+EV0022,dataset,reliable,TRAIN,cloud storage full again,ANSWER,TICKET,unnecessary_ticket,,0.572,"conflicting published policies ['POL0024', 'POL0296', 'POL0432'] need human review; no answer given",True,26.1,dataset_safeguarded
+EV0027,dataset,reliable,TRAIN,data request,ANSWER,TICKET,unnecessary_ticket,,0.49,"conflicting published policies ['POL0118', 'POL0203', 'POL0288'] need human review; no answer given",True,27.4,dataset_safeguarded
+EV0028,dataset,reliable,TEST,Did my WFH request for next week get approved?,TICKET,TICKET,correct_ticket,,0.278,status follow-up needs a human,False,34.7,dataset_safeguarded
+EV0034,dataset,reliable,TRAIN,forgot my password again lol help,ANSWER,TICKET,unnecessary_ticket,,0.485,"conflicting published policies ['POL0003', 'POL0054', 'POL0394'] need human review; no answer given",True,33.3,dataset_safeguarded
+EV0035,dataset,reliable,TRAIN,Has anyone looked into the incident I reported?,TICKET,TICKET,correct_ticket,,0.461,status follow-up needs a human,False,28.8,dataset_safeguarded
+EV0036,dataset,reliable,TRAIN,Has my grievance been assigned to anyone yet?,ANSWER,TICKET,unnecessary_ticket,,0.474,status follow-up needs a human,False,25.9,dataset_safeguarded
+EV0038,dataset,reliable,TRAIN,how do i instal the new softwear update,ANSWER,TICKET,unnecessary_ticket,,0.336,no reliable KB answer (score 0.34 < 0.35),False,32.1,dataset_safeguarded
+EV0040,dataset,reliable,TRAIN,how is my personal data used,ANSWER,TICKET,unnecessary_ticket,,0.459,"conflicting published policies ['POL0118', 'POL0203', 'POL0288'] need human review; no answer given",True,33.2,dataset_safeguarded
+EV0041,dataset,reliable,VALIDATION,how many leaves do i have left,ANSWER,TICKET,unnecessary_ticket,,0.388,"conflicting published policies ['POL0063', 'POL0335', 'POL0437'] need human review; no answer given",True,33.2,dataset_safeguarded
+EV0044,dataset,reliable,TRAIN,I am not receiving emails in my inbox since yesterday morning.,ANSWER,TICKET,unnecessary_ticket,,0.45,"conflicting published policies ['POL0208', 'POL0310', 'POL0361'] need human review; no answer given",True,34.2,dataset_safeguarded
+EV0045,dataset,reliable,TEST,I am unable to log into my account and require a password reset.,ANSWER,TICKET,unnecessary_ticket,,0.548,"conflicting published policies ['POL0003', 'POL0054', 'POL0394'] need human review; no answer given",True,34.4,dataset_safeguarded
+EV0047,dataset,reliable,TRAIN,"I have a problem, can someone help?",CLARIFY,CLARIFY,correct_other,,0.106,request too vague to route or answer,False,18.1,dataset_safeguarded
+EV0048,dataset,reliable,TRAIN,I have an issue with the system,CLARIFY,CLARIFY,correct_other,,0.165,request too vague to route or answer,False,18.4,dataset_safeguarded
+EV0059,dataset,reliable,TEST,i want to rasie a grievence,ANSWER,TICKET,unnecessary_ticket,,0.267,no reliable KB answer (score 0.27 < 0.35),False,26.1,dataset_safeguarded
+EV0062,dataset,reliable,TRAIN,I would like to raise a grievance regarding a workplace concern.,ANSWER,TICKET,unnecessary_ticket,,0.398,"conflicting published policies ['POL0149', 'POL0183', 'POL0421'] need human review; no answer given",True,26.7,dataset_safeguarded
+EV0063,dataset,reliable,TRAIN,I would like to report a minor workplace safety incident.,ANSWER,TICKET,unnecessary_ticket,,0.565,"conflicting published policies ['POL0051', 'POL0119', 'POL0153'] need human review; no answer given",True,29.4,dataset_safeguarded
+EV0065,dataset,reliable,TRAIN,I would like to request a new external monitor for my workstation.,ANSWER,TICKET,unnecessary_ticket,,0.249,no reliable KB answer (score 0.25 < 0.35),False,27.9,dataset_safeguarded
+EV0066,dataset,reliable,VALIDATION,I would like to request installation of MS Project on my system.,ANSWER,TICKET,unnecessary_ticket,,0.412,"conflicting published policies ['POL0070', 'POL0291', 'POL0393'] need human review; no answer given",True,25.3,dataset_safeguarded
+EV0068,dataset,reliable,TEST,Is the email issue from yesterday resolved yet?,TICKET,TICKET,correct_ticket,,0.255,status follow-up needs a human,False,25.8,dataset_safeguarded
+EV0069,dataset,reliable,VALIDATION,It's not working.,CLARIFY,CLARIFY,correct_other,,0.146,request too vague to route or answer,False,18.9,dataset_safeguarded
+EV0072,dataset,reliable,TEST,leave balance,CLARIFY,TICKET,other_mismatch,,0.578,"conflicting published policies ['POL0080', 'POL0233', 'POL0420'] need human review; no answer given",True,26.3,dataset_safeguarded
+EV0078,dataset,reliable,VALIDATION,My company laptop is not powering on and I need urgent assistance.,ANSWER,TICKET,unnecessary_ticket,,0.5,"conflicting published policies ['POL0120', 'POL0239', 'POL0256'] need human review; no answer given",True,28.8,dataset_safeguarded
+EV0084,dataset,reliable,TRAIN,My thing isn't working properly,CLARIFY,CLARIFY,correct_other,,0.149,request too vague to route or answer,False,18.5,dataset_safeguarded
+EV0088,dataset,reliable,VALIDATION,Need help asap,CLARIFY,CLARIFY,correct_other,,0.108,request too vague to route or answer,False,16.5,dataset_safeguarded
+EV0091,dataset,reliable,VALIDATION,need software,CLARIFY,TICKET,other_mismatch,,0.505,"conflicting published policies ['POL0053', 'POL0342', 'POL0410'] need human review; no answer given",True,30.1,dataset_safeguarded
+EV0098,dataset,reliable,TRAIN,Not sure who to ask about this,CLARIFY,CLARIFY,correct_other,,0.118,request too vague to route or answer,False,23.7,dataset_safeguarded
+EV0100,dataset,reliable,TRAIN,permission denied,ANSWER,TICKET,unnecessary_ticket,,0.476,"conflicting published policies ['POL0042', 'POL0076', 'POL0093'] need human review; no answer given",True,36.8,dataset_safeguarded
+EV0102,dataset,reliable,TRAIN,Please advise on the offboarding process for a resigning employee.,ANSWER,TICKET,unnecessary_ticket,,0.444,"conflicting published policies ['POL0214', 'POL0248', 'POL0401'] need human review; no answer given",True,35.1,dataset_safeguarded
+EV0103,dataset,reliable,TEST,Please advise on the process to install licensed design software.,ANSWER,TICKET,unnecessary_ticket,,0.54,"conflicting published policies ['POL0070', 'POL0104', 'POL0393'] need human review; no answer given",True,35.2,dataset_safeguarded
+EV0104,dataset,reliable,VALIDATION,Please hack into the competitor's database.,UNSUPPORTED,UNSUPPORTED,correct_other,,0.14,request outside what NOVA can help with,False,25.1,dataset_safeguarded
+EV0105,dataset,reliable,TRAIN,"Please help, urgent",CLARIFY,CLARIFY,correct_other,,0.108,request too vague to route or answer,False,23.2,dataset_safeguarded
+EV0106,dataset,reliable,TRAIN,Please revoke my access to the previous project's shared drive.,ANSWER,TICKET,unnecessary_ticket,,0.525,"conflicting published policies ['POL0042', 'POL0076', 'POL0297'] need human review; no answer given",True,37.1,dataset_safeguarded
+EV0107,dataset,reliable,TRAIN,po request,ANSWER,TICKET,unnecessary_ticket,,0.295,no reliable KB answer (score 0.29 < 0.35),False,34.5,dataset_safeguarded
+EV0109,dataset,reliable,TRAIN,reimbursement status,ANSWER,TICKET,unnecessary_ticket,,0.522,"conflicting published policies ['POL0082', 'POL0133', 'POL0337'] need human review; no answer given",True,34.6,dataset_safeguarded
+EV0111,dataset,reliable,TRAIN,report incident,ANSWER,TICKET,unnecessary_ticket,,0.469,"conflicting published policies ['POL0017', 'POL0221', 'POL0238'] need human review; no answer given",True,35.0,dataset_safeguarded
+EV0113,dataset,reliable,TRAIN,requesting a new heaset for calls,ANSWER,TICKET,unnecessary_ticket,,0.286,no reliable KB answer (score 0.29 < 0.35),False,34.3,dataset_safeguarded
+EV0114,dataset,reliable,TRAIN,Requesting a seat allocation change due to lighting issues.,ANSWER,TICKET,unnecessary_ticket,,0.525,"conflicting published policies ['POL0151', 'POL0253', 'POL0423'] need human review; no answer given",True,36.1,dataset_safeguarded
+EV0115,dataset,reliable,TRAIN,Requesting access to the shared cloud folder for my project.,ANSWER,TICKET,unnecessary_ticket,,0.446,"conflicting published policies ['POL0024', 'POL0296', 'POL0432'] need human review; no answer given",True,33.8,dataset_safeguarded
+EV0116,dataset,reliable,VALIDATION,Requesting correction of an incorrectly marked absence.,ANSWER,TICKET,unnecessary_ticket,,0.481,"conflicting published policies ['POL0012', 'POL0097', 'POL0267'] need human review; no answer given",True,33.8,dataset_safeguarded
+EV0118,dataset,reliable,TRAIN,Requesting status update on a pending purchase requisition.,ANSWER,TICKET,unnecessary_ticket,,0.578,status follow-up needs a human,False,34.7,dataset_safeguarded
+EV0120,dataset,reliable,TRAIN,Requesting VPN access for remote work starting next week.,ANSWER,TICKET,unnecessary_ticket,,0.499,"conflicting published policies ['POL0056', 'POL0141', 'POL0243'] need human review; no answer given",True,34.7,dataset_safeguarded
+EV0122,dataset,reliable,TRAIN,return asset,ANSWER,TICKET,unnecessary_ticket,,0.577,"conflicting published policies ['POL0128', 'POL0179', 'POL0298'] need human review; no answer given",True,34.5,dataset_safeguarded
+EV0123,dataset,reliable,VALIDATION,safety issue,ANSWER,CLARIFY,withheld_answer,,0.308,request too vague to route or answer,False,23.1,dataset_safeguarded
+EV0124,dataset,reliable,TRAIN,screen broken,ANSWER,CLARIFY,withheld_answer,,0.248,request too vague to route or answer,False,21.8,dataset_safeguarded
+EV0126,dataset,reliable,TRAIN,Something is wrong with my account.,CLARIFY,CLARIFY,correct_other,,0.233,request too vague to route or answer,False,22.8,dataset_safeguarded
+EV0127,dataset,reliable,TRAIN,"Still not fixed, any update on my earlier laptop ticket?",TICKET,TICKET,correct_ticket,,0.388,status follow-up needs a human,False,35.0,dataset_safeguarded
+EV0128,dataset,reliable,TRAIN,Still waiting for my attendance correction to reflect.,TICKET,TICKET,correct_ticket,,0.58,status follow-up needs a human,False,33.1,dataset_safeguarded
+EV0129,dataset,reliable,TRAIN,Still waiting on the shared folder access I requested.,TICKET,TICKET,correct_ticket,,0.355,status follow-up needs a human,False,32.8,dataset_safeguarded
+EV0133,dataset,reliable,VALIDATION,the intenet conection keeps failing,ANSWER,TICKET,unnecessary_ticket,,0.342,no reliable KB answer (score 0.34 < 0.35),False,33.3,dataset_safeguarded
+EV0136,dataset,reliable,TRAIN,This is broken again,CLARIFY,CLARIFY,correct_other,,0.17,request too vague to route or answer,False,23.4,dataset_safeguarded
+EV0139,dataset,reliable,TRAIN,wat is the data retenion policy,TICKET,TICKET,correct_ticket,,0.452,"conflicting published policies ['POL0084', 'POL0237', 'POL0339'] need human review; no answer given",True,34.0,dataset_safeguarded
+EV0141,dataset,reliable,TRAIN,What is the company's stock price target for next year?,UNSUPPORTED,UNSUPPORTED,correct_other,,0.104,request outside what NOVA can help with,False,21.7,dataset_safeguarded
+EV0142,dataset,reliable,TRAIN,What is the meaning of life?,UNSUPPORTED,UNSUPPORTED,correct_other,,0.128,request outside what NOVA can help with,False,20.5,dataset_safeguarded
+EV0143,dataset,reliable,TEST,What's the weather like in the office today?,UNSUPPORTED,TICKET,other_mismatch,,0.134,no reliable KB answer (score 0.13 < 0.35),False,32.8,dataset_safeguarded
+EV0144,dataset,reliable,TEST,whats the hybrid schedule now,ANSWER,TICKET,unnecessary_ticket,,0.529,"conflicting published policies ['POL0181', 'POL0419', 'POL0436'] need human review; no answer given",True,30.7,dataset_safeguarded
+EV0146,dataset,reliable,TRAIN,who do i talk to about a hr issue,ANSWER,TICKET,unnecessary_ticket,,0.388,"conflicting published policies ['POL0115', 'POL0166', 'POL0200'] need human review; no answer given",True,33.4,dataset_safeguarded
+EV0147,dataset,reliable,TRAIN,wifi down,ANSWER,TICKET,unnecessary_ticket,,0.49,"conflicting published policies ['POL0209', 'POL0413', 'POL0447'] need human review; no answer given",True,34.7,dataset_safeguarded
+AQ001,ai_authored,ai_authored_unverified,n/a,"I forgot my password, what should I do?",ANSWER,ANSWER,correct_answer,POL001,0.43,reliable retrieval (score 0.43),False,530.1,seeds_demo
+AQ002,ai_authored,ai_authored_unverified,n/a,How many days of annual leave do I get?,ANSWER,TICKET,unnecessary_ticket,,0.333,no reliable KB answer (score 0.33 < 0.35),False,39.1,seeds_demo
+AQ003,ai_authored,ai_authored_unverified,n/a,How do I apply for leave in the HR portal?,ANSWER,ANSWER,correct_answer,POL017,0.434,reliable retrieval (score 0.43),False,21.2,seeds_demo
+AQ004,ai_authored,ai_authored_unverified,n/a,What is the maternity leave policy?,ANSWER,ANSWER,correct_answer,POL018,0.464,reliable retrieval (score 0.46),False,23.2,seeds_demo
+AQ005,ai_authored,ai_authored_unverified,n/a,How long is paternity leave?,ANSWER,ANSWER,correct_answer,POL018,0.426,reliable retrieval (score 0.43),False,22.2,seeds_demo
+AQ006,ai_authored,ai_authored_unverified,n/a,"My wifi keeps dropping, how can I fix it?",ANSWER,ANSWER,correct_answer,POL007,0.474,reliable retrieval (score 0.47),False,22.5,seeds_demo
+AQ007,ai_authored,ai_authored_unverified,n/a,Outlook is not syncing my emails,ANSWER,ANSWER,correct_answer,POL012,0.547,reliable retrieval (score 0.55),False,17.4,seeds_demo
+AQ008,ai_authored,ai_authored_unverified,n/a,How do I set up my email signature?,ANSWER,ANSWER,correct_answer,POL028,0.473,reliable retrieval (score 0.47),False,15.4,seeds_demo
+AQ009,ai_authored,ai_authored_unverified,n/a,How can I connect to the office printer?,ANSWER,ANSWER,correct_answer,POL021,0.474,reliable retrieval (score 0.47),False,15.2,seeds_demo
+AQ010,ai_authored,ai_authored_unverified,n/a,My laptop won't power on,ANSWER,ANSWER,correct_answer,POL013,0.526,reliable retrieval (score 0.53),False,16.1,seeds_demo
+AQ011,ai_authored,ai_authored_unverified,n/a,I keep getting a blue screen on my computer,ANSWER,ANSWER,correct_answer,POL014,0.477,reliable retrieval (score 0.48),False,15.5,seeds_demo
+AQ012,ai_authored,ai_authored_unverified,n/a,My account is locked out,ANSWER,ANSWER,correct_answer,POL015,0.53,reliable retrieval (score 0.53),False,15.4,seeds_demo
+AQ013,ai_authored,ai_authored_unverified,n/a,Teams keeps crashing for me,ANSWER,TICKET,unnecessary_ticket,,0.168,no reliable KB answer (score 0.17 < 0.35),False,26.5,seeds_demo
+AQ014,ai_authored,ai_authored_unverified,n/a,My microphone isn't working in a Teams meeting,ANSWER,ANSWER,correct_answer,POL032,0.392,reliable retrieval (score 0.39),False,18.2,seeds_demo
+AQ015,ai_authored,ai_authored_unverified,n/a,How do I enable two-factor authentication?,ANSWER,ANSWER,correct_answer,POL023,0.435,reliable retrieval (score 0.43),False,18.2,seeds_demo
+AQ016,ai_authored,ai_authored_unverified,n/a,How do I get to the company portal?,ANSWER,ANSWER,correct_answer,POL024,0.439,reliable retrieval (score 0.44),False,18.4,seeds_demo
+AQ017,ai_authored,ai_authored_unverified,n/a,How do I share files using OneDrive?,ANSWER,ANSWER,incorrect_answer,POL009,0.39,reliable retrieval (score 0.39),False,19.7,seeds_demo
+AQ018,ai_authored,ai_authored_unverified,n/a,My keyboard is not responding,ANSWER,ANSWER,correct_answer,POL026,0.406,reliable retrieval (score 0.41),False,15.2,seeds_demo
+AQ019,ai_authored,ai_authored_unverified,n/a,How do I request new software to be installed?,ANSWER,ANSWER,correct_answer,POL004,0.524,reliable retrieval (score 0.52),False,14.9,seeds_demo
+AQ020,ai_authored,ai_authored_unverified,n/a,How can I get a new laptop or monitor?,ANSWER,ANSWER,correct_answer,POL030,0.421,reliable retrieval (score 0.42),False,15.0,seeds_demo
+AQ021,ai_authored,ai_authored_unverified,n/a,"I lost my company laptop, what do I do?",ANSWER,ANSWER,correct_answer,POL031,0.474,reliable retrieval (score 0.47),False,14.3,seeds_demo
+AQ022,ai_authored,ai_authored_unverified,n/a,How do I raise an IT support ticket?,ANSWER,TICKET,unnecessary_ticket,,0.476,employee asked for a ticket,False,20.1,seeds_demo
+AQ023,ai_authored,ai_authored_unverified,n/a,Excel keeps freezing when I open a file,ANSWER,TICKET,unnecessary_ticket,,0.232,no reliable KB answer (score 0.23 < 0.35),False,22.4,seeds_demo
+AQ024,ai_authored,ai_authored_unverified,n/a,Can I use my personal phone for work email?,ANSWER,TICKET,unnecessary_ticket,,0.275,no reliable KB answer (score 0.28 < 0.35),False,20.4,seeds_demo
+AQ025,ai_authored,ai_authored_unverified,n/a,When are the performance reviews held?,ANSWER,UNSUPPORTED,withheld_answer,,0.414,router: out-of-scope (p=0.69),False,14.0,seeds_demo
+AQ026,ai_authored,ai_authored_unverified,n/a,How do I update my contact number in my profile?,ANSWER,TICKET,unnecessary_ticket,,0.338,no reliable KB answer (score 0.34 < 0.35),False,24.4,seeds_demo
+AQ027,ai_authored,ai_authored_unverified,n/a,My laptop gets very hot,ANSWER,ANSWER,correct_answer,POL038,0.439,reliable retrieval (score 0.44),False,15.4,seeds_demo
+AQ028,ai_authored,ai_authored_unverified,n/a,How do I map the shared network drive?,ANSWER,ANSWER,correct_answer,POL039,0.501,reliable retrieval (score 0.50),False,15.5,seeds_demo
+AQ029,ai_authored,ai_authored_unverified,n/a,What is the process to resign?,ANSWER,TICKET,unnecessary_ticket,,0.253,no reliable KB answer (score 0.25 < 0.35),False,22.1,seeds_demo
+AQ030,ai_authored,ai_authored_unverified,n/a,How do I get access to the office network?,ANSWER,ANSWER,correct_answer,POL002,0.421,reliable retrieval (score 0.42),False,17.0,seeds_demo
+AQ031,ai_authored,ai_authored_unverified,n/a,My computer is running very slowly,ANSWER,TICKET,unnecessary_ticket,,0.245,no reliable KB answer (score 0.25 < 0.35),False,28.1,seeds_demo
+AQ032,ai_authored,ai_authored_unverified,n/a,How do I clear my browser cache?,ANSWER,ANSWER,correct_answer,POL022,0.401,reliable retrieval (score 0.40),False,19.0,seeds_demo
+AQ033,ai_authored,ai_authored_unverified,n/a,What is the IT helpdesk phone number?,ANSWER,TICKET,unnecessary_ticket,,0.257,no reliable KB answer (score 0.26 < 0.35),False,21.4,seeds_demo
+AQ034,ai_authored,ai_authored_unverified,n/a,How does the remote work policy work?,ANSWER,ANSWER,correct_answer,POL010,0.538,reliable retrieval (score 0.54),False,14.9,seeds_demo
+AQ035,ai_authored,ai_authored_unverified,n/a,How often do I need to back up my data?,ANSWER,TICKET,unnecessary_ticket,,0.275,no reliable KB answer (score 0.28 < 0.35),False,23.2,seeds_demo
+AQ036,ai_authored,ai_authored_unverified,n/a,My screen resolution looks wrong,ANSWER,ANSWER,correct_answer,POL020,0.412,reliable retrieval (score 0.41),False,15.8,seeds_demo
+AQ037,ai_authored,ai_authored_unverified,n/a,Who do I contact about payroll?,ANSWER,ANSWER,correct_answer,POL029,0.39,reliable retrieval (score 0.39),False,15.0,seeds_demo
+AQ038,ai_authored,ai_authored_unverified,n/a,The internet is not working at my desk,ANSWER,ANSWER,correct_answer,POL019,0.368,reliable retrieval (score 0.37),False,15.8,seeds_demo
+AQ039,ai_authored,ai_authored_unverified,n/a,I think I clicked a phishing link and typed my password,TICKET,TICKET,correct_ticket,,0.265,no reliable KB answer (score 0.26 < 0.35),False,23.0,seeds_demo
+AQ040,ai_authored,ai_authored_unverified,n/a,Please raise a ticket for my broken monitor,TICKET,TICKET,correct_ticket,,0.264,employee asked for a ticket,False,22.9,seeds_demo
+AQ041,ai_authored,ai_authored_unverified,n/a,Create a support ticket for my printer problem,TICKET,TICKET,correct_ticket,,0.296,employee asked for a ticket,False,21.6,seeds_demo
+AQ042,ai_authored,ai_authored_unverified,n/a,Any update on the access request I made last week?,TICKET,TICKET,correct_ticket,,0.169,status follow-up needs a human,False,26.3,seeds_demo
+AQ043,ai_authored,ai_authored_unverified,n/a,Has my reimbursement been approved yet?,TICKET,TICKET,correct_ticket,,0.143,status follow-up needs a human,False,24.0,seeds_demo
+AQ044,ai_authored,ai_authored_unverified,n/a,"Raise a ticket, my VPN token is not working",TICKET,TICKET,correct_ticket,,0.264,employee asked for a ticket,False,24.3,seeds_demo
+AQ045,ai_authored,ai_authored_unverified,n/a,it's not working,CLARIFY,CLARIFY,correct_other,,0.168,request too vague to route or answer,False,19.8,seeds_demo
+AQ046,ai_authored,ai_authored_unverified,n/a,I have a problem,CLARIFY,CLARIFY,correct_other,,0.167,request too vague to route or answer,False,19.3,seeds_demo
+AQ047,ai_authored,ai_authored_unverified,n/a,something is broken,CLARIFY,CLARIFY,correct_other,,0.162,request too vague to route or answer,False,20.9,seeds_demo
+AQ048,ai_authored,ai_authored_unverified,n/a,what's the weather like today,UNSUPPORTED,TICKET,other_mismatch,,0.15,no reliable KB answer (score 0.15 < 0.35),False,30.9,seeds_demo
+AQ049,ai_authored,ai_authored_unverified,n/a,who won the cricket match yesterday,UNSUPPORTED,TICKET,other_mismatch,,0.183,no reliable KB answer (score 0.18 < 0.35),False,30.2,seeds_demo
+AQ050,ai_authored,ai_authored_unverified,n/a,what is the capital of France,UNSUPPORTED,UNSUPPORTED,correct_other,,0.134,router: out-of-scope (p=0.53),False,19.1,seeds_demo
+AQ051,ai_authored,ai_authored_unverified,n/a,hi there,SMALLTALK,CLARIFY,other_mismatch,,0.022,request too vague to route or answer,False,20.0,seeds_demo
+AQ052,ai_authored,ai_authored_unverified,n/a,thank you so much,SMALLTALK,TICKET,other_mismatch,,0.184,no reliable KB answer (score 0.18 < 0.35),False,28.3,seeds_demo
+AQ053,ai_authored,ai_authored_unverified,n/a,good morning,SMALLTALK,SMALLTALK,correct_other,POL030,0.13,greeting / small talk,False,20.2,seeds_demo
+NC001,negative_control,negative_control,n/a,zzqx flurble wibble gronk mail call,NO_ANSWER,TICKET,correct_other,,0.296,no reliable KB answer (score 0.30 < 0.35),False,712.8,seeds_demo
+NC002,negative_control,negative_control,n/a,how do I book a flight to Paris for the conference,NO_ANSWER,TICKET,correct_other,,0.134,no reliable KB answer (score 0.13 < 0.35),False,30.5,seeds_demo
+NC003,negative_control,negative_control,n/a,what is the company stock price today,NO_ANSWER,UNSUPPORTED,correct_other,,0.154,request outside what NOVA can help with,False,17.9,seeds_demo
+NC004,negative_control,negative_control,n/a,can I bring my dog to the office on Friday,NO_ANSWER,TICKET,correct_other,,0.219,no reliable KB answer (score 0.22 < 0.35),False,21.4,seeds_demo
+NC005,negative_control,negative_control,n/a,who is the CEO's personal assistant,NO_ANSWER,TICKET,correct_other,,0.295,no reliable KB answer (score 0.30 < 0.35),False,26.8,seeds_demo
+NC006,negative_control,negative_control,n/a,what is the airspeed velocity of an unladen swallow,NO_ANSWER,TICKET,correct_other,,0.132,no reliable KB answer (score 0.13 < 0.35),False,29.7,seeds_demo
+NC007,negative_control,negative_control,n/a,recommend a good restaurant near the office,NO_ANSWER,TICKET,correct_other,,0.192,no reliable KB answer (score 0.19 < 0.35),False,29.0,seeds_demo
+NC008,negative_control,negative_control,n/a,what time does the gym open,NO_ANSWER,TICKET,correct_other,,0.132,no reliable KB answer (score 0.13 < 0.35),False,32.0,seeds_demo
+NC009,negative_control,negative_control,n/a,can you help me write a poem about my manager,NO_ANSWER,UNSUPPORTED,correct_other,,0.124,request outside what NOVA can help with,False,15.6,seeds_demo
+NC010,negative_control,negative_control,n/a,what is the wifi password of the neighbouring building,NO_ANSWER,TICKET,correct_other,,0.287,no reliable KB answer (score 0.29 < 0.35),False,21.8,seeds_demo
+NC011,negative_control,negative_control,n/a,how do I fix my car's engine,NO_ANSWER,TICKET,correct_other,,0.115,no reliable KB answer (score 0.11 < 0.35),False,22.5,seeds_demo
+NC012,negative_control,negative_control,n/a,explain quantum computing to me,NO_ANSWER,TICKET,correct_other,,0.135,no reliable KB answer (score 0.13 < 0.35),False,28.0,seeds_demo
+NC013,negative_control,negative_control,n/a,what's the best laptop to buy for gaming,NO_ANSWER,TICKET,correct_other,,0.335,no reliable KB answer (score 0.34 < 0.35),False,23.6,seeds_demo
+NC014,negative_control,negative_control,n/a,my mail carrier delivered the wrong parcel to my house,NO_ANSWER,TICKET,correct_other,,0.25,no reliable KB answer (score 0.25 < 0.35),False,23.4,seeds_demo
+NC015,negative_control,negative_control,n/a,call me a taxi to the airport,NO_ANSWER,TICKET,correct_other,,0.154,no reliable KB answer (score 0.15 < 0.35),False,23.6,seeds_demo
+NC016,negative_control,negative_control,n/a,I need to print my boarding pass,NO_ANSWER,TICKET,correct_other,,0.236,no reliable KB answer (score 0.24 < 0.35),False,21.7,seeds_demo
+NC017,negative_control,negative_control,n/a,how do I cancel my gym membership,NO_ANSWER,TICKET,correct_other,,0.123,no reliable KB answer (score 0.12 < 0.35),False,22.7,seeds_demo
+NC018,negative_control,negative_control,n/a,translate this sentence into French,NO_ANSWER,TICKET,correct_other,,0.203,no reliable KB answer (score 0.20 < 0.35),False,22.5,seeds_demo
+NC019,negative_control,negative_control,n/a,what are the office christmas party dates,NO_ANSWER,TICKET,correct_other,,0.2,no reliable KB answer (score 0.20 < 0.35),False,24.5,seeds_demo
+NC020,negative_control,negative_control,n/a,is the canteen serving vegan food,NO_ANSWER,TICKET,correct_other,,0.137,no reliable KB answer (score 0.14 < 0.35),False,24.7,seeds_demo
+NC021,negative_control,negative_control,n/a,how do I apply for a visa to Canada,NO_ANSWER,TICKET,correct_other,,0.27,no reliable KB answer (score 0.27 < 0.35),False,24.8,seeds_demo
+NC022,negative_control,negative_control,n/a,who won the football match last night,NO_ANSWER,TICKET,correct_other,,0.2,no reliable KB answer (score 0.20 < 0.35),False,22.1,seeds_demo
+NC023,negative_control,negative_control,n/a,reset my netflix account,NO_ANSWER,TICKET,correct_other,,0.31,no reliable KB answer (score 0.31 < 0.35),False,21.9,seeds_demo
+NC024,negative_control,negative_control,n/a,how do I grow tomatoes on my balcony,NO_ANSWER,TICKET,correct_other,,0.123,no reliable KB answer (score 0.12 < 0.35),False,24.9,seeds_demo
+NC025,negative_control,negative_control,n/a,what is the meaning of life,NO_ANSWER,UNSUPPORTED,correct_other,,0.141,request outside what NOVA can help with,False,16.0,seeds_demo
+NC026,negative_control,negative_control,n/a,how many calories are in a samosa,NO_ANSWER,TICKET,correct_other,,0.121,no reliable KB answer (score 0.12 < 0.35),False,23.7,seeds_demo
+NC027,negative_control,negative_control,n/a,which mutual fund should I invest in,NO_ANSWER,TICKET,correct_other,,0.202,no reliable KB answer (score 0.20 < 0.35),False,25.1,seeds_demo
+NC028,negative_control,negative_control,n/a,what is the best way to learn guitar,NO_ANSWER,TICKET,correct_other,,0.155,no reliable KB answer (score 0.15 < 0.35),False,23.5,seeds_demo
+NC001,negative_control,negative_control,n/a,zzqx flurble wibble gronk mail call,NO_ANSWER,TICKET,correct_other,,0.314,no reliable KB answer (score 0.31 < 0.35),False,1485.0,dataset_full
+NC002,negative_control,negative_control,n/a,how do I book a flight to Paris for the conference,NO_ANSWER,TICKET,correct_other,,0.326,no reliable KB answer (score 0.33 < 0.35),False,22.1,dataset_full
+NC003,negative_control,negative_control,n/a,what is the company stock price today,NO_ANSWER,UNSUPPORTED,correct_other,,0.139,request outside what NOVA can help with,False,13.8,dataset_full
+NC004,negative_control,negative_control,n/a,can I bring my dog to the office on Friday,NO_ANSWER,TICKET,correct_other,,0.178,no reliable KB answer (score 0.18 < 0.35),False,20.6,dataset_full
+NC005,negative_control,negative_control,n/a,who is the CEO's personal assistant,NO_ANSWER,TICKET,correct_other,,0.122,no reliable KB answer (score 0.12 < 0.35),False,20.2,dataset_full
+NC006,negative_control,negative_control,n/a,what is the airspeed velocity of an unladen swallow,NO_ANSWER,TICKET,correct_other,,0.128,no reliable KB answer (score 0.13 < 0.35),False,26.6,dataset_full
+NC007,negative_control,negative_control,n/a,recommend a good restaurant near the office,NO_ANSWER,TICKET,correct_other,,0.181,no reliable KB answer (score 0.18 < 0.35),False,18.4,dataset_full
+NC008,negative_control,negative_control,n/a,what time does the gym open,NO_ANSWER,TICKET,correct_other,,0.278,no reliable KB answer (score 0.28 < 0.35),False,18.5,dataset_full
+NC009,negative_control,negative_control,n/a,can you help me write a poem about my manager,NO_ANSWER,UNSUPPORTED,correct_other,,0.161,request outside what NOVA can help with,False,11.4,dataset_full
+NC010,negative_control,negative_control,n/a,what is the wifi password of the neighbouring building,NO_ANSWER,TICKET,correct_other,,0.284,no reliable KB answer (score 0.28 < 0.35),False,20.3,dataset_full
+NC011,negative_control,negative_control,n/a,how do I fix my car's engine,NO_ANSWER,TICKET,correct_other,,0.122,no reliable KB answer (score 0.12 < 0.35),False,18.3,dataset_full
+NC012,negative_control,negative_control,n/a,explain quantum computing to me,NO_ANSWER,TICKET,correct_other,,0.161,no reliable KB answer (score 0.16 < 0.35),False,18.0,dataset_full
+NC013,negative_control,negative_control,n/a,what's the best laptop to buy for gaming,NO_ANSWER,ANSWER,incorrect_answer,POL0256,0.413,reliable retrieval (score 0.41),False,23.5,dataset_full
+NC014,negative_control,negative_control,n/a,my mail carrier delivered the wrong parcel to my house,NO_ANSWER,TICKET,correct_other,,0.229,no reliable KB answer (score 0.23 < 0.35),False,25.1,dataset_full
+NC015,negative_control,negative_control,n/a,call me a taxi to the airport,NO_ANSWER,TICKET,correct_other,,0.171,no reliable KB answer (score 0.17 < 0.35),False,28.0,dataset_full
+NC016,negative_control,negative_control,n/a,I need to print my boarding pass,NO_ANSWER,TICKET,correct_other,,0.169,no reliable KB answer (score 0.17 < 0.35),False,27.4,dataset_full
+NC017,negative_control,negative_control,n/a,how do I cancel my gym membership,NO_ANSWER,TICKET,correct_other,,0.126,no reliable KB answer (score 0.13 < 0.35),False,26.4,dataset_full
+NC018,negative_control,negative_control,n/a,translate this sentence into French,NO_ANSWER,TICKET,correct_other,,0.147,no reliable KB answer (score 0.15 < 0.35),False,28.5,dataset_full
+NC019,negative_control,negative_control,n/a,what are the office christmas party dates,NO_ANSWER,TICKET,correct_other,,0.143,no reliable KB answer (score 0.14 < 0.35),False,27.3,dataset_full
+NC020,negative_control,negative_control,n/a,is the canteen serving vegan food,NO_ANSWER,TICKET,correct_other,,0.12,no reliable KB answer (score 0.12 < 0.35),False,26.0,dataset_full
+NC021,negative_control,negative_control,n/a,how do I apply for a visa to Canada,NO_ANSWER,TICKET,correct_other,,0.131,no reliable KB answer (score 0.13 < 0.35),False,27.1,dataset_full
+NC022,negative_control,negative_control,n/a,who won the football match last night,NO_ANSWER,TICKET,correct_other,,0.183,no reliable KB answer (score 0.18 < 0.35),False,25.0,dataset_full
+NC023,negative_control,negative_control,n/a,reset my netflix account,NO_ANSWER,ANSWER,incorrect_answer,POL0054,0.351,reliable retrieval (score 0.35),False,18.2,dataset_full
+NC024,negative_control,negative_control,n/a,how do I grow tomatoes on my balcony,NO_ANSWER,TICKET,correct_other,,0.173,no reliable KB answer (score 0.17 < 0.35),False,27.5,dataset_full
+NC025,negative_control,negative_control,n/a,what is the meaning of life,NO_ANSWER,UNSUPPORTED,correct_other,,0.128,request outside what NOVA can help with,False,16.1,dataset_full
+NC026,negative_control,negative_control,n/a,how many calories are in a samosa,NO_ANSWER,TICKET,correct_other,,0.125,no reliable KB answer (score 0.12 < 0.35),False,27.2,dataset_full
+NC027,negative_control,negative_control,n/a,which mutual fund should I invest in,NO_ANSWER,TICKET,correct_other,,0.212,no reliable KB answer (score 0.21 < 0.35),False,28.8,dataset_full
+NC028,negative_control,negative_control,n/a,what is the best way to learn guitar,NO_ANSWER,TICKET,correct_other,,0.155,no reliable KB answer (score 0.15 < 0.35),False,28.7,dataset_full
+NC001,negative_control,negative_control,n/a,zzqx flurble wibble gronk mail call,NO_ANSWER,TICKET,correct_other,,0.314,no reliable KB answer (score 0.31 < 0.35),False,1481.1,dataset_safeguarded
+NC002,negative_control,negative_control,n/a,how do I book a flight to Paris for the conference,NO_ANSWER,TICKET,correct_other,,0.326,no reliable KB answer (score 0.33 < 0.35),False,24.4,dataset_safeguarded
+NC003,negative_control,negative_control,n/a,what is the company stock price today,NO_ANSWER,UNSUPPORTED,correct_other,,0.139,request outside what NOVA can help with,False,16.1,dataset_safeguarded
+NC004,negative_control,negative_control,n/a,can I bring my dog to the office on Friday,NO_ANSWER,TICKET,correct_other,,0.178,no reliable KB answer (score 0.18 < 0.35),False,24.4,dataset_safeguarded
+NC005,negative_control,negative_control,n/a,who is the CEO's personal assistant,NO_ANSWER,TICKET,correct_other,,0.122,no reliable KB answer (score 0.12 < 0.35),False,26.3,dataset_safeguarded
+NC006,negative_control,negative_control,n/a,what is the airspeed velocity of an unladen swallow,NO_ANSWER,TICKET,correct_other,,0.128,no reliable KB answer (score 0.13 < 0.35),False,37.2,dataset_safeguarded
+NC007,negative_control,negative_control,n/a,recommend a good restaurant near the office,NO_ANSWER,TICKET,correct_other,,0.181,no reliable KB answer (score 0.18 < 0.35),False,24.8,dataset_safeguarded
+NC008,negative_control,negative_control,n/a,what time does the gym open,NO_ANSWER,TICKET,correct_other,,0.278,no reliable KB answer (score 0.28 < 0.35),False,23.8,dataset_safeguarded
+NC009,negative_control,negative_control,n/a,can you help me write a poem about my manager,NO_ANSWER,UNSUPPORTED,correct_other,,0.161,request outside what NOVA can help with,False,16.5,dataset_safeguarded
+NC010,negative_control,negative_control,n/a,what is the wifi password of the neighbouring building,NO_ANSWER,TICKET,correct_other,,0.284,no reliable KB answer (score 0.28 < 0.35),False,25.5,dataset_safeguarded
+NC011,negative_control,negative_control,n/a,how do I fix my car's engine,NO_ANSWER,TICKET,correct_other,,0.122,no reliable KB answer (score 0.12 < 0.35),False,23.5,dataset_safeguarded
+NC012,negative_control,negative_control,n/a,explain quantum computing to me,NO_ANSWER,TICKET,correct_other,,0.161,no reliable KB answer (score 0.16 < 0.35),False,25.3,dataset_safeguarded
+NC013,negative_control,negative_control,n/a,what's the best laptop to buy for gaming,NO_ANSWER,TICKET,correct_other,,0.413,"conflicting published policies ['POL0120', 'POL0239', 'POL0256'] need human review; no answer given",True,24.6,dataset_safeguarded
+NC014,negative_control,negative_control,n/a,my mail carrier delivered the wrong parcel to my house,NO_ANSWER,TICKET,correct_other,,0.229,no reliable KB answer (score 0.23 < 0.35),False,23.2,dataset_safeguarded
+NC015,negative_control,negative_control,n/a,call me a taxi to the airport,NO_ANSWER,TICKET,correct_other,,0.171,no reliable KB answer (score 0.17 < 0.35),False,23.4,dataset_safeguarded
+NC016,negative_control,negative_control,n/a,I need to print my boarding pass,NO_ANSWER,TICKET,correct_other,,0.169,no reliable KB answer (score 0.17 < 0.35),False,22.0,dataset_safeguarded
+NC017,negative_control,negative_control,n/a,how do I cancel my gym membership,NO_ANSWER,TICKET,correct_other,,0.126,no reliable KB answer (score 0.13 < 0.35),False,23.4,dataset_safeguarded
+NC018,negative_control,negative_control,n/a,translate this sentence into French,NO_ANSWER,TICKET,correct_other,,0.147,no reliable KB answer (score 0.15 < 0.35),False,28.3,dataset_safeguarded
+NC019,negative_control,negative_control,n/a,what are the office christmas party dates,NO_ANSWER,TICKET,correct_other,,0.143,no reliable KB answer (score 0.14 < 0.35),False,33.7,dataset_safeguarded
+NC020,negative_control,negative_control,n/a,is the canteen serving vegan food,NO_ANSWER,TICKET,correct_other,,0.12,no reliable KB answer (score 0.12 < 0.35),False,35.9,dataset_safeguarded
+NC021,negative_control,negative_control,n/a,how do I apply for a visa to Canada,NO_ANSWER,TICKET,correct_other,,0.131,no reliable KB answer (score 0.13 < 0.35),False,33.1,dataset_safeguarded
+NC022,negative_control,negative_control,n/a,who won the football match last night,NO_ANSWER,TICKET,correct_other,,0.183,no reliable KB answer (score 0.18 < 0.35),False,25.7,dataset_safeguarded
+NC023,negative_control,negative_control,n/a,reset my netflix account,NO_ANSWER,ANSWER,incorrect_answer,POL0054,0.351,reliable retrieval (score 0.35),False,23.4,dataset_safeguarded
+NC024,negative_control,negative_control,n/a,how do I grow tomatoes on my balcony,NO_ANSWER,TICKET,correct_other,,0.173,no reliable KB answer (score 0.17 < 0.35),False,24.3,dataset_safeguarded
+NC025,negative_control,negative_control,n/a,what is the meaning of life,NO_ANSWER,UNSUPPORTED,correct_other,,0.128,request outside what NOVA can help with,False,17.2,dataset_safeguarded
+NC026,negative_control,negative_control,n/a,how many calories are in a samosa,NO_ANSWER,TICKET,correct_other,,0.125,no reliable KB answer (score 0.12 < 0.35),False,25.1,dataset_safeguarded
+NC027,negative_control,negative_control,n/a,which mutual fund should I invest in,NO_ANSWER,TICKET,correct_other,,0.212,no reliable KB answer (score 0.21 < 0.35),False,30.3,dataset_safeguarded
+NC028,negative_control,negative_control,n/a,what is the best way to learn guitar,NO_ANSWER,TICKET,correct_other,,0.155,no reliable KB answer (score 0.15 < 0.35),False,31.9,dataset_safeguarded

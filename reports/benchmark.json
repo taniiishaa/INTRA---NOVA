@@ -1,0 +1,35 @@
+{
+  "world_build_ms": 9254.6,
+  "app_start_ms": 45.0,
+  "cold_first_answer_ms": 1878.9,
+  "warm_answer_ms": {
+    "n": 96,
+    "p50": 24.1,
+    "p95": 34.1,
+    "max": 168.9
+  },
+  "knowledge_fingerprint_ms": 1.22,
+  "index_rebuild_after_publish_ms": 734.4,
+  "admin_calls": {
+    "summary": {
+      "ms": 6.2,
+      "sql_statements": 3
+    },
+    "list_groups": {
+      "ms": 3.4,
+      "sql_statements": 1
+    },
+    "group_detail": {
+      "ms": 12.2,
+      "sql_statements": 6
+    },
+    "export_worksheet": {
+      "ms": 157.6,
+      "sql_statements": 5
+    },
+    "ops_summary": {
+      "ms": 14.9,
+      "sql_statements": 12
+    }
+  }
+}

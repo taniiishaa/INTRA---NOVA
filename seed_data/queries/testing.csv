@@ -1,0 +1,81 @@
+query_id,employee_id,query_text,normalized_query,intent,category,subcategory,expected_policy_id,expected_answer_type,difficulty,language_style,expected_ticket_required,created_at
+QRY0325,EMP0515,install excel,installl excel,software_request,Software installation,,POL0036,step_by_step_guide,easy,short,False,2025-03-27T12:05:00
+QRY0179,EMP0075,need a new mouse mine broke,need a new mouse mine broke,asset_request,Asset management,,POL0247,direct_answer,medium,informal,False,2025-02-12T13:59:00
+QRY0136,EMP0453,Reporting a suspected data exposure involving a shared file.,reporting a suspected data exposure involving a shared file,incident_report,Incident reporting,,POL0306,direct_answer,medium,formal,False,2025-05-06T14:22:00
+QRY0389,EMP0391,The AC issue at my desk still hasn't been fixed.,the ac issue at my desk still hasn't been fixed,facilities_request,Facilities support,,POL0236,step_by_step_guide,easy,followup,False,2026-02-21T19:31:00
+QRY0079,EMP0361,whats the hybrid schedule now,whats the hybrid schedule now,remote_work_query,Remote work,,POL0096,direct_answer,easy,informal,False,2025-02-16T08:35:00
+QRY0130,EMP0545,Did my WFH request for next week get approved?,did my wfh request for next week get approved,remote_work_query,Remote work,,POL0283,step_by_step_guide,easy,followup,False,2026-09-22T08:46:00
+QRY0374,EMP0060,Reporting a suspected data exposure involving a shared file.,reporting a suspected data exposure involving a shared file,incident_report,Incident reporting,,POL0306,ticket_required,easy,formal,True,2026-01-05T08:27:00
+QRY0115,EMP0166,i want to rasie a grievence,i want to raise a grievance,hr_query,HR support routing,,POL0353,step_by_step_guide,easy,typo,False,2026-08-17T13:46:00
+QRY0145,EMP0147,need monitor,need monitor,asset_request,Asset management,,,clarification_needed,easy,short,False,2026-01-25T16:45:00
+QRY0074,EMP0670,i think i clicked a phishing lnik by mistake,i think i clicked a phishing link by mistake,security_report,Cybersecurity and phishing,,,clarification_needed,easy,typo,False,2026-02-21T15:35:00
+QRY0317,EMP0173,can i wfh next week,can i wfh next week,remote_work_query,Remote work,,,clarification_needed,medium,informal,False,2025-06-18T15:22:00
+QRY0155,EMP0562,install excel,installl excel,software_request,Software installation,,POL0427,step_by_step_guide,hard,short,True,2026-08-09T18:12:00
+QRY0076,EMP0699,i need acess to the new dashbord,i need access to the new dashboard,access_request,Access permissions,,POL0297,step_by_step_guide,medium,typo,False,2025-12-05T13:44:00
+QRY0278,EMP0584,i think i clicked a phishing lnik by mistake,i think i clicked a phishing link by mistake,security_report,Cybersecurity and phishing,,POL0193,direct_answer,medium,typo,False,2026-09-01T17:12:00
+QRY0174,EMP0717,Is the email issue from yesterday resolved yet?,is the email issue from yesterday resolved yet,email_support,Email and communication,,POL0344,step_by_step_guide,easy,followup,False,2025-01-02T17:22:00
+QRY0045,EMP0219,wat is the remot work polciy,what is the remot work policy,remote_work_query,Remote work,,POL0147,direct_answer,easy,typo,False,2025-11-18T14:38:00
+QRY0072,EMP0296,Is the email issue from yesterday resolved yet?,is the email issue from yesterday resolved yet,email_support,Email and communication,,POL0310,ticket_required,easy,followup,True,2026-05-22T13:11:00
+QRY0300,EMP0589,Did my WFH request for next week get approved?,did my wfh request for next week get approved,remote_work_query,Remote work,,POL0317,step_by_step_guide,easy,followup,False,2025-02-03T12:14:00
+QRY0302,EMP0655,i want to rasie a grievence,i want to raise a grievance,hr_query,HR support routing,,POL0200,step_by_step_guide,medium,typo,False,2026-03-28T16:13:00
+QRY0257,EMP0360,install excel,installl excel,software_request,Software installation,,POL0172,direct_answer,easy,short,False,2026-07-18T18:43:00
+QRY0336,EMP0377,i want to rasie a grievence,i want to raise a grievance,hr_query,HR support routing,,POL0302,step_by_step_guide,easy,typo,False,2025-11-08T19:39:00
+QRY0253,EMP0404,can i book the meeting room for tmrw,can i book the meeting room for tmrw,facilities_request,Facilities support,,POL0015,direct_answer,medium,informal,False,2026-05-06T11:44:00
+QRY0461,EMP0086,install excel,installl excel,software_request,Software installation,,POL0070,direct_answer,easy,short,False,2025-03-17T08:11:00
+QRY0002,EMP0039,install excel,installl excel,software_request,Software installation,,,clarification_needed,medium,short,False,2025-01-28T16:12:00
+QRY0098,EMP0503,i want to rasie a grievence,i want to raise a grievance,hr_query,HR support routing,,POL0268,direct_answer,easy,typo,False,2026-09-06T16:47:00
+QRY0308,EMP0590,install excel,installl excel,software_request,Software installation,,POL0342,direct_answer,medium,short,False,2025-04-06T14:32:00
+QRY0334,EMP0505,whats the hybrid schedule now,whats the hybrid schedule now,remote_work_query,Remote work,,POL0181,direct_answer,easy,informal,True,2026-05-30T18:57:00
+QRY0019,EMP0259,install excel,installl excel,software_request,Software installation,,POL0410,step_by_step_guide,easy,short,False,2026-01-18T15:57:00
+QRY0437,EMP0132,leave balance,leave balance,leave_query,Leave and attendance support,,,clarification_needed,easy,short,False,2026-02-24T09:16:00
+QRY0038,EMP0664,Is the email issue from yesterday resolved yet?,is the email issue from yesterday resolved yet,email_support,Email and communication,,POL0293,step_by_step_guide,hard,followup,True,2025-06-02T16:02:00
+QRY0009,EMP0067,need monitor,need monitor,asset_request,Asset management,,POL0026,ticket_required,easy,short,True,2025-03-09T11:58:00
+QRY0128,EMP0158,need a new mouse mine broke,need a new mouse mine broke,asset_request,Asset management,,POL0434,direct_answer,easy,informal,False,2025-01-16T13:50:00
+QRY0113,EMP0360,wat is the remot work polciy,what is the remot work policy,remote_work_query,Remote work,,,clarification_needed,easy,typo,False,2025-01-09T17:55:00
+QRY0376,EMP0573,Please advise on the process to install licensed design software.,please advise on the process to installl licensed design software,software_request,Software installation,,POL0155,step_by_step_guide,hard,formal,False,2025-09-29T09:41:00
+QRY0126,EMP0717,cant access shared drive,cannot access shared drive,cloud_access,Cloud services,,POL0024,step_by_step_guide,easy,informal,False,2026-08-02T11:04:00
+QRY0219,EMP0386,The AC issue at my desk still hasn't been fixed.,the ac issue at my desk still hasn't been fixed,facilities_request,Facilities support,,POL0304,ticket_required,easy,followup,True,2026-08-11T18:34:00
+QRY0440,EMP0005,The AC issue at my desk still hasn't been fixed.,the ac issue at my desk still hasn't been fixed,facilities_request,Facilities support,,POL0032,ticket_required,medium,followup,True,2026-05-10T16:49:00
+QRY0207,EMP0134,I am unable to log into my account and require a password reset.,i am unable to log into my account and require a password reset,account_access,Password and account access,,POL0139,step_by_step_guide,easy,formal,False,2026-02-15T08:36:00
+QRY0372,EMP0037,The AC issue at my desk still hasn't been fixed.,the ac issue at my desk still hasn't been fixed,facilities_request,Facilities support,,POL0355,step_by_step_guide,easy,followup,False,2025-02-24T09:21:00
+QRY0106,EMP0653,Is the email issue from yesterday resolved yet?,is the email issue from yesterday resolved yet,email_support,Email and communication,,,step_by_step_guide,medium,followup,False,2025-10-22T11:47:00
+QRY0119,EMP0478,Reporting a suspected data exposure involving a shared file.,reporting a suspected data exposure involving a shared file,incident_report,Incident reporting,,,clarification_needed,medium,formal,False,2025-09-26T17:24:00
+QRY0309,EMP0449,i forgot my paswrod pls reset,i forgot my password please reset,account_access,Password and account access,,POL0258,direct_answer,medium,typo,True,2025-04-06T19:29:00
+QRY0289,EMP0360,Reporting a suspected data exposure involving a shared file.,reporting a suspected data exposure involving a shared file,incident_report,Incident reporting,,POL0051,direct_answer,easy,formal,False,2025-11-16T13:29:00
+QRY0070,EMP0440,install excel,installl excel,software_request,Software installation,,POL0444,step_by_step_guide,easy,short,False,2026-06-19T18:17:00
+QRY0240,EMP0545,install excel,installl excel,software_request,Software installation,,POL0206,direct_answer,medium,short,False,2026-07-07T10:41:00
+QRY0406,EMP0602,can i book the meeting room for tmrw,can i book the meeting room for tmrw,facilities_request,Facilities support,,POL0372,direct_answer,easy,informal,False,2025-06-04T10:12:00
+QRY0378,EMP0680,my emial is not recieving any messages,my email is not receiving any messages,email_support,Email and communication,,,clarification_needed,medium,typo,False,2025-03-29T18:22:00
+QRY0088,EMP0714,i forgot my paswrod pls reset,i forgot my password please reset,account_access,Password and account access,,POL0309,ticket_required,easy,typo,True,2026-04-25T19:19:00
+QRY0472,EMP0702,i want to rasie a grievence,i want to raise a grievance,hr_query,HR support routing,,POL0319,direct_answer,easy,typo,False,2025-01-05T13:15:00
+QRY0049,EMP0214,book room,book room,facilities_request,Facilities support,,POL0168,direct_answer,easy,short,False,2025-08-04T14:50:00
+QRY0462,EMP0672,i forgot my paswrod pls reset,i forgot my password please reset,account_access,Password and account access,,,clarification_needed,hard,typo,False,2026-02-22T14:28:00
+QRY0446,EMP0514,my emial is not recieving any messages,my email is not receiving any messages,email_support,Email and communication,,POL0276,direct_answer,easy,typo,False,2025-02-27T11:17:00
+QRY0083,EMP0727,book room,book room,facilities_request,Facilities support,,POL0338,direct_answer,medium,short,False,2026-03-30T12:55:00
+QRY0451,EMP0707,need monitor,need monitor,asset_request,Asset management,,POL0332,direct_answer,easy,short,False,2026-04-05T10:43:00
+QRY0147,EMP0092,Did my WFH request for next week get approved?,did my wfh request for next week get approved,remote_work_query,Remote work,,POL0317,ticket_required,medium,followup,True,2026-03-04T12:07:00
+QRY0384,EMP0139,exit process,exit process,onboarding_support,Onboarding and offboarding,,POL0078,step_by_step_guide,hard,short,False,2025-04-13T09:36:00
+QRY0011,EMP0675,whats the hybrid schedule now,whats the hybrid schedule now,remote_work_query,Remote work,,POL0402,step_by_step_guide,easy,informal,False,2025-08-13T10:32:00
+QRY0399,EMP0134,i need acess to the new dashbord,i need access to the new dashboard,access_request,Access permissions,,POL0178,ticket_required,medium,typo,True,2025-10-11T12:41:00
+QRY0134,EMP0524,can i book the meeting room for tmrw,can i book the meeting room for tmrw,facilities_request,Facilities support,,POL0134,direct_answer,easy,informal,False,2025-04-08T13:27:00
+QRY0453,EMP0702,can i wfh next week,can i wfh next week,remote_work_query,Remote work,,POL0011,direct_answer,easy,informal,False,2025-06-07T13:38:00
+QRY0111,EMP0088,need a new mouse mine broke,need a new mouse mine broke,asset_request,Asset management,,POL0196,ticket_required,easy,informal,True,2026-03-11T19:16:00
+QRY0291,EMP0027,Please advise on the process to install licensed design software.,please advise on the process to installl licensed design software,software_request,Software installation,,POL0342,direct_answer,hard,formal,False,2025-09-07T16:11:00
+QRY0519,EMP0480,What's the weather like in the office today?,what's the weather like in the office today,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2025-07-28T14:35:00
+QRY0091,EMP0694,i think i clicked a phishing lnik by mistake,i think i clicked a phishing link by mistake,security_report,Cybersecurity and phishing,,,clarification_needed,medium,typo,False,2026-03-29T12:11:00
+QRY0075,EMP0576,cant access shared drive,cannot access shared drive,cloud_access,Cloud services,,POL0262,direct_answer,easy,informal,True,2026-02-19T19:15:00
+QRY0121,EMP0564,Please advise on the process to install licensed design software.,please advise on the process to installl licensed design software,software_request,Software installation,,POL0155,step_by_step_guide,easy,formal,True,2025-02-08T12:31:00
+QRY0139,EMP0732,I am unable to log into my account and require a password reset.,i am unable to log into my account and require a password reset,account_access,Password and account access,,POL0445,step_by_step_guide,easy,formal,True,2025-11-13T13:22:00
+QRY0144,EMP0056,i need acess to the new dashbord,i need access to the new dashboard,access_request,Access permissions,,POL0331,direct_answer,hard,typo,False,2025-05-21T12:18:00
+QRY0242,EMP0656,Is the email issue from yesterday resolved yet?,is the email issue from yesterday resolved yet,email_support,Email and communication,,POL0208,step_by_step_guide,easy,followup,False,2025-10-10T11:59:00
+QRY0314,EMP0285,i need acess to the new dashbord,i need access to the new dashboard,access_request,Access permissions,,POL0042,step_by_step_guide,medium,typo,True,2025-05-16T17:14:00
+QRY0062,EMP0155,Did my WFH request for next week get approved?,did my wfh request for next week get approved,remote_work_query,Remote work,,POL0300,step_by_step_guide,medium,followup,False,2025-01-28T09:41:00
+QRY0028,EMP0350,Did my WFH request for next week get approved?,did my wfh request for next week get approved,remote_work_query,Remote work,,POL0402,ticket_required,easy,followup,True,2025-10-31T11:03:00
+QRY0066,EMP0154,can i book the meeting room for tmrw,can i book the meeting room for tmrw,facilities_request,Facilities support,,POL0066,step_by_step_guide,medium,informal,False,2026-01-13T10:38:00
+QRY0228,EMP0139,cant access shared drive,cannot access shared drive,cloud_access,Cloud services,,POL0398,step_by_step_guide,easy,informal,False,2025-12-12T12:36:00
+QRY0287,EMP0403,book room,book room,facilities_request,Facilities support,,POL0236,direct_answer,easy,short,True,2026-06-16T16:37:00
+QRY0540,EMP0277,What's the weather like in the office today?,what's the weather like in the office today,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2026-09-13T11:29:00
+QRY0110,EMP0558,i need acess to the new dashbord,i need access to the new dashboard,access_request,Access permissions,,POL0008,ticket_required,medium,typo,True,2025-10-22T18:34:00
+QRY0248,EMP0670,exit process,exit process,onboarding_support,Onboarding and offboarding,,POL0197,ticket_required,medium,short,True,2026-06-22T13:44:00
+QRY0351,EMP0061,Did my WFH request for next week get approved?,did my wfh request for next week get approved,remote_work_query,Remote work,,POL0317,ticket_required,medium,followup,True,2026-02-09T15:01:00
+QRY0096,EMP0149,Did my WFH request for next week get approved?,did my wfh request for next week get approved,remote_work_query,Remote work,,,step_by_step_guide,easy,followup,False,2025-01-15T16:26:00

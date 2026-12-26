@@ -1,0 +1,41 @@
+admin_id,employee_id,admin_name,specialization,department,supported_categories,availability_status,workload_limit,created_at
+ADM0001,EMP0006,Jeffery Wagner,Network,IT Support,Network and connectivity,Busy,10,2022-01-15T00:00:00
+ADM0002,EMP0020,Michelle Ray,Network,IT Support,Network and connectivity,Available,15,2021-03-03T00:00:00
+ADM0003,EMP0039,Thomas Ellis,Finance/Procurement,Finance,Finance and procurement routing,Busy,30,2019-10-08T00:00:00
+ADM0004,EMP0101,Tracy House,Software,IT Support,"Software installation, Cloud services",Busy,10,2026-03-27T00:00:00
+ADM0005,EMP0108,Susan Cowan,Software,IT Support,"Software installation, Cloud services",Available,15,2021-12-26T00:00:00
+ADM0006,EMP0134,Lisa Archer,Software,IT Support,"Software installation, Cloud services",Busy,30,2016-02-04T00:00:00
+ADM0007,EMP0165,Leah Shields,Hardware,IT Support,"Hardware and laptop support, Asset management",Busy,30,2026-10-01T00:00:00
+ADM0008,EMP0170,Julia Torres,Network,IT Support,Network and connectivity,Available,30,2026-10-15T00:00:00
+ADM0009,EMP0175,Margaret Ross,Cybersecurity,IT Support,"Cybersecurity and phishing, Incident reporting, Data privacy",Busy,10,2026-09-16T00:00:00
+ADM0010,EMP0177,Teresa Wilson,Cybersecurity,IT Support,"Cybersecurity and phishing, Incident reporting, Data privacy",Busy,20,2018-05-30T00:00:00
+ADM0011,EMP0182,Catherine Dixon,Access Management,IT Support,"Password and account access, Access permissions",Available,20,2017-02-08T00:00:00
+ADM0012,EMP0204,Bradley Robertson,Cybersecurity,IT Support,"Cybersecurity and phishing, Incident reporting, Data privacy",Available,10,2021-11-01T00:00:00
+ADM0013,EMP0241,James Smith,HR Support,Human Resources,"Onboarding and offboarding, Remote work, Leave and attendance support, HR support routing",Busy,30,2018-07-13T00:00:00
+ADM0014,EMP0271,Lori Oconnell,Facilities,Operations,Facilities support,Busy,25,2019-01-26T00:00:00
+ADM0015,EMP0295,Jamie Johnson,HR Support,Human Resources,"Onboarding and offboarding, Remote work, Leave and attendance support, HR support routing",Available,25,2021-10-25T00:00:00
+ADM0016,EMP0304,Travis Mcguire,Access Management,IT Support,"Password and account access, Access permissions",Busy,30,2022-08-20T00:00:00
+ADM0017,EMP0307,Bonnie Kennedy,Facilities,Operations,Facilities support,Busy,10,2021-09-05T00:00:00
+ADM0018,EMP0314,Cody Robinson,Hardware,IT Support,"Hardware and laptop support, Asset management",Busy,20,2022-03-10T00:00:00
+ADM0019,EMP0317,Justin Garcia,HR Support,Human Resources,"Onboarding and offboarding, Remote work, Leave and attendance support, HR support routing",On Leave,10,2025-12-23T00:00:00
+ADM0020,EMP0346,Michael Gibson,Cybersecurity,IT Support,"Cybersecurity and phishing, Incident reporting, Data privacy",Available,20,2023-11-23T00:00:00
+ADM0021,EMP0365,Amanda Avila,Access Management,IT Support,"Password and account access, Access permissions",Available,15,2020-06-17T00:00:00
+ADM0022,EMP0367,Sydney White,HR Support,Human Resources,"Onboarding and offboarding, Remote work, Leave and attendance support, HR support routing",Busy,10,2026-05-04T00:00:00
+ADM0023,EMP0395,Andrea Reyes,Access Management,IT Support,"Password and account access, Access permissions",Busy,30,2018-12-16T00:00:00
+ADM0024,EMP0403,Tracy Hernandez,Finance/Procurement,Finance,Finance and procurement routing,Available,25,2022-01-27T00:00:00
+ADM0025,EMP0409,Kimberly Williams,Facilities,Operations,Facilities support,Offline,30,2019-03-22T00:00:00
+ADM0026,EMP0445,Haley Matthews,Software,IT Support,"Software installation, Cloud services",Busy,10,2026-05-04T00:00:00
+ADM0027,EMP0450,Laura Andrews,HR Support,Human Resources,"Onboarding and offboarding, Remote work, Leave and attendance support, HR support routing",Busy,20,2022-03-02T00:00:00
+ADM0028,EMP0456,Kathleen Strong,Access Management,IT Support,"Password and account access, Access permissions",Available,15,2018-07-08T00:00:00
+ADM0029,EMP0479,Alexander Herrera,Software,IT Support,"Software installation, Cloud services",On Leave,20,2026-09-08T00:00:00
+ADM0030,EMP0499,Mitchell Ramos,Finance/Procurement,Finance,Finance and procurement routing,Busy,25,2018-07-11T00:00:00
+ADM0031,EMP0512,Sergio Murphy,Facilities,Operations,Facilities support,Available,20,2016-10-14T00:00:00
+ADM0032,EMP0560,Laura Aguirre,Hardware,IT Support,"Hardware and laptop support, Asset management",Available,30,2026-11-19T00:00:00
+ADM0033,EMP0582,Meghan Tucker,Facilities,Operations,Facilities support,Available,30,2025-06-09T00:00:00
+ADM0034,EMP0593,Andrew Smith,Finance/Procurement,Finance,Finance and procurement routing,On Leave,25,2026-02-18T00:00:00
+ADM0035,EMP0622,Lance Hayes,Network,IT Support,Network and connectivity,Available,15,2024-05-08T00:00:00
+ADM0036,EMP0633,Matthew Klein,Hardware,IT Support,"Hardware and laptop support, Asset management",Available,10,2022-12-08T00:00:00
+ADM0037,EMP0661,Mary Stephenson,Network,IT Support,Network and connectivity,Available,15,2016-10-28T00:00:00
+ADM0038,EMP0669,Jill Mitchell,Cybersecurity,IT Support,"Cybersecurity and phishing, Incident reporting, Data privacy",Busy,25,2024-11-23T00:00:00
+ADM0039,EMP0702,Jason Bauer,Hardware,IT Support,"Hardware and laptop support, Asset management",Busy,25,2019-03-03T00:00:00
+ADM0040,EMP0723,Lynn Cain,Finance/Procurement,Finance,Finance and procurement routing,Available,30,2020-12-26T00:00:00

@@ -1,0 +1,551 @@
+query_id,employee_id,query_text,normalized_query,intent,category,subcategory,expected_policy_id,expected_answer_type,difficulty,language_style,expected_ticket_required,created_at
+QRY0230,EMP0115,return asset,return asset,asset_request,Asset management,,POL0077,step_by_step_guide,easy,short,False,2026-01-28T11:28:00
+QRY0325,EMP0515,install excel,installl excel,software_request,Software installation,,POL0036,step_by_step_guide,easy,short,False,2025-03-27T12:05:00
+QRY0105,EMP0095,locked out,locked out,account_access,Password and account access,,POL0360,ticket_required,easy,short,True,2025-11-21T18:45:00
+QRY0179,EMP0075,need a new mouse mine broke,need a new mouse mine broke,asset_request,Asset management,,POL0247,direct_answer,medium,informal,False,2025-02-12T13:59:00
+QRY0527,EMP0076,Can you approve my resignation letter right now?,can yoyou approve my resignation letter right now,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2025-09-27T11:23:00
+QRY0364,EMP0459,cloud storage full again,cloud storage full again,cloud_access,Cloud services,,POL0381,direct_answer,easy,informal,False,2026-08-10T14:54:00
+QRY0151,EMP0287,ac not working at my desk,ac not working at my desk,facilities_request,Facilities support,,POL0151,direct_answer,medium,informal,False,2025-03-19T10:49:00
+QRY0495,EMP0204,"I have a problem, can someone help?","i have a problem, can someone help",unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2025-09-22T10:33:00
+QRY0136,EMP0453,Reporting a suspected data exposure involving a shared file.,reporting a suspected data exposure involving a shared file,incident_report,Incident reporting,,POL0306,direct_answer,medium,formal,False,2025-05-06T14:22:00
+QRY0152,EMP0564,Any update on my personal data access request?,any update on my personal data access request,data_privacy_query,Data privacy,,POL0424,ticket_required,medium,followup,True,2026-08-02T18:40:00
+QRY0055,EMP0537,email down,email down,email_support,Email and communication,,POL0395,ticket_required,easy,short,True,2026-07-16T15:57:00
+QRY0491,EMP0582,It's not working.,it's not working,unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2026-05-06T15:13:00
+QRY0142,EMP0190,I received a suspicious email asking for my login credentials.,i received a suspicious email asking for my login credentials,security_report,Cybersecurity and phishing,,POL0329,direct_answer,easy,formal,True,2026-03-11T15:38:00
+QRY0455,EMP0225,need info on benefits enrollment,need info on benefits enrollment,hr_query,HR support routing,,POL0438,step_by_step_guide,medium,informal,False,2025-04-05T13:14:00
+QRY0389,EMP0391,The AC issue at my desk still hasn't been fixed.,the ac issue at my desk still hasn't been fixed,facilities_request,Facilities support,,POL0236,step_by_step_guide,easy,followup,False,2026-02-21T19:31:00
+QRY0395,EMP0254,not getting any mails pls check,not getting any mails please check,email_support,Email and communication,,POL0225,step_by_step_guide,hard,informal,False,2025-01-10T15:58:00
+QRY0023,EMP0493,Any update on the phishing email I reported yesterday?,any update on the phishing email i reported yesterday,security_report,Cybersecurity and phishing,,POL0057,ticket_required,easy,followup,True,2026-02-25T15:55:00
+QRY0283,EMP0560,Could you clarify the current hybrid work policy for my team?,could yoyou clarify the current hybrid work policy for my team,remote_work_query,Remote work,,POL0113,direct_answer,medium,formal,False,2026-02-23T18:31:00
+QRY0405,EMP0563,my reimbersment is still pendin,my reimbursement is still pending,finance_query,Finance and procurement routing,,POL0269,direct_answer,medium,typo,False,2025-03-14T15:56:00
+QRY0383,EMP0103,I need to return my previous laptop as per the asset policy.,i need to return my previous laptop as per the asset policy,asset_request,Asset management,,POL0213,step_by_step_guide,medium,formal,False,2025-01-13T19:39:00
+QRY0079,EMP0361,whats the hybrid schedule now,whats the hybrid schedule now,remote_work_query,Remote work,,POL0096,direct_answer,easy,informal,False,2025-02-16T08:35:00
+QRY0485,EMP0619,Need help asap,need help asap,unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2026-02-20T13:52:00
+QRY0026,EMP0061,I need to return my previous laptop as per the asset policy.,i need to return my previous laptop as per the asset policy,asset_request,Asset management,,POL0298,ticket_required,hard,formal,True,2025-08-31T10:26:00
+QRY0104,EMP0017,Following up on my software install request from last week.,following up on my software installl request from last week,software_request,Software installation,,POL0223,step_by_step_guide,medium,followup,True,2025-09-29T13:39:00
+QRY0130,EMP0545,Did my WFH request for next week get approved?,did my wfh request for next week get approved,remote_work_query,Remote work,,POL0283,step_by_step_guide,easy,followup,False,2026-09-22T08:46:00
+QRY0374,EMP0060,Reporting a suspected data exposure involving a shared file.,reporting a suspected data exposure involving a shared file,incident_report,Incident reporting,,POL0306,ticket_required,easy,formal,True,2026-01-05T08:27:00
+QRY0330,EMP0035,Requesting access to the shared cloud folder for my project.,requesting access to the shared cloud folder for my project,cloud_access,Cloud services,,POL0228,direct_answer,medium,formal,True,2026-08-14T18:04:00
+QRY0022,EMP0342,vpn not connecting from home,vpn not connecting from home,network_issue,Network and connectivity,,POL0107,step_by_step_guide,hard,informal,False,2026-08-14T15:15:00
+QRY0341,EMP0557,laptop dead,laptop dead,hardware_issue,Hardware and laptop support,,POL0035,step_by_step_guide,medium,short,False,2026-02-08T09:37:00
+QRY0290,EMP0625,lappy screen flickering pls help,lappy screen flickering please help,hardware_issue,Hardware and laptop support,,POL0256,direct_answer,medium,informal,False,2025-03-10T12:02:00
+QRY0407,EMP0496,data request,data request,data_privacy_query,Data privacy,,POL0254,direct_answer,easy,short,False,2025-03-24T15:21:00
+QRY0225,EMP0640,not getting any mails pls check,not getting any mails please check,email_support,Email and communication,,POL0021,ticket_required,easy,informal,True,2025-06-30T08:53:00
+QRY0197,EMP0093,i need help with my onbording checklist,i need help with my onboarding checklist,onboarding_support,Onboarding and offboarding,,POL0350,ticket_required,easy,typo,True,2025-11-07T17:34:00
+QRY0261,EMP0454,Any update on the phishing email I reported yesterday?,any update on the phishing email i reported yesterday,security_report,Cybersecurity and phishing,,,ticket_required,medium,followup,True,2025-01-17T08:34:00
+QRY0237,EMP0066,Any update on my personal data access request?,any update on my personal data access request,data_privacy_query,Data privacy,,POL0288,ticket_required,medium,followup,True,2025-03-01T16:29:00
+QRY0010,EMP0260,onboarding help,onboarding help,onboarding_support,Onboarding and offboarding,,POL0214,ticket_required,medium,short,True,2025-05-27T12:08:00
+QRY0067,EMP0200,Could you clarify how long employee data is retained after resignation?,could yoyou clarify how long employee data is retained after resignation,data_privacy_query,Data privacy,,POL0067,step_by_step_guide,medium,formal,False,2026-01-20T14:45:00
+QRY0489,EMP0192,Something is wrong with my account.,something is wrong with my account,unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2026-01-06T17:45:00
+QRY0034,EMP0532,need to report something that happened at my desk,need to report something that happened at my desk,incident_report,Incident reporting,,POL0391,direct_answer,medium,informal,False,2026-06-26T08:42:00
+QRY0201,EMP0072,Requesting status update on a pending purchase requisition.,requesting status update on a pendingg purchase requisition,finance_query,Finance and procurement routing,,POL0235,step_by_step_guide,medium,formal,False,2025-11-17T19:20:00
+QRY0445,EMP0142,reset password,reset password,account_access,Password and account access,,POL0292,step_by_step_guide,medium,short,False,2026-03-04T18:47:00
+QRY0059,EMP0254,I require access to the finance reporting system for my new role.,i require access to the finance reporting system for my new role,access_request,Access permissions,,POL0212,ticket_required,medium,formal,True,2025-01-21T17:24:00
+QRY0484,EMP0620,It's not working.,it's not working,unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2025-09-15T14:58:00
+QRY0509,EMP0634,"I have a problem, can someone help?","i have a problem, can someone help",unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2026-03-16T11:51:00
+QRY0016,EMP0187,can i see what data u have on me,can i see what data you have on me,data_privacy_query,Data privacy,,POL0101,step_by_step_guide,medium,informal,False,2025-01-01T17:20:00
+QRY0115,EMP0166,i want to rasie a grievence,i want to raise a grievance,hr_query,HR support routing,,POL0353,step_by_step_guide,easy,typo,False,2026-08-17T13:46:00
+QRY0058,EMP0282,cloud storage full again,cloud storage full again,cloud_access,Cloud services,,POL0075,step_by_step_guide,easy,informal,True,2026-07-10T15:26:00
+QRY0040,EMP0128,someone tried to hack my account i think,someone tried to hack my account i think,security_report,Cybersecurity and phishing,,POL0295,ticket_required,easy,informal,True,2025-06-08T11:55:00
+QRY0145,EMP0147,need monitor,need monitor,asset_request,Asset management,,,clarification_needed,easy,short,False,2026-01-25T16:45:00
+QRY0239,EMP0083,My company laptop is not powering on and I need urgent assistance.,my company laptop is not powering on and i need urgent assistance,hardware_issue,Hardware and laptop support,,POL0256,direct_answer,medium,formal,False,2026-03-07T13:57:00
+QRY0254,EMP0480,can i see what data u have on me,can i see what data you have on me,data_privacy_query,Data privacy,,POL0305,direct_answer,medium,informal,False,2026-01-03T12:16:00
+QRY0074,EMP0670,i think i clicked a phishing lnik by mistake,i think i clicked a phishing link by mistake,security_report,Cybersecurity and phishing,,,clarification_needed,easy,typo,False,2026-02-21T15:35:00
+QRY0082,EMP0694,Requesting status update on a pending purchase requisition.,requesting status update on a pendingg purchase requisition,finance_query,Finance and procurement routing,,POL0031,direct_answer,hard,formal,False,2025-03-29T11:07:00
+QRY0092,EMP0592,cloud access,cloud access,cloud_access,Cloud services,,POL0262,direct_answer,medium,short,False,2025-06-14T13:26:00
+QRY0246,EMP0695,need access,need access,access_request,Access permissions,,POL0365,ticket_required,easy,short,True,2025-05-27T18:33:00
+QRY0534,EMP0207,Can you guarantee I will get promoted this year?,can yoyou guarantee i will get promoted this year,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2025-02-06T13:15:00
+QRY0470,EMP0355,Requesting equipment for a permanent remote work setup.,requesting equipment for a permanent remote work setup,remote_work_query,Remote work,,POL0147,direct_answer,medium,formal,False,2025-12-05T13:08:00
+QRY0547,EMP0033,Can you guarantee I will get promoted this year?,can yoyou guarantee i will get promoted this year,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2026-05-09T09:16:00
+QRY0543,EMP0359,Please hack into the competitor's database.,please hack into the competitor's database,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2025-12-15T09:51:00
+QRY0337,EMP0564,need to raise a po for new equipment,need to raise a po for new equipment,finance_query,Finance and procurement routing,,POL0269,ticket_required,medium,informal,True,2026-07-14T11:09:00
+QRY0529,EMP0738,What is the meaning of life?,what is the meaning of life,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2026-06-18T12:45:00
+QRY0170,EMP0032,report incident,report incident,incident_report,Incident reporting,,POL0221,step_by_step_guide,hard,short,False,2026-01-19T11:01:00
+QRY0317,EMP0173,can i wfh next week,can i wfh next week,remote_work_query,Remote work,,,clarification_needed,medium,informal,False,2025-06-18T15:22:00
+QRY0392,EMP0244,laptop dead,laptop dead,hardware_issue,Hardware and laptop support,,POL0443,step_by_step_guide,hard,short,False,2025-02-01T11:23:00
+QRY0232,EMP0565,Requesting equipment for a permanent remote work setup.,requesting equipment for a permanent remote work setup,remote_work_query,Remote work,,POL0215,step_by_step_guide,hard,formal,False,2025-11-15T19:07:00
+QRY0513,EMP0495,My thing isn't working properly,my thing isn't working properly,unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2025-09-21T11:00:00
+QRY0036,EMP0417,need zoom installed asap,need zoom installled asap,software_request,Software installation,,POL0342,ticket_required,medium,informal,True,2025-09-15T08:05:00
+QRY0284,EMP0369,how many leaves do i have left,how many leaves do i have left,leave_query,Leave and attendance support,,POL0369,direct_answer,easy,informal,False,2026-04-05T17:30:00
+QRY0249,EMP0495,remote setup,remote setup,remote_work_query,Remote work,,POL0215,direct_answer,easy,short,False,2025-08-19T12:54:00
+QRY0155,EMP0562,install excel,installl excel,software_request,Software installation,,POL0427,step_by_step_guide,hard,short,True,2026-08-09T18:12:00
+QRY0076,EMP0699,i need acess to the new dashbord,i need access to the new dashboard,access_request,Access permissions,,POL0297,step_by_step_guide,medium,typo,False,2025-12-05T13:44:00
+QRY0278,EMP0584,i think i clicked a phishing lnik by mistake,i think i clicked a phishing link by mistake,security_report,Cybersecurity and phishing,,POL0193,direct_answer,medium,typo,False,2026-09-01T17:12:00
+QRY0493,EMP0155,"I have a problem, can someone help?","i have a problem, can someone help",unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2026-08-11T17:10:00
+QRY0087,EMP0518,need zoom installed asap,need zoom installled asap,software_request,Software installation,,POL0121,step_by_step_guide,medium,informal,False,2025-03-15T08:10:00
+QRY0107,EMP0528,Requesting VPN access for remote work starting next week.,requesting vpn access for remote work starting next week,network_issue,Network and connectivity,,POL0413,step_by_step_guide,easy,formal,False,2025-11-03T08:02:00
+QRY0209,EMP0477,Requesting VPN access for remote work starting next week.,requesting vpn access for remote work starting next week,network_issue,Network and connectivity,,POL0175,step_by_step_guide,easy,formal,False,2026-09-09T16:25:00
+QRY0174,EMP0717,Is the email issue from yesterday resolved yet?,is the email issue from yesterday resolved yet,email_support,Email and communication,,POL0344,step_by_step_guide,easy,followup,False,2025-01-02T17:22:00
+QRY0292,EMP0402,forgot my password again lol help,forgot my password again lol help,account_access,Password and account access,,POL0241,direct_answer,easy,informal,False,2026-03-19T14:01:00
+QRY0434,EMP0610,requesting a new heaset for calls,requesting a new headset for calls,asset_request,Asset management,,POL0349,step_by_step_guide,easy,typo,False,2025-02-25T11:54:00
+QRY0094,EMP0616,return asset,return asset,asset_request,Asset management,,POL0009,step_by_step_guide,easy,short,False,2025-07-12T16:23:00
+QRY0526,EMP0175,Can you approve my resignation letter right now?,can yoyou approve my resignation letter right now,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2026-04-28T17:27:00
+QRY0194,EMP0691,cloud access,cloud access,cloud_access,Cloud services,,,clarification_needed,medium,short,False,2026-04-06T15:43:00
+QRY0463,EMP0527,no mail,no mail,email_support,Email and communication,,POL0208,step_by_step_guide,medium,short,False,2025-03-06T19:37:00
+QRY0168,EMP0063,the lighitng near my desk is broken,the lighting near my desk is broken,facilities_request,Facilities support,,POL0202,step_by_step_guide,medium,typo,True,2025-05-08T12:05:00
+QRY0415,EMP0713,I have run out of storage space on the company cloud drive.,i have run out of storage space on the company cloud drive,cloud_access,Cloud services,,POL0364,direct_answer,easy,formal,False,2025-04-29T14:28:00
+QRY0190,EMP0548,My account has been locked after multiple failed login attempts.,my account has been locked after multiple failed login attempts,account_access,Password and account access,,POL0377,direct_answer,medium,formal,True,2025-11-24T18:22:00
+QRY0263,EMP0220,permission denied,permission denied,access_request,Access permissions,,POL0059,step_by_step_guide,medium,short,False,2025-09-16T13:17:00
+QRY0469,EMP0238,i need help with my onbording checklist,i need help with my onboarding checklist,onboarding_support,Onboarding and offboarding,,POL0367,step_by_step_guide,hard,typo,False,2026-07-17T15:41:00
+QRY0045,EMP0219,wat is the remot work polciy,what is the remot work policy,remote_work_query,Remote work,,POL0147,direct_answer,easy,typo,False,2025-11-18T14:38:00
+QRY0260,EMP0059,Requesting VPN access for remote work starting next week.,requesting vpn access for remote work starting next week,network_issue,Network and connectivity,,POL0226,direct_answer,easy,formal,False,2025-06-04T08:13:00
+QRY0072,EMP0296,Is the email issue from yesterday resolved yet?,is the email issue from yesterday resolved yet,email_support,Email and communication,,POL0310,ticket_required,easy,followup,True,2026-05-22T13:11:00
+QRY0271,EMP0397,privacy query,privacy query,data_privacy_query,Data privacy,,,clarification_needed,hard,short,False,2026-05-18T11:22:00
+QRY0030,EMP0228,Could you clarify the maternity leave policy details?,could yoyou clarify the maternity leave policy details,hr_query,HR support routing,,,clarification_needed,hard,formal,True,2026-02-18T09:56:00
+QRY0391,EMP0237,need to report something that happened at my desk,need to report something that happened at my desk,incident_report,Incident reporting,,POL0119,ticket_required,easy,informal,True,2026-04-13T08:58:00
+QRY0501,EMP0550,Can you fix this for me?,can yoyou fix this for me,unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2026-09-03T17:04:00
+QRY0361,EMP0179,I am not receiving emails in my inbox since yesterday morning.,i am not receiving emails in my inbox since yesterday morning,email_support,Email and communication,,POL0072,step_by_step_guide,hard,formal,False,2025-03-16T13:45:00
+QRY0401,EMP0169,onboarding help,onboarding help,onboarding_support,Onboarding and offboarding,,POL0350,step_by_step_guide,hard,short,False,2026-02-19T14:47:00
+QRY0520,EMP0583,Please hack into the competitor's database.,please hack into the competitor's database,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2025-07-03T13:35:00
+QRY0210,EMP0056,I received a suspicious email asking for my login credentials.,i received a suspicious email asking for my login credentials,security_report,Cybersecurity and phishing,,,clarification_needed,medium,formal,False,2026-06-16T15:09:00
+QRY0148,EMP0025,fix attendance,fix attendance,leave_query,Leave and attendance support,,POL0097,ticket_required,medium,short,True,2026-01-06T09:27:00
+QRY0459,EMP0587,Has anyone looked into the incident I reported?,has anyone looked into the incident i reported,incident_report,Incident reporting,,,step_by_step_guide,easy,followup,False,2025-04-09T10:49:00
+QRY0103,EMP0596,my laptop wont turn on wat do i do,my laptop will not turn on what do i do,hardware_issue,Hardware and laptop support,,POL0069,step_by_step_guide,hard,informal,False,2026-03-27T09:33:00
+QRY0008,EMP0639,need access to the hr system,need access to the hr system,access_request,Access permissions,,POL0093,step_by_step_guide,hard,informal,False,2026-07-25T11:43:00
+QRY0525,EMP0195,What is the company's stock price target for next year?,what is the company's stock price target for next year,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2026-02-03T18:00:00
+QRY0300,EMP0589,Did my WFH request for next week get approved?,did my wfh request for next week get approved,remote_work_query,Remote work,,POL0317,step_by_step_guide,easy,followup,False,2025-02-03T12:14:00
+QRY0371,EMP0416,Requesting status update on a pending purchase requisition.,requesting status update on a pendingg purchase requisition,finance_query,Finance and procurement routing,,POL0218,direct_answer,hard,formal,True,2025-04-06T13:38:00
+QRY0149,EMP0296,Could you clarify the maternity leave policy details?,could yoyou clarify the maternity leave policy details,hr_query,HR support routing,,POL0217,step_by_step_guide,easy,formal,False,2025-12-14T11:21:00
+QRY0302,EMP0655,i want to rasie a grievence,i want to raise a grievance,hr_query,HR support routing,,POL0200,step_by_step_guide,medium,typo,False,2026-03-28T16:13:00
+QRY0257,EMP0360,install excel,installl excel,software_request,Software installation,,POL0172,direct_answer,easy,short,False,2026-07-18T18:43:00
+QRY0279,EMP0133,Still waiting on the shared folder access I requested.,still waiting on the shared folder access i requested,cloud_access,Cloud services,,POL0007,ticket_required,easy,followup,True,2026-01-25T13:28:00
+QRY0175,EMP0687,vpn not connecting from home,vpn not connecting from home,network_issue,Network and connectivity,,POL0362,step_by_step_guide,easy,informal,False,2026-06-23T16:32:00
+QRY0125,EMP0073,phishing email,phishing email,security_report,Cybersecurity and phishing,,POL0108,ticket_required,hard,short,True,2026-04-11T09:42:00
+QRY0336,EMP0377,i want to rasie a grievence,i want to raise a grievance,hr_query,HR support routing,,POL0302,step_by_step_guide,easy,typo,False,2025-11-08T19:39:00
+QRY0340,EMP0111,i want to reprot an incedent from today,i want to report an incident from today,incident_report,Incident reporting,,,clarification_needed,medium,typo,False,2026-02-27T19:57:00
+QRY0198,EMP0604,Requesting equipment for a permanent remote work setup.,requesting equipment for a permanent remote work setup,remote_work_query,Remote work,,POL0317,ticket_required,easy,formal,True,2026-09-12T13:53:00
+QRY0020,EMP0148,"I reset my password but still can't log in, what next?","i reset my password but still can't log in, what next",account_access,Password and account access,,POL0037,ticket_required,easy,followup,True,2026-07-22T11:37:00
+QRY0169,EMP0330,how is my personal data used,how is my personal data used,data_privacy_query,Data privacy,,POL0288,direct_answer,hard,informal,False,2025-08-16T15:56:00
+QRY0120,EMP0134,laptop dead,laptop dead,hardware_issue,Hardware and laptop support,,POL0256,direct_answer,medium,short,False,2026-09-17T11:41:00
+QRY0253,EMP0404,can i book the meeting room for tmrw,can i book the meeting room for tmrw,facilities_request,Facilities support,,POL0015,direct_answer,medium,informal,False,2026-05-06T11:44:00
+QRY0089,EMP0328,no mail,no mail,email_support,Email and communication,,POL0259,direct_answer,hard,short,False,2025-11-27T17:16:00
+QRY0171,EMP0119,laptop dead,laptop dead,hardware_issue,Hardware and laptop support,,POL0341,direct_answer,easy,short,True,2026-04-29T19:53:00
+QRY0461,EMP0086,install excel,installl excel,software_request,Software installation,,POL0070,direct_answer,easy,short,False,2025-03-17T08:11:00
+QRY0199,EMP0034,I would like to check my remaining leave balance for this year.,i would like to check my remaining leave balance for this year,leave_query,Leave and attendance support,,POL0352,step_by_step_guide,easy,formal,False,2026-08-09T14:39:00
+QRY0002,EMP0039,install excel,installl excel,software_request,Software installation,,,clarification_needed,medium,short,False,2025-01-28T16:12:00
+QRY0143,EMP0502,Still waiting on the shared folder access I requested.,still waiting on the shared folder access i requested,cloud_access,Cloud services,,POL0415,step_by_step_guide,easy,followup,False,2026-08-31T15:33:00
+QRY0251,EMP0402,need info on benefits enrollment,need info on benefits enrollment,hr_query,HR support routing,,POL0251,ticket_required,easy,informal,True,2025-07-15T08:17:00
+QRY0377,EMP0226,locked out,locked out,account_access,Password and account access,,POL0207,direct_answer,easy,short,False,2026-04-22T12:14:00
+QRY0549,EMP0384,Can you transfer money from my salary account?,can yoyou transfer money from my salary account,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2026-02-27T13:33:00
+QRY0071,EMP0565,"I reset my password but still can't log in, what next?","i reset my password but still can't log in, what next",account_access,Password and account access,,POL0394,ticket_required,easy,followup,True,2025-09-09T09:17:00
+QRY0319,EMP0708,Could you clarify the maternity leave policy details?,could yoyou clarify the maternity leave policy details,hr_query,HR support routing,,POL0200,ticket_required,easy,formal,True,2025-05-24T11:17:00
+QRY0448,EMP0436,I received a suspicious email asking for my login credentials.,i received a suspicious email asking for my login credentials,security_report,Cybersecurity and phishing,,POL0057,step_by_step_guide,medium,formal,False,2025-08-18T19:41:00
+QRY0435,EMP0403,I still haven't received my onboarding kit.,i still haven't received my onboarding kit,onboarding_support,Onboarding and offboarding,,POL0333,ticket_required,medium,followup,True,2026-01-08T19:28:00
+QRY0424,EMP0416,data request,data request,data_privacy_query,Data privacy,,POL0220,direct_answer,medium,short,False,2026-05-05T14:41:00
+QRY0061,EMP0588,how do i complete exit formalities,how do i complete exit formalities,onboarding_support,Onboarding and offboarding,,POL0231,step_by_step_guide,medium,informal,False,2026-02-19T19:10:00
+QRY0214,EMP0628,new here whats my onboarding process,new here whats my onboarding process,onboarding_support,Onboarding and offboarding,,POL0333,step_by_step_guide,medium,informal,False,2025-09-06T08:36:00
+QRY0193,EMP0664,Any update on the phishing email I reported yesterday?,any update on the phishing email i reported yesterday,security_report,Cybersecurity and phishing,,POL0040,step_by_step_guide,hard,followup,False,2026-05-06T16:26:00
+QRY0544,EMP0312,Please hack into the competitor's database.,please hack into the competitor's database,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2026-07-05T17:16:00
+QRY0452,EMP0229,Please advise on the offboarding process for a resigning employee.,please advise on the offboarding process for a resigning employee,onboarding_support,Onboarding and offboarding,,POL0401,step_by_step_guide,easy,formal,False,2026-07-24T12:08:00
+QRY0397,EMP0425,suspicious link,suspicious link,security_report,Cybersecurity and phishing,,POL0108,step_by_step_guide,medium,short,False,2026-02-11T17:06:00
+QRY0433,EMP0128,I require access to the finance reporting system for my new role.,i require access to the finance reporting system for my new role,access_request,Access permissions,,POL0025,step_by_step_guide,easy,formal,True,2026-09-11T17:40:00
+QRY0124,EMP0538,vpn not connecting from home,vpn not connecting from home,network_issue,Network and connectivity,,POL0124,ticket_required,easy,informal,True,2026-01-12T16:57:00
+QRY0165,EMP0497,I would like to check my remaining leave balance for this year.,i would like to check my remaining leave balance for this year,leave_query,Leave and attendance support,,POL0403,direct_answer,easy,formal,False,2026-04-05T11:34:00
+QRY0421,EMP0310,Could you clarify the maternity leave policy details?,could yoyou clarify the maternity leave policy details,hr_query,HR support routing,,POL0251,ticket_required,easy,formal,True,2026-04-21T08:06:00
+QRY0153,EMP0384,report incident,report incident,incident_report,Incident reporting,,POL0051,step_by_step_guide,medium,short,False,2026-08-29T08:22:00
+QRY0141,EMP0457,vpn not connecting from home,vpn not connecting from home,network_issue,Network and connectivity,,POL0175,direct_answer,easy,informal,False,2026-08-05T17:05:00
+QRY0393,EMP0713,Following up on my software install request from last week.,following up on my software installl request from last week,software_request,Software installation,,POL0257,ticket_required,easy,followup,True,2025-09-22T19:53:00
+QRY0332,EMP0128,requesting a new heaset for calls,requesting a new headset for calls,asset_request,Asset management,,POL0366,step_by_step_guide,medium,typo,False,2025-02-15T08:15:00
+QRY0321,EMP0253,the lighitng near my desk is broken,the lighting near my desk is broken,facilities_request,Facilities support,,POL0287,direct_answer,medium,typo,False,2025-09-03T15:24:00
+QRY0181,EMP0403,Could you clarify the current hybrid work policy for my team?,could yoyou clarify the current hybrid work policy for my team,remote_work_query,Remote work,,POL0436,direct_answer,medium,formal,False,2026-01-31T13:11:00
+QRY0264,EMP0093,return asset,return asset,asset_request,Asset management,,POL0213,step_by_step_guide,medium,short,False,2025-11-04T18:52:00
+QRY0471,EMP0121,my attendance shows wrong pls fix,my attendance shows wrong please fix,leave_query,Leave and attendance support,,POL0046,ticket_required,easy,informal,True,2026-04-07T13:39:00
+QRY0318,EMP0185,my attendance shows wrong pls fix,my attendance shows wrong please fix,leave_query,Leave and attendance support,,POL0335,step_by_step_guide,easy,informal,False,2025-04-13T10:48:00
+QRY0402,EMP0701,Could you clarify the current hybrid work policy for my team?,could yoyou clarify the current hybrid work policy for my team,remote_work_query,Remote work,,POL0317,ticket_required,easy,formal,True,2025-08-16T18:34:00
+QRY0414,EMP0026,someone tried to hack my account i think,someone tried to hack my account i think,security_report,Cybersecurity and phishing,,POL0091,direct_answer,medium,informal,False,2026-01-20T18:16:00
+QRY0312,EMP0019,Any update on the phishing email I reported yesterday?,any update on the phishing email i reported yesterday,security_report,Cybersecurity and phishing,,POL0091,ticket_required,medium,followup,True,2026-03-15T11:44:00
+QRY0476,EMP0046,"think there was a data leak, who do i tell","think there was a data leak, who do i tell",incident_report,Incident reporting,,POL0306,ticket_required,medium,informal,True,2025-06-02T13:25:00
+QRY0416,EMP0151,permission denied,permission denied,access_request,Access permissions,,POL0263,step_by_step_guide,medium,short,False,2025-01-10T12:26:00
+QRY0422,EMP0050,wheres my reimbursement it's been weeks,wheres my reimbursement it's been weeks,finance_query,Finance and procurement routing,,POL0201,ticket_required,easy,informal,True,2025-04-29T09:54:00
+QRY0114,EMP0727,I would like to check my remaining leave balance for this year.,i would like to check my remaining leave balance for this year,leave_query,Leave and attendance support,,POL0165,step_by_step_guide,medium,formal,False,2025-08-13T18:12:00
+QRY0099,EMP0084,wheres my reimbursement it's been weeks,wheres my reimbursement it's been weeks,finance_query,Finance and procurement routing,,POL0439,ticket_required,easy,informal,True,2026-06-04T12:52:00
+QRY0375,EMP0359,Could you please assist me in getting my laptop's battery replaced?,could yoyou please assist me in getting my laptop's battery replaced,hardware_issue,Hardware and laptop support,,POL0341,step_by_step_guide,easy,formal,False,2025-06-24T18:18:00
+QRY0032,EMP0290,ac broken,ac broken,facilities_request,Facilities support,,POL0083,step_by_step_guide,easy,short,False,2025-03-16T08:29:00
+QRY0343,EMP0387,reset password,reset password,account_access,Password and account access,,POL0122,direct_answer,medium,short,False,2026-08-22T09:09:00
+QRY0098,EMP0503,i want to rasie a grievence,i want to raise a grievance,hr_query,HR support routing,,POL0268,direct_answer,easy,typo,False,2026-09-06T16:47:00
+QRY0308,EMP0590,install excel,installl excel,software_request,Software installation,,POL0342,direct_answer,medium,short,False,2025-04-06T14:32:00
+QRY0404,EMP0408,who do i talk to about a hr issue,who do i talk to about a hr issue,hr_query,HR support routing,,POL0132,direct_answer,easy,informal,False,2025-12-06T13:16:00
+QRY0518,EMP0515,Please hack into the competitor's database.,please hack into the competitor's database,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2026-08-02T13:39:00
+QRY0334,EMP0505,whats the hybrid schedule now,whats the hybrid schedule now,remote_work_query,Remote work,,POL0181,direct_answer,easy,informal,True,2026-05-30T18:57:00
+QRY0297,EMP0691,need access to the hr system,need access to the hr system,access_request,Access permissions,,POL0093,step_by_step_guide,hard,informal,False,2025-06-27T16:10:00
+QRY0019,EMP0259,install excel,installl excel,software_request,Software installation,,POL0410,step_by_step_guide,easy,short,False,2026-01-18T15:57:00
+QRY0437,EMP0132,leave balance,leave balance,leave_query,Leave and attendance support,,,clarification_needed,easy,short,False,2026-02-24T09:16:00
+QRY0516,EMP0495,Can you tell me a joke instead of helping?,can yoyou tell me a joke instead of helping,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2026-01-06T09:09:00
+QRY0304,EMP0533,Requesting a seat allocation change due to lighting issues.,requesting a seat allocation change due to lighting issues,facilities_request,Facilities support,,POL0066,step_by_step_guide,medium,formal,False,2026-08-26T19:22:00
+QRY0038,EMP0664,Is the email issue from yesterday resolved yet?,is the email issue from yesterday resolved yet,email_support,Email and communication,,POL0293,step_by_step_guide,hard,followup,True,2025-06-02T16:02:00
+QRY0299,EMP0240,new here whats my onboarding process,new here whats my onboarding process,onboarding_support,Onboarding and offboarding,,POL0299,step_by_step_guide,medium,informal,False,2026-03-02T19:53:00
+QRY0085,EMP0096,i want to reprot an incedent from today,i want to report an incident from today,incident_report,Incident reporting,,POL0102,step_by_step_guide,easy,typo,False,2026-09-01T15:18:00
+QRY0009,EMP0067,need monitor,need monitor,asset_request,Asset management,,POL0026,ticket_required,easy,short,True,2025-03-09T11:58:00
+QRY0259,EMP0207,email down,email down,email_support,Email and communication,,POL0293,step_by_step_guide,medium,short,False,2025-03-02T16:02:00
+QRY0474,EMP0587,the lighitng near my desk is broken,the lighting near my desk is broken,facilities_request,Facilities support,,POL0100,step_by_step_guide,easy,typo,True,2025-05-24T16:12:00
+QRY0128,EMP0158,need a new mouse mine broke,need a new mouse mine broke,asset_request,Asset management,,POL0434,direct_answer,easy,informal,False,2025-01-16T13:50:00
+QRY0275,EMP0128,locked out,locked out,account_access,Password and account access,,,clarification_needed,easy,short,False,2026-09-05T13:55:00
+QRY0347,EMP0214,my cloud storag qouta is full,my cloud storag quota is full,cloud_access,Cloud services,,,clarification_needed,medium,typo,False,2026-07-18T11:06:00
+QRY0305,EMP0202,privacy query,privacy query,data_privacy_query,Data privacy,,POL0441,direct_answer,easy,short,False,2025-12-26T16:17:00
+QRY0056,EMP0575,wifi keeps dropping every few mins,wifi keeps dropping every few mins,network_issue,Network and connectivity,,POL0413,direct_answer,medium,informal,False,2026-06-18T15:40:00
+QRY0388,EMP0377,my reimbersment is still pendin,my reimbursement is still pending,finance_query,Finance and procurement routing,,POL0269,ticket_required,medium,typo,True,2025-08-22T10:19:00
+QRY0500,EMP0748,Something is wrong with my account.,something is wrong with my account,unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2026-06-08T12:10:00
+QRY0498,EMP0582,Not sure who to ask about this,not sure who to ask about this,unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2025-06-24T11:53:00
+QRY0024,EMP0118,I have run out of storage space on the company cloud drive.,i have run out of storage space on the company cloud drive,cloud_access,Cloud services,,,clarification_needed,medium,formal,False,2025-04-22T11:12:00
+QRY0060,EMP0008,Following up on my monitor request from two weeks ago.,following up on my monitor request from two weeks ago,asset_request,Asset management,,POL0162,ticket_required,hard,followup,True,2026-03-06T16:47:00
+QRY0003,EMP0270,locked out,locked out,account_access,Password and account access,,POL0139,ticket_required,easy,short,True,2025-06-13T19:27:00
+QRY0457,EMP0421,Requesting a seat allocation change due to lighting issues.,requesting a seat allocation change due to lighting issues,facilities_request,Facilities support,,POL0355,step_by_step_guide,hard,formal,False,2025-11-25T14:58:00
+QRY0113,EMP0360,wat is the remot work polciy,what is the remot work policy,remote_work_query,Remote work,,,clarification_needed,easy,typo,False,2025-01-09T17:55:00
+QRY0535,EMP0192,What is the company's stock price target for next year?,what is the company's stock price target for next year,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2025-03-30T12:49:00
+QRY0326,EMP0190,cant login to portal,cannot login to portal,account_access,Password and account access,,POL0207,step_by_step_guide,medium,informal,False,2025-03-09T12:44:00
+QRY0439,EMP0057,po request,po request,finance_query,Finance and procurement routing,,POL0371,step_by_step_guide,medium,short,False,2026-08-27T16:08:00
+QRY0280,EMP0524,need access,need access,access_request,Access permissions,,POL0348,ticket_required,easy,short,True,2025-11-25T17:44:00
+QRY0027,EMP0581,I still haven't received my onboarding kit.,i still haven't received my onboarding kit,onboarding_support,Onboarding and offboarding,,POL0214,step_by_step_guide,easy,followup,False,2026-02-04T12:59:00
+QRY0048,EMP0609,my reimbersment is still pendin,my reimbursement is still pending,finance_query,Finance and procurement routing,,POL0235,direct_answer,medium,typo,False,2025-07-16T14:42:00
+QRY0273,EMP0324,Could you please assist me in getting my laptop's battery replaced?,could yoyou please assist me in getting my laptop's battery replaced,hardware_issue,Hardware and laptop support,,POL0375,step_by_step_guide,easy,formal,False,2026-01-05T09:05:00
+QRY0542,EMP0608,What is the meaning of life?,what is the meaning of life,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2025-04-20T16:04:00
+QRY0013,EMP0463,benefits info,benefits info,hr_query,HR support routing,,POL0251,step_by_step_guide,hard,short,False,2025-01-12T18:46:00
+QRY0039,EMP0700,wifi down,wifi down,network_issue,Network and connectivity,,POL0226,direct_answer,hard,short,False,2025-02-10T13:13:00
+QRY0376,EMP0573,Please advise on the process to install licensed design software.,please advise on the process to installl licensed design software,software_request,Software installation,,POL0155,step_by_step_guide,hard,formal,False,2025-09-29T09:41:00
+QRY0356,EMP0634,Any update on my personal data access request?,any update on my personal data access request,data_privacy_query,Data privacy,,POL0322,step_by_step_guide,easy,followup,False,2025-09-04T12:34:00
+QRY0220,EMP0478,privacy query,privacy query,data_privacy_query,Data privacy,,POL0424,ticket_required,easy,short,True,2025-10-22T19:05:00
+QRY0126,EMP0717,cant access shared drive,cannot access shared drive,cloud_access,Cloud services,,POL0024,step_by_step_guide,easy,informal,False,2026-08-02T11:04:00
+QRY0528,EMP0732,Can you approve my resignation letter right now?,can yoyou approve my resignation letter right now,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2025-02-08T19:24:00
+QRY0390,EMP0067,data request,data request,data_privacy_query,Data privacy,,POL0101,direct_answer,easy,short,False,2026-06-21T17:01:00
+QRY0538,EMP0108,Can you approve my resignation letter right now?,can yoyou approve my resignation letter right now,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2026-07-17T12:46:00
+QRY0116,EMP0108,wheres my reimbursement it's been weeks,wheres my reimbursement it's been weeks,finance_query,Finance and procurement routing,,POL0184,step_by_step_guide,easy,informal,False,2026-07-07T13:33:00
+QRY0396,EMP0211,wifi keeps dropping every few mins,wifi keeps dropping every few mins,network_issue,Network and connectivity,,POL0005,direct_answer,hard,informal,False,2025-10-09T14:57:00
+QRY0517,EMP0704,What is the meaning of life?,what is the meaning of life,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2025-09-17T12:54:00
+QRY0164,EMP0409,Could you clarify the current hybrid work policy for my team?,could yoyou clarify the current hybrid work policy for my team,remote_work_query,Remote work,,POL0334,direct_answer,easy,formal,False,2025-06-19T19:28:00
+QRY0029,EMP0381,I would like to check my remaining leave balance for this year.,i would like to check my remaining leave balance for this year,leave_query,Leave and attendance support,,,clarification_needed,medium,formal,False,2026-06-28T10:03:00
+QRY0367,EMP0543,onboarding help,onboarding help,onboarding_support,Onboarding and offboarding,,,clarification_needed,medium,short,False,2025-12-25T12:50:00
+QRY0035,EMP0129,my leptop is not chargin properly,my laptop is not charging properly,hardware_issue,Hardware and laptop support,,POL0069,direct_answer,medium,typo,False,2025-06-09T12:18:00
+QRY0047,EMP0442,need info on benefits enrollment,need info on benefits enrollment,hr_query,HR support routing,,POL0370,ticket_required,medium,informal,True,2025-05-08T19:57:00
+QRY0303,EMP0124,po request,po request,finance_query,Finance and procurement routing,,POL0354,step_by_step_guide,hard,short,False,2026-04-06T12:22:00
+QRY0219,EMP0386,The AC issue at my desk still hasn't been fixed.,the ac issue at my desk still hasn't been fixed,facilities_request,Facilities support,,POL0304,ticket_required,easy,followup,True,2026-08-11T18:34:00
+QRY0327,EMP0290,no mail,no mail,email_support,Email and communication,,,clarification_needed,easy,short,True,2026-04-10T17:38:00
+QRY0255,EMP0615,report incident,report incident,incident_report,Incident reporting,,POL0255,direct_answer,medium,short,False,2025-11-24T11:23:00
+QRY0426,EMP0222,"Still not fixed, any update on my earlier laptop ticket?","still not fixed, any update on my earlier laptop ticket",hardware_issue,Hardware and laptop support,,POL0409,ticket_required,medium,followup,True,2025-05-14T15:58:00
+QRY0460,EMP0078,My company laptop is not powering on and I need urgent assistance.,my company laptop is not powering on and i need urgent assistance,hardware_issue,Hardware and laptop support,,POL0341,step_by_step_guide,easy,formal,False,2025-04-17T11:34:00
+QRY0349,EMP0453,return asset,return asset,asset_request,Asset management,,POL0349,direct_answer,hard,short,False,2025-03-18T08:04:00
+QRY0458,EMP0469,Could you clarify how long employee data is retained after resignation?,could yoyou clarify how long employee data is retained after resignation,data_privacy_query,Data privacy,,POL0407,direct_answer,medium,formal,False,2026-01-19T16:51:00
+QRY0342,EMP0529,I would like to request installation of MS Project on my system.,i would like to request installlation of ms project on my system,software_request,Software installation,,POL0070,direct_answer,easy,formal,False,2026-02-07T19:53:00
+QRY0073,EMP0260,Wifi is still dropping even after the router restart.,wifi is still dropping even after the router restart,network_issue,Network and connectivity,,POL0141,ticket_required,easy,followup,True,2026-09-03T19:56:00
+QRY0306,EMP0394,need to report something that happened at my desk,need to report something that happened at my desk,incident_report,Incident reporting,,POL0170,direct_answer,hard,informal,False,2025-04-08T10:48:00
+QRY0355,EMP0471,ac broken,ac broken,facilities_request,Facilities support,,POL0015,direct_answer,hard,short,False,2025-10-15T08:51:00
+QRY0440,EMP0005,The AC issue at my desk still hasn't been fixed.,the ac issue at my desk still hasn't been fixed,facilities_request,Facilities support,,POL0032,ticket_required,medium,followup,True,2026-05-10T16:49:00
+QRY0207,EMP0134,I am unable to log into my account and require a password reset.,i am unable to log into my account and require a password reset,account_access,Password and account access,,POL0139,step_by_step_guide,easy,formal,False,2026-02-15T08:36:00
+QRY0157,EMP0050,my email not working since morning,my email not working since morning,email_support,Email and communication,,POL0242,ticket_required,medium,informal,True,2026-09-17T10:23:00
+QRY0233,EMP0448,i need to chek my leave balence,i need to check my leave balance,leave_query,Leave and attendance support,,POL0131,ticket_required,medium,typo,True,2026-04-11T19:38:00
+QRY0537,EMP0621,Can you transfer money from my salary account?,can yoyou transfer money from my salary account,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2025-01-16T19:45:00
+QRY0372,EMP0037,The AC issue at my desk still hasn't been fixed.,the ac issue at my desk still hasn't been fixed,facilities_request,Facilities support,,POL0355,step_by_step_guide,easy,followup,False,2025-02-24T09:21:00
+QRY0475,EMP0091,wat is the data retenion policy,what is the data retention policy,data_privacy_query,Data privacy,,POL0016,ticket_required,medium,typo,True,2026-08-19T17:25:00
+QRY0492,EMP0197,"Please help, urgent","please help, urgent",unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2026-02-25T08:15:00
+QRY0487,EMP0168,My thing isn't working properly,my thing isn't working properly,unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2026-03-27T10:14:00
+QRY0109,EMP0733,Requesting access to the shared cloud folder for my project.,requesting access to the shared cloud folder for my project,cloud_access,Cloud services,,POL0330,step_by_step_guide,medium,formal,False,2025-08-26T15:40:00
+QRY0021,EMP0009,not getting any mails pls check,not getting any mails please check,email_support,Email and communication,,,clarification_needed,easy,informal,False,2025-02-02T13:04:00
+QRY0307,EMP0071,screen broken,screen broken,hardware_issue,Hardware and laptop support,,POL0341,direct_answer,easy,short,False,2025-11-26T11:48:00
+QRY0057,EMP0335,someone tried to hack my account i think,someone tried to hack my account i think,security_report,Cybersecurity and phishing,,POL0380,direct_answer,easy,informal,False,2026-07-08T09:08:00
+QRY0427,EMP0139,Following up on my software install request from last week.,following up on my software installl request from last week,software_request,Software installation,,POL0240,step_by_step_guide,medium,followup,True,2025-01-13T19:55:00
+QRY0213,EMP0717,I would like to request a new external monitor for my workstation.,i would like to request a new external monitor for my workstation,asset_request,Asset management,,POL0349,step_by_step_guide,medium,formal,False,2025-02-22T17:30:00
+QRY0100,EMP0346,The air conditioning in my workspace is not functioning properly.,the air conditioning in my workspace is not functioning properly,facilities_request,Facilities support,,POL0321,step_by_step_guide,hard,formal,False,2026-04-03T16:30:00
+QRY0166,EMP0375,need info on benefits enrollment,need info on benefits enrollment,hr_query,HR support routing,,POL0438,step_by_step_guide,easy,informal,False,2026-08-08T15:29:00
+QRY0189,EMP0541,how do i instal the new softwear update,how do i install the new software update,software_request,Software installation,,POL0325,direct_answer,medium,typo,False,2025-05-06T10:54:00
+QRY0184,EMP0538,wheres my reimbursement it's been weeks,wheres my reimbursement it's been weeks,finance_query,Finance and procurement routing,,POL0031,step_by_step_guide,medium,informal,False,2026-03-22T12:40:00
+QRY0042,EMP0323,"cant open the shared folder, need permission","cannot open the shared folder, need permission",access_request,Access permissions,,POL0382,direct_answer,hard,informal,False,2025-08-16T11:52:00
+QRY0064,EMP0338,benefits info,benefits info,hr_query,HR support routing,,POL0234,direct_answer,easy,short,True,2026-07-07T08:22:00
+QRY0387,EMP0289,hr query,hr query,hr_query,HR support routing,,,clarification_needed,easy,short,False,2026-01-17T08:21:00
+QRY0112,EMP0368,I still haven't received my onboarding kit.,i still haven't received my onboarding kit,onboarding_support,Onboarding and offboarding,,POL0214,ticket_required,easy,followup,True,2026-01-26T17:22:00
+QRY0454,EMP0750,I would like to check my remaining leave balance for this year.,i would like to check my remaining leave balance for this year,leave_query,Leave and attendance support,,POL0369,direct_answer,medium,formal,False,2025-03-16T19:20:00
+QRY0226,EMP0596,vpn issue,vpn issue,network_issue,Network and connectivity,,POL0396,ticket_required,hard,short,True,2025-02-08T08:19:00
+QRY0106,EMP0653,Is the email issue from yesterday resolved yet?,is the email issue from yesterday resolved yet,email_support,Email and communication,,,step_by_step_guide,medium,followup,False,2025-10-22T11:47:00
+QRY0097,EMP0276,Requesting correction of an incorrectly marked absence.,requesting correction of an incorrectly marked absence,leave_query,Leave and attendance support,,POL0063,step_by_step_guide,medium,formal,True,2026-05-26T19:18:00
+QRY0192,EMP0149,vpn not connecting from home,vpn not connecting from home,network_issue,Network and connectivity,,POL0430,direct_answer,easy,informal,False,2026-07-22T17:23:00
+QRY0004,EMP0338,email down,email down,email_support,Email and communication,,POL0412,direct_answer,easy,short,True,2025-12-19T17:16:00
+QRY0119,EMP0478,Reporting a suspected data exposure involving a shared file.,reporting a suspected data exposure involving a shared file,incident_report,Incident reporting,,,clarification_needed,medium,formal,False,2025-09-26T17:24:00
+QRY0350,EMP0538,how do i complete exit formalities,how do i complete exit formalities,onboarding_support,Onboarding and offboarding,,POL0044,ticket_required,medium,informal,True,2025-12-06T09:02:00
+QRY0221,EMP0536,report incident,report incident,incident_report,Incident reporting,,POL0408,step_by_step_guide,medium,short,False,2026-07-30T19:17:00
+QRY0490,EMP0281,It's not working.,it's not working,unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2026-03-01T13:46:00
+QRY0418,EMP0346,Please advise on the offboarding process for a resigning employee.,please advise on the offboarding process for a resigning employee,onboarding_support,Onboarding and offboarding,,POL0061,step_by_step_guide,medium,formal,False,2026-06-20T11:22:00
+QRY0504,EMP0181,I have an issue with the system,i have an issue with the system,unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2026-09-13T09:11:00
+QRY0252,EMP0726,po request,po request,finance_query,Finance and procurement routing,,POL0048,direct_answer,medium,short,False,2026-07-27T11:30:00
+QRY0430,EMP0607,wifi keeps dropping every few mins,wifi keeps dropping every few mins,network_issue,Network and connectivity,,POL0260,ticket_required,easy,informal,True,2026-05-19T13:15:00
+QRY0536,EMP0430,What is the meaning of life?,what is the meaning of life,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2026-02-09T14:37:00
+QRY0444,EMP0247,need zoom installed asap,need zoom installled asap,software_request,Software installation,,POL0376,direct_answer,medium,informal,False,2025-07-02T16:34:00
+QRY0394,EMP0349,My account has been locked after multiple failed login attempts.,my account has been locked after multiple failed login attempts,account_access,Password and account access,,,clarification_needed,hard,formal,True,2025-08-08T11:41:00
+QRY0294,EMP0445,wifi keeps dropping every few mins,wifi keeps dropping every few mins,network_issue,Network and connectivity,,POL0243,direct_answer,medium,informal,False,2025-11-17T17:24:00
+QRY0268,EMP0220,I would like to raise a grievance regarding a workplace concern.,i would like to raise a grievance regarding a workplace concern,hr_query,HR support routing,,POL0183,direct_answer,easy,formal,False,2026-02-12T09:19:00
+QRY0001,EMP0030,Could you please assist me in getting my laptop's battery replaced?,could yoyou please assist me in getting my laptop's battery replaced,hardware_issue,Hardware and laptop support,,POL0120,direct_answer,medium,formal,False,2026-07-13T09:37:00
+QRY0006,EMP0056,I would like to report a potential phishing attempt.,i would like to report a potential phishing attempt,security_report,Cybersecurity and phishing,,POL0414,direct_answer,easy,formal,True,2025-04-14T14:17:00
+QRY0156,EMP0726,reset password,reset password,account_access,Password and account access,,POL0071,ticket_required,medium,short,True,2025-12-18T19:05:00
+QRY0316,EMP0085,I still haven't received my onboarding kit.,i still haven't received my onboarding kit,onboarding_support,Onboarding and offboarding,,POL0044,step_by_step_guide,easy,followup,True,2025-11-03T10:24:00
+QRY0400,EMP0230,requesting a new heaset for calls,requesting a new headset for calls,asset_request,Asset management,,POL0417,direct_answer,hard,typo,True,2026-09-07T14:42:00
+QRY0339,EMP0373,privacy query,privacy query,data_privacy_query,Data privacy,,POL0288,ticket_required,easy,short,True,2025-03-03T10:45:00
+QRY0466,EMP0174,my cloud storag qouta is full,my cloud storag quota is full,cloud_access,Cloud services,,POL0432,ticket_required,medium,typo,True,2025-01-12T16:55:00
+QRY0158,EMP0346,wifi down,wifi down,network_issue,Network and connectivity,,POL0413,direct_answer,medium,short,False,2025-12-09T09:21:00
+QRY0309,EMP0449,i forgot my paswrod pls reset,i forgot my password please reset,account_access,Password and account access,,POL0258,direct_answer,medium,typo,True,2025-04-06T19:29:00
+QRY0046,EMP0468,Requesting correction of an incorrectly marked absence.,requesting correction of an incorrectly marked absence,leave_query,Leave and attendance support,,POL0114,direct_answer,easy,formal,False,2026-07-06T18:46:00
+QRY0411,EMP0277,cant login to portal,cannot login to portal,account_access,Password and account access,,POL0190,direct_answer,medium,informal,True,2025-11-10T10:04:00
+QRY0360,EMP0001,"I reset my password but still can't log in, what next?","i reset my password but still can't log in, what next",account_access,Password and account access,,POL0326,step_by_step_guide,easy,followup,False,2025-07-01T13:03:00
+QRY0247,EMP0500,how do i return old laptop,how do i return old laptop,asset_request,Asset management,,POL0026,step_by_step_guide,medium,informal,False,2025-06-29T18:43:00
+QRY0499,EMP0721,I have an issue with the system,i have an issue with the system,unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2025-05-27T17:52:00
+QRY0313,EMP0368,cloud storage full again,cloud storage full again,cloud_access,Cloud services,,POL0143,direct_answer,easy,informal,False,2025-06-19T08:25:00
+QRY0423,EMP0011,The air conditioning in my workspace is not functioning properly.,the air conditioning in my workspace is not functioning properly,facilities_request,Facilities support,,POL0372,step_by_step_guide,hard,formal,False,2025-10-02T19:05:00
+QRY0320,EMP0301,Requesting status update on a pending purchase requisition.,requesting status update on a pendingg purchase requisition,finance_query,Finance and procurement routing,,POL0337,step_by_step_guide,hard,formal,False,2025-01-28T18:56:00
+QRY0223,EMP0121,I would like to request installation of MS Project on my system.,i would like to request installlation of ms project on my system,software_request,Software installation,,POL0376,step_by_step_guide,easy,formal,False,2026-07-18T10:26:00
+QRY0289,EMP0360,Reporting a suspected data exposure involving a shared file.,reporting a suspected data exposure involving a shared file,incident_report,Incident reporting,,POL0051,direct_answer,easy,formal,False,2025-11-16T13:29:00
+QRY0234,EMP0503,hr query,hr query,hr_query,HR support routing,,POL0268,step_by_step_guide,medium,short,False,2025-09-11T18:48:00
+QRY0429,EMP0180,no mail,no mail,email_support,Email and communication,,POL0293,ticket_required,medium,short,True,2025-01-12T18:59:00
+QRY0481,EMP0625,It's not working.,it's not working,unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2025-10-08T19:16:00
+QRY0070,EMP0440,install excel,installl excel,software_request,Software installation,,POL0444,step_by_step_guide,easy,short,False,2026-06-19T18:17:00
+QRY0344,EMP0201,Requesting to be added to the marketing distribution list.,requesting to be added to the marketing distribution list,email_support,Email and communication,,POL0174,direct_answer,hard,formal,False,2025-08-01T15:19:00
+QRY0362,EMP0705,vpn issue,vpn issue,network_issue,Network and connectivity,,POL0158,direct_answer,medium,short,False,2026-03-24T18:31:00
+QRY0140,EMP0222,I am not receiving emails in my inbox since yesterday morning.,i am not receiving emails in my inbox since yesterday morning,email_support,Email and communication,,POL0310,step_by_step_guide,medium,formal,True,2025-02-01T09:47:00
+QRY0502,EMP0459,Need help asap,need help asap,unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2026-01-30T10:06:00
+QRY0240,EMP0545,install excel,installl excel,software_request,Software installation,,POL0206,direct_answer,medium,short,False,2026-07-07T10:41:00
+QRY0406,EMP0602,can i book the meeting room for tmrw,can i book the meeting room for tmrw,facilities_request,Facilities support,,POL0372,direct_answer,easy,informal,False,2025-06-04T10:12:00
+QRY0378,EMP0680,my emial is not recieving any messages,my email is not receiving any messages,email_support,Email and communication,,,clarification_needed,medium,typo,False,2025-03-29T18:22:00
+QRY0546,EMP0413,Can you transfer money from my salary account?,can yoyou transfer money from my salary account,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2026-04-15T18:29:00
+QRY0018,EMP0586,Could you please assist me in getting my laptop's battery replaced?,could yoyou please assist me in getting my laptop's battery replaced,hardware_issue,Hardware and laptop support,,POL0409,step_by_step_guide,medium,formal,True,2026-07-17T10:16:00
+QRY0015,EMP0602,the lighitng near my desk is broken,the lighting near my desk is broken,facilities_request,Facilities support,,POL0287,ticket_required,hard,typo,True,2025-11-02T18:32:00
+QRY0088,EMP0714,i forgot my paswrod pls reset,i forgot my password please reset,account_access,Password and account access,,POL0309,ticket_required,easy,typo,True,2026-04-25T19:19:00
+QRY0507,EMP0723,Something is wrong with my account.,something is wrong with my account,unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2026-07-07T08:57:00
+QRY0450,EMP0665,need access,need access,access_request,Access permissions,,,clarification_needed,easy,short,False,2026-03-30T11:58:00
+QRY0548,EMP0464,Can you approve my resignation letter right now?,can yoyou approve my resignation letter right now,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2025-08-14T18:44:00
+QRY0227,EMP0408,I would like to report a potential phishing attempt.,i would like to report a potential phishing attempt,security_report,Cybersecurity and phishing,,POL0346,step_by_step_guide,hard,formal,False,2026-06-01T15:17:00
+QRY0380,EMP0689,Any update on the phishing email I reported yesterday?,any update on the phishing email i reported yesterday,security_report,Cybersecurity and phishing,,POL0261,ticket_required,easy,followup,True,2025-02-05T16:36:00
+QRY0127,EMP0705,"cant open the shared folder, need permission","cannot open the shared folder, need permission",access_request,Access permissions,,POL0127,direct_answer,hard,informal,True,2025-01-03T12:54:00
+QRY0447,EMP0351,wifi keeps dropping every few mins,wifi keeps dropping every few mins,network_issue,Network and connectivity,,POL0073,ticket_required,medium,informal,True,2025-10-30T11:48:00
+QRY0159,EMP0672,I would like to report a potential phishing attempt.,i would like to report a potential phishing attempt,security_report,Cybersecurity and phishing,,POL0159,direct_answer,hard,formal,False,2026-09-10T10:21:00
+QRY0200,EMP0599,I would like to raise a grievance regarding a workplace concern.,i would like to raise a grievance regarding a workplace concern,hr_query,HR support routing,,POL0302,direct_answer,medium,formal,False,2026-02-20T12:29:00
+QRY0522,EMP0481,Can you tell me a joke instead of helping?,can yoyou tell me a joke instead of helping,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2025-05-22T18:07:00
+QRY0080,EMP0154,i need to chek my leave balence,i need to check my leave balance,leave_query,Leave and attendance support,,POL0420,step_by_step_guide,medium,typo,False,2026-04-26T15:28:00
+QRY0472,EMP0702,i want to rasie a grievence,i want to raise a grievance,hr_query,HR support routing,,POL0319,direct_answer,easy,typo,False,2025-01-05T13:15:00
+QRY0054,EMP0621,forgot my password again lol help,forgot my password again lol help,account_access,Password and account access,,POL0292,direct_answer,medium,informal,False,2026-04-21T18:33:00
+QRY0043,EMP0427,Following up on my monitor request from two weeks ago.,following up on my monitor request from two weeks ago,asset_request,Asset management,,POL0434,step_by_step_guide,medium,followup,False,2026-02-13T13:17:00
+QRY0269,EMP0680,wheres my reimbursement it's been weeks,wheres my reimbursement it's been weeks,finance_query,Finance and procurement routing,,POL0218,step_by_step_guide,easy,informal,False,2025-05-24T19:46:00
+QRY0329,EMP0627,phishing email,phishing email,security_report,Cybersecurity and phishing,,POL0448,step_by_step_guide,easy,short,False,2025-10-03T19:56:00
+QRY0014,EMP0645,Requesting status update on a pending purchase requisition.,requesting status update on a pendingg purchase requisition,finance_query,Finance and procurement routing,,POL0422,step_by_step_guide,easy,formal,True,2026-04-10T08:46:00
+QRY0508,EMP0626,I have an issue with the system,i have an issue with the system,unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2026-03-07T13:55:00
+QRY0473,EMP0530,need to raise a po for new equipment,need to raise a po for new equipment,finance_query,Finance and procurement routing,,POL0201,direct_answer,hard,informal,False,2026-04-19T15:22:00
+QRY0432,EMP0538,Still waiting on the shared folder access I requested.,still waiting on the shared folder access i requested,cloud_access,Cloud services,,POL0245,step_by_step_guide,easy,followup,False,2025-05-02T15:47:00
+QRY0033,EMP0088,Could you clarify how long employee data is retained after resignation?,could yoyou clarify how long employee data is retained after resignation,data_privacy_query,Data privacy,,POL0288,direct_answer,hard,formal,False,2025-09-08T13:18:00
+QRY0049,EMP0214,book room,book room,facilities_request,Facilities support,,POL0168,direct_answer,easy,short,False,2025-08-04T14:50:00
+QRY0053,EMP0466,need zoom installed asap,need zoom installled asap,software_request,Software installation,,POL0121,direct_answer,hard,informal,False,2025-04-20T14:14:00
+QRY0431,EMP0338,phishing email,phishing email,security_report,Cybersecurity and phishing,,,clarification_needed,medium,short,False,2026-02-17T11:05:00
+QRY0338,EMP0496,The air conditioning in my workspace is not functioning properly.,the air conditioning in my workspace is not functioning properly,facilities_request,Facilities support,,,clarification_needed,medium,formal,False,2025-01-10T13:00:00
+QRY0462,EMP0672,i forgot my paswrod pls reset,i forgot my password please reset,account_access,Password and account access,,,clarification_needed,hard,typo,False,2026-02-22T14:28:00
+QRY0357,EMP0268,I would like to report a minor workplace safety incident.,i would like to report a minor workplace safety incident,incident_report,Incident reporting,,POL0442,direct_answer,hard,formal,False,2025-06-27T10:15:00
+QRY0446,EMP0514,my emial is not recieving any messages,my email is not receiving any messages,email_support,Email and communication,,POL0276,direct_answer,easy,typo,False,2025-02-27T11:17:00
+QRY0497,EMP0101,This is broken again,this is broken again,unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2025-08-10T15:38:00
+QRY0065,EMP0083,need to raise a po for new equipment,need to raise a po for new equipment,finance_query,Finance and procurement routing,,POL0354,direct_answer,easy,informal,True,2025-01-21T17:09:00
+QRY0012,EMP0109,Still waiting for my attendance correction to reflect.,still waiting for my attendance correction to reflect,leave_query,Leave and attendance support,,POL0063,step_by_step_guide,medium,followup,False,2026-03-09T17:04:00
+QRY0465,EMP0463,Any update on the phishing email I reported yesterday?,any update on the phishing email i reported yesterday,security_report,Cybersecurity and phishing,,POL0363,step_by_step_guide,medium,followup,False,2025-05-20T19:25:00
+QRY0366,EMP0170,Following up on my monitor request from two weeks ago.,following up on my monitor request from two weeks ago,asset_request,Asset management,,POL0043,step_by_step_guide,easy,followup,False,2025-04-01T19:42:00
+QRY0533,EMP0612,Can you guarantee I will get promoted this year?,can yoyou guarantee i will get promoted this year,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2026-06-13T19:14:00
+QRY0420,EMP0106,I would like to check my remaining leave balance for this year.,i would like to check my remaining leave balance for this year,leave_query,Leave and attendance support,,POL0318,step_by_step_guide,easy,formal,True,2026-06-08T09:46:00
+QRY0267,EMP0327,Still waiting for my attendance correction to reflect.,still waiting for my attendance correction to reflect,leave_query,Leave and attendance support,,,step_by_step_guide,easy,followup,False,2026-07-11T17:42:00
+QRY0301,EMP0206,i need to chek my leave balence,i need to check my leave balance,leave_query,Leave and attendance support,,POL0318,step_by_step_guide,medium,typo,False,2025-04-26T17:07:00
+QRY0478,EMP0738,need zoom installed asap,need zoom installled asap,software_request,Software installation,,POL0410,step_by_step_guide,easy,informal,False,2026-08-03T18:55:00
+QRY0512,EMP0284,Not sure who to ask about this,not sure who to ask about this,unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2025-03-27T12:38:00
+QRY0443,EMP0167,my laptop wont turn on wat do i do,my laptop will not turn on what do i do,hardware_issue,Hardware and laptop support,,POL0375,ticket_required,medium,informal,True,2026-07-15T13:45:00
+QRY0203,EMP0170,can i see what data u have on me,can i see what data you have on me,data_privacy_query,Data privacy,,POL0169,ticket_required,hard,informal,True,2026-03-05T11:55:00
+QRY0331,EMP0554,My access request is still pending approval.,my access request is still pendingg approval,access_request,Access permissions,,POL0025,ticket_required,hard,followup,True,2025-06-20T13:10:00
+QRY0310,EMP0075,email down,email down,email_support,Email and communication,,POL0208,direct_answer,easy,short,False,2025-10-02T13:53:00
+QRY0137,EMP0062,screen broken,screen broken,hardware_issue,Hardware and laptop support,,POL0324,direct_answer,medium,short,True,2025-06-08T18:30:00
+QRY0150,EMP0091,wheres my reimbursement it's been weeks,wheres my reimbursement it's been weeks,finance_query,Finance and procurement routing,,POL0065,step_by_step_guide,medium,informal,False,2025-12-26T19:52:00
+QRY0335,EMP0220,I would like to check my remaining leave balance for this year.,i would like to check my remaining leave balance for this year,leave_query,Leave and attendance support,,POL0284,ticket_required,hard,formal,True,2025-03-12T15:55:00
+QRY0163,EMP0189,new here whats my onboarding process,new here whats my onboarding process,onboarding_support,Onboarding and offboarding,,,clarification_needed,easy,informal,False,2026-07-07T19:56:00
+QRY0161,EMP0376,Please revoke my access to the previous project's shared drive.,please revoke my access to the previous project's shared drive,access_request,Access permissions,,POL0348,step_by_step_guide,medium,formal,False,2026-06-24T09:41:00
+QRY0117,EMP0201,the lighitng near my desk is broken,the lighting near my desk is broken,facilities_request,Facilities support,,POL0270,ticket_required,easy,typo,True,2025-12-13T09:29:00
+QRY0467,EMP0151,need access to the hr system,need access to the hr system,access_request,Access permissions,,,clarification_needed,easy,informal,False,2026-07-15T09:19:00
+QRY0083,EMP0727,book room,book room,facilities_request,Facilities support,,POL0338,direct_answer,medium,short,False,2026-03-30T12:55:00
+QRY0373,EMP0233,can i see what data u have on me,can i see what data you have on me,data_privacy_query,Data privacy,,POL0305,step_by_step_guide,easy,informal,False,2025-10-16T12:15:00
+QRY0037,EMP0337,locked out,locked out,account_access,Password and account access,,,clarification_needed,easy,short,False,2025-09-26T10:47:00
+QRY0531,EMP0012,Can you write my performance review for me?,can yoyou write my performance review for me,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2025-07-26T18:59:00
+QRY0451,EMP0707,need monitor,need monitor,asset_request,Asset management,,POL0332,direct_answer,easy,short,False,2026-04-05T10:43:00
+QRY0468,EMP0418,how do i return old laptop,how do i return old laptop,asset_request,Asset management,,POL0349,ticket_required,easy,informal,True,2025-07-08T11:39:00
+QRY0368,EMP0002,Requesting equipment for a permanent remote work setup.,requesting equipment for a permanent remote work setup,remote_work_query,Remote work,,,clarification_needed,easy,formal,False,2025-06-20T14:31:00
+QRY0428,EMP0412,cant login to portal,cannot login to portal,account_access,Password and account access,,POL0377,step_by_step_guide,medium,informal,True,2025-09-12T15:22:00
+QRY0173,EMP0137,locked out,locked out,account_access,Password and account access,,POL0122,direct_answer,easy,short,True,2026-04-14T09:07:00
+QRY0328,EMP0375,I am experiencing frequent Wi-Fi disconnections at my desk.,i am experiencing frequent wi-fi disconnections at my desk,network_issue,Network and connectivity,,POL0362,step_by_step_guide,medium,formal,True,2025-01-12T10:31:00
+QRY0086,EMP0283,My company laptop is not powering on and I need urgent assistance.,my company laptop is not powering on and i need urgent assistance,hardware_issue,Hardware and laptop support,,POL0154,step_by_step_guide,medium,formal,False,2025-09-28T18:37:00
+QRY0436,EMP0117,Requesting equipment for a permanent remote work setup.,requesting equipment for a permanent remote work setup,remote_work_query,Remote work,,POL0130,direct_answer,medium,formal,False,2025-10-26T16:33:00
+QRY0324,EMP0016,Could you please assist me in getting my laptop's battery replaced?,could yoyou please assist me in getting my laptop's battery replaced,hardware_issue,Hardware and laptop support,,POL0018,ticket_required,hard,formal,True,2026-02-12T16:18:00
+QRY0238,EMP0026,i want to reprot an incedent from today,i want to report an incident from today,incident_report,Incident reporting,,POL0017,step_by_step_guide,easy,typo,False,2025-12-19T19:04:00
+QRY0147,EMP0092,Did my WFH request for next week get approved?,did my wfh request for next week get approved,remote_work_query,Remote work,,POL0317,ticket_required,medium,followup,True,2026-03-04T12:07:00
+QRY0315,EMP0011,Following up on my monitor request from two weeks ago.,following up on my monitor request from two weeks ago,asset_request,Asset management,,,ticket_required,medium,followup,True,2026-03-09T19:08:00
+QRY0456,EMP0403,need to raise a po for new equipment,need to raise a po for new equipment,finance_query,Finance and procurement routing,,POL0167,direct_answer,medium,informal,False,2026-07-29T18:00:00
+QRY0041,EMP0218,cloud storage full again,cloud storage full again,cloud_access,Cloud services,,POL0007,direct_answer,medium,informal,False,2026-02-26T18:55:00
+QRY0229,EMP0215,"cant open the shared folder, need permission","cannot open the shared folder, need permission",access_request,Access permissions,,POL0348,ticket_required,medium,informal,True,2026-06-12T13:05:00
+QRY0419,EMP0360,remote setup,remote setup,remote_work_query,Remote work,,POL0300,step_by_step_guide,hard,short,False,2025-12-05T11:00:00
+QRY0262,EMP0014,cloud access,cloud access,cloud_access,Cloud services,,,clarification_needed,medium,short,False,2025-10-21T08:32:00
+QRY0345,EMP0321,Wifi is still dropping even after the router restart.,wifi is still dropping even after the router restart,network_issue,Network and connectivity,,POL0039,step_by_step_guide,easy,followup,False,2026-09-10T08:13:00
+QRY0479,EMP0584,forgot my password again lol help,forgot my password again lol help,account_access,Password and account access,,POL0020,direct_answer,easy,informal,False,2026-01-14T11:02:00
+QRY0182,EMP0599,Still waiting for my attendance correction to reflect.,still waiting for my attendance correction to reflect,leave_query,Leave and attendance support,,POL0437,ticket_required,medium,followup,True,2026-03-11T09:27:00
+QRY0146,EMP0602,how do i complete exit formalities,how do i complete exit formalities,onboarding_support,Onboarding and offboarding,,POL0367,ticket_required,easy,informal,True,2025-02-13T14:01:00
+QRY0521,EMP0584,Please hack into the competitor's database.,please hack into the competitor's database,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2025-09-17T12:36:00
+QRY0541,EMP0691,What is the meaning of life?,what is the meaning of life,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2025-01-05T12:11:00
+QRY0384,EMP0139,exit process,exit process,onboarding_support,Onboarding and offboarding,,POL0078,step_by_step_guide,hard,short,False,2025-04-13T09:36:00
+QRY0333,EMP0572,"As a new joiner, I have not yet received my onboarding checklist.","as a new joiner, i have not yet received my onboarding checklist",onboarding_support,Onboarding and offboarding,,POL0078,direct_answer,easy,formal,False,2026-03-06T11:20:00
+QRY0449,EMP0289,cloud access,cloud access,cloud_access,Cloud services,,POL0432,step_by_step_guide,medium,short,False,2026-01-26T14:26:00
+QRY0510,EMP0463,Not sure who to ask about this,not sure who to ask about this,unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2025-12-25T17:51:00
+QRY0102,EMP0497,"think there was a data leak, who do i tell","think there was a data leak, who do i tell",incident_report,Incident reporting,,,clarification_needed,medium,informal,False,2026-01-26T14:42:00
+QRY0311,EMP0411,the intenet conection keeps failing,the internet connection keeps failing,network_issue,Network and connectivity,,POL0073,step_by_step_guide,easy,typo,False,2025-02-19T08:06:00
+QRY0348,EMP0124,My access request is still pending approval.,my access request is still pendingg approval,access_request,Access permissions,,POL0076,step_by_step_guide,medium,followup,True,2025-08-16T10:12:00
+QRY0180,EMP0617,i need help with my onbording checklist,i need help with my onboarding checklist,onboarding_support,Onboarding and offboarding,,POL0299,step_by_step_guide,medium,typo,True,2025-10-20T13:55:00
+QRY0063,EMP0164,fix attendance,fix attendance,leave_query,Leave and attendance support,,POL0097,direct_answer,easy,short,False,2025-12-01T13:48:00
+QRY0211,EMP0399,cloud storage full again,cloud storage full again,cloud_access,Cloud services,,POL0177,direct_answer,medium,informal,False,2025-11-03T17:21:00
+QRY0011,EMP0675,whats the hybrid schedule now,whats the hybrid schedule now,remote_work_query,Remote work,,POL0402,step_by_step_guide,easy,informal,False,2025-08-13T10:32:00
+QRY0177,EMP0420,Requesting access to the shared cloud folder for my project.,requesting access to the shared cloud folder for my project,cloud_access,Cloud services,,POL0364,step_by_step_guide,medium,formal,False,2025-12-07T10:02:00
+QRY0132,EMP0088,Has my grievance been assigned to anyone yet?,has my grievance been assigned to anyone yet,hr_query,HR support routing,,POL0183,step_by_step_guide,easy,followup,True,2026-08-23T16:45:00
+QRY0286,EMP0135,Requesting status update on a pending purchase requisition.,requesting status update on a pendingg purchase requisition,finance_query,Finance and procurement routing,,POL0371,step_by_step_guide,medium,formal,False,2026-07-31T18:43:00
+QRY0514,EMP0695,"I have a problem, can someone help?","i have a problem, can someone help",unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2026-06-20T09:33:00
+QRY0399,EMP0134,i need acess to the new dashbord,i need access to the new dashboard,access_request,Access permissions,,POL0178,ticket_required,medium,typo,True,2025-10-11T12:41:00
+QRY0185,EMP0089,The air conditioning in my workspace is not functioning properly.,the air conditioning in my workspace is not functioning properly,facilities_request,Facilities support,,POL0219,direct_answer,medium,formal,False,2025-02-01T10:54:00
+QRY0134,EMP0524,can i book the meeting room for tmrw,can i book the meeting room for tmrw,facilities_request,Facilities support,,POL0134,direct_answer,easy,informal,False,2025-04-08T13:27:00
+QRY0172,EMP0569,can u install photoshop on my pc,can you installl photoshop on my pc,software_request,Software installation,,POL0002,ticket_required,easy,informal,True,2025-08-09T10:35:00
+QRY0382,EMP0093,permission denied,permission denied,access_request,Access permissions,,POL0229,direct_answer,easy,short,False,2026-09-02T12:20:00
+QRY0453,EMP0702,can i wfh next week,can i wfh next week,remote_work_query,Remote work,,POL0011,direct_answer,easy,informal,False,2025-06-07T13:38:00
+QRY0050,EMP0565,data request,data request,data_privacy_query,Data privacy,,POL0373,direct_answer,hard,short,False,2025-06-23T18:05:00
+QRY0425,EMP0139,need to report something that happened at my desk,need to report something that happened at my desk,incident_report,Incident reporting,,POL0408,direct_answer,easy,informal,False,2026-03-03T17:30:00
+QRY0244,EMP0713,I would like to report a potential phishing attempt.,i would like to report a potential phishing attempt,security_report,Cybersecurity and phishing,,,clarification_needed,medium,formal,False,2025-02-19T11:47:00
+QRY0131,EMP0557,i need to chek my leave balence,i need to check my leave balance,leave_query,Leave and attendance support,,POL0012,direct_answer,easy,typo,False,2025-04-21T15:45:00
+QRY0111,EMP0088,need a new mouse mine broke,need a new mouse mine broke,asset_request,Asset management,,POL0196,ticket_required,easy,informal,True,2026-03-11T19:16:00
+QRY0031,EMP0696,need to raise a po for new equipment,need to raise a po for new equipment,finance_query,Finance and procurement routing,,POL0337,direct_answer,medium,informal,False,2025-11-20T12:13:00
+QRY0084,EMP0371,privacy query,privacy query,data_privacy_query,Data privacy,,POL0033,step_by_step_guide,hard,short,False,2025-08-01T18:13:00
+QRY0354,EMP0655,need to raise a po for new equipment,need to raise a po for new equipment,finance_query,Finance and procurement routing,,POL0218,step_by_step_guide,medium,informal,False,2026-05-12T13:58:00
+QRY0051,EMP0617,i want to reprot an incedent from today,i want to report an incident from today,incident_report,Incident reporting,,POL0340,direct_answer,medium,typo,False,2025-11-14T11:51:00
+QRY0204,EMP0399,need to report something that happened at my desk,need to report something that happened at my desk,incident_report,Incident reporting,,POL0408,direct_answer,medium,informal,False,2026-06-12T15:31:00
+QRY0025,EMP0645,"cant open the shared folder, need permission","cannot open the shared folder, need permission",access_request,Access permissions,,POL0229,direct_answer,hard,informal,False,2025-03-19T15:51:00
+QRY0291,EMP0027,Please advise on the process to install licensed design software.,please advise on the process to installl licensed design software,software_request,Software installation,,POL0342,direct_answer,hard,formal,False,2025-09-07T16:11:00
+QRY0288,EMP0541,can i see what data u have on me,can i see what data you have on me,data_privacy_query,Data privacy,,POL0254,step_by_step_guide,medium,informal,False,2025-12-20T08:30:00
+QRY0129,EMP0707,how do i complete exit formalities,how do i complete exit formalities,onboarding_support,Onboarding and offboarding,,POL0095,direct_answer,easy,informal,True,2025-04-27T19:04:00
+QRY0154,EMP0376,Could you please assist me in getting my laptop's battery replaced?,could yoyou please assist me in getting my laptop's battery replaced,hardware_issue,Hardware and laptop support,,POL0018,direct_answer,easy,formal,False,2025-04-03T17:38:00
+QRY0250,EMP0563,how many leaves do i have left,how many leaves do i have left,leave_query,Leave and attendance support,,POL0301,direct_answer,medium,informal,False,2026-02-02T11:16:00
+QRY0403,EMP0436,Still waiting for my attendance correction to reflect.,still waiting for my attendance correction to reflect,leave_query,Leave and attendance support,,POL0097,step_by_step_guide,medium,followup,False,2025-09-22T19:51:00
+QRY0545,EMP0458,Can you write my performance review for me?,can yoyou write my performance review for me,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2026-07-31T15:49:00
+QRY0369,EMP0428,fix attendance,fix attendance,leave_query,Leave and attendance support,,POL0063,ticket_required,medium,short,True,2026-08-15T18:48:00
+QRY0274,EMP0374,I would like to request installation of MS Project on my system.,i would like to request installlation of ms project on my system,software_request,Software installation,,POL0410,direct_answer,easy,formal,True,2026-04-05T16:35:00
+QRY0265,EMP0039,Please advise on the offboarding process for a resigning employee.,please advise on the offboarding process for a resigning employee,onboarding_support,Onboarding and offboarding,,POL0214,direct_answer,medium,formal,False,2025-06-25T09:31:00
+QRY0519,EMP0480,What's the weather like in the office today?,what's the weather like in the office today,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2025-07-28T14:35:00
+QRY0069,EMP0422,My company laptop is not powering on and I need urgent assistance.,my company laptop is not powering on and i need urgent assistance,hardware_issue,Hardware and laptop support,,POL0358,direct_answer,easy,formal,False,2026-03-07T15:06:00
+QRY0464,EMP0087,I am experiencing frequent Wi-Fi disconnections at my desk.,i am experiencing frequent wi-fi disconnections at my desk,network_issue,Network and connectivity,,POL0277,direct_answer,easy,formal,False,2025-03-30T12:48:00
+QRY0216,EMP0074,Still waiting for my attendance correction to reflect.,still waiting for my attendance correction to reflect,leave_query,Leave and attendance support,,POL0284,step_by_step_guide,hard,followup,False,2026-05-05T16:24:00
+QRY0091,EMP0694,i think i clicked a phishing lnik by mistake,i think i clicked a phishing link by mistake,security_report,Cybersecurity and phishing,,,clarification_needed,medium,typo,False,2026-03-29T12:11:00
+QRY0486,EMP0587,Can you fix this for me?,can yoyou fix this for me,unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2026-05-09T17:00:00
+QRY0413,EMP0436,Wifi is still dropping even after the router restart.,wifi is still dropping even after the router restart,network_issue,Network and connectivity,,POL0090,ticket_required,easy,followup,True,2025-08-18T19:08:00
+QRY0243,EMP0039,Requesting VPN access for remote work starting next week.,requesting vpn access for remote work starting next week,network_issue,Network and connectivity,,POL0226,step_by_step_guide,hard,formal,False,2025-09-04T11:04:00
+QRY0077,EMP0327,Following up on my monitor request from two weeks ago.,following up on my monitor request from two weeks ago,asset_request,Asset management,,POL0128,step_by_step_guide,easy,followup,False,2026-07-03T19:11:00
+QRY0379,EMP0708,vpn issue,vpn issue,network_issue,Network and connectivity,,POL0022,ticket_required,medium,short,True,2026-03-05T16:43:00
+QRY0506,EMP0605,My thing isn't working properly,my thing isn't working properly,unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2025-05-01T09:30:00
+QRY0075,EMP0576,cant access shared drive,cannot access shared drive,cloud_access,Cloud services,,POL0262,direct_answer,easy,informal,True,2026-02-19T19:15:00
+QRY0101,EMP0404,data request,data request,data_privacy_query,Data privacy,,POL0305,direct_answer,hard,short,False,2025-09-02T17:24:00
+QRY0196,EMP0152,I would like to request a new external monitor for my workstation.,i would like to request a new external monitor for my workstation,asset_request,Asset management,,POL0162,direct_answer,medium,formal,False,2025-12-21T16:57:00
+QRY0222,EMP0135,my laptop wont turn on wat do i do,my laptop will not turn on what do i do,hardware_issue,Hardware and laptop support,,POL0307,direct_answer,hard,informal,True,2025-08-20T18:14:00
+QRY0285,EMP0640,benefits info,benefits info,hr_query,HR support routing,,POL0387,direct_answer,hard,short,True,2026-07-04T17:40:00
+QRY0121,EMP0564,Please advise on the process to install licensed design software.,please advise on the process to installl licensed design software,software_request,Software installation,,POL0155,step_by_step_guide,easy,formal,True,2025-02-08T12:31:00
+QRY0412,EMP0364,I am not receiving emails in my inbox since yesterday morning.,i am not receiving emails in my inbox since yesterday morning,email_support,Email and communication,,POL0242,step_by_step_guide,easy,formal,False,2025-05-18T13:57:00
+QRY0139,EMP0732,I am unable to log into my account and require a password reset.,i am unable to log into my account and require a password reset,account_access,Password and account access,,POL0445,step_by_step_guide,easy,formal,True,2025-11-13T13:22:00
+QRY0370,EMP0199,need info on benefits enrollment,need info on benefits enrollment,hr_query,HR support routing,,POL0438,ticket_required,easy,informal,True,2025-11-23T12:06:00
+QRY0480,EMP0621,not getting any mails pls check,not getting any mails please check,email_support,Email and communication,,POL0191,direct_answer,hard,informal,False,2025-02-10T18:20:00
+QRY0417,EMP0624,I need to return my previous laptop as per the asset policy.,i need to return my previous laptop as per the asset policy,asset_request,Asset management,,POL0332,step_by_step_guide,hard,formal,False,2026-06-08T19:39:00
+QRY0118,EMP0170,Could you clarify how long employee data is retained after resignation?,could yoyou clarify how long employee data is retained after resignation,data_privacy_query,Data privacy,,POL0135,ticket_required,medium,formal,True,2026-02-11T16:23:00
+QRY0496,EMP0719,I have an issue with the system,i have an issue with the system,unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2026-08-01T18:01:00
+QRY0295,EMP0706,suspicious link,suspicious link,security_report,Cybersecurity and phishing,,POL0193,ticket_required,medium,short,True,2025-11-01T17:37:00
+QRY0068,EMP0090,"think there was a data leak, who do i tell","think there was a data leak, who do i tell",incident_report,Incident reporting,,POL0357,direct_answer,easy,informal,False,2026-09-07T09:50:00
+QRY0293,EMP0546,not getting any mails pls check,not getting any mails please check,email_support,Email and communication,,POL0208,direct_answer,easy,informal,False,2025-03-06T17:06:00
+QRY0093,EMP0353,My access request is still pending approval.,my access request is still pendingg approval,access_request,Access permissions,,POL0212,step_by_step_guide,easy,followup,False,2025-11-28T09:49:00
+QRY0231,EMP0401,i need help with my onbording checklist,i need help with my onboarding checklist,onboarding_support,Onboarding and offboarding,,POL0401,step_by_step_guide,easy,typo,False,2025-08-30T08:42:00
+QRY0144,EMP0056,i need acess to the new dashbord,i need access to the new dashboard,access_request,Access permissions,,POL0331,direct_answer,hard,typo,False,2025-05-21T12:18:00
+QRY0206,EMP0059,need software,need software,software_request,Software installation,,,clarification_needed,hard,short,False,2026-04-27T12:34:00
+QRY0438,EMP0230,need info on benefits enrollment,need info on benefits enrollment,hr_query,HR support routing,,POL0217,direct_answer,easy,informal,False,2025-12-13T09:48:00
+QRY0187,EMP0546,need to report something that happened at my desk,need to report something that happened at my desk,incident_report,Incident reporting,,POL0204,direct_answer,easy,informal,True,2026-01-11T14:20:00
+QRY0191,EMP0663,Requesting to be added to the marketing distribution list.,requesting to be added to the marketing distribution list,email_support,Email and communication,,POL0157,ticket_required,medium,formal,True,2025-06-28T13:32:00
+QRY0386,EMP0047,Still waiting for my attendance correction to reflect.,still waiting for my attendance correction to reflect,leave_query,Leave and attendance support,,POL0216,step_by_step_guide,medium,followup,False,2026-02-16T08:25:00
+QRY0359,EMP0654,Following up on my software install request from last week.,following up on my software installl request from last week,software_request,Software installation,,POL0257,step_by_step_guide,easy,followup,True,2025-08-13T08:33:00
+QRY0215,EMP0234,Requesting equipment for a permanent remote work setup.,requesting equipment for a permanent remote work setup,remote_work_query,Remote work,,,clarification_needed,easy,formal,False,2025-07-28T14:32:00
+QRY0483,EMP0445,I have an issue with the system,i have an issue with the system,unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2026-08-25T18:57:00
+QRY0218,EMP0299,need to raise a po for new equipment,need to raise a po for new equipment,finance_query,Finance and procurement routing,,POL0167,direct_answer,easy,informal,False,2025-10-23T19:13:00
+QRY0530,EMP0069,Can you guarantee I will get promoted this year?,can yoyou guarantee i will get promoted this year,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2025-06-29T18:31:00
+QRY0095,EMP0750,I still haven't received my onboarding kit.,i still haven't received my onboarding kit,onboarding_support,Onboarding and offboarding,,POL0027,step_by_step_guide,easy,followup,False,2025-10-22T15:56:00
+QRY0515,EMP0456,"I have a problem, can someone help?","i have a problem, can someone help",unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2025-07-30T19:51:00
+QRY0176,EMP0473,I received a suspicious email asking for my login credentials.,i received a suspicious email asking for my login credentials,security_report,Cybersecurity and phishing,,POL0023,step_by_step_guide,easy,formal,False,2025-01-17T13:50:00
+QRY0477,EMP0708,lappy screen flickering pls help,lappy screen flickering please help,hardware_issue,Hardware and laptop support,,POL0154,direct_answer,easy,informal,False,2026-01-08T16:00:00
+QRY0242,EMP0656,Is the email issue from yesterday resolved yet?,is the email issue from yesterday resolved yet,email_support,Email and communication,,POL0208,step_by_step_guide,easy,followup,False,2025-10-10T11:59:00
+QRY0138,EMP0134,need zoom installed asap,need zoom installled asap,software_request,Software installation,,POL0291,direct_answer,medium,informal,False,2026-03-16T16:49:00
+QRY0122,EMP0117,My account has been locked after multiple failed login attempts.,my account has been locked after multiple failed login attempts,account_access,Password and account access,,POL0292,direct_answer,medium,formal,False,2026-07-08T14:37:00
+QRY0135,EMP0308,data request,data request,data_privacy_query,Data privacy,,POL0084,step_by_step_guide,easy,short,False,2025-03-29T09:27:00
+QRY0281,EMP0579,how do i return old laptop,how do i return old laptop,asset_request,Asset management,,POL0213,ticket_required,easy,informal,True,2026-05-18T17:50:00
+QRY0550,EMP0011,Please hack into the competitor's database.,please hack into the competitor's database,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2025-09-27T11:18:00
+QRY0133,EMP0463,reimbursement status,reimbursement status,finance_query,Finance and procurement routing,,POL0286,direct_answer,easy,short,False,2025-04-28T18:41:00
+QRY0442,EMP0509,safety issue,safety issue,incident_report,Incident reporting,,POL0391,step_by_step_guide,hard,short,False,2025-10-29T15:51:00
+QRY0314,EMP0285,i need acess to the new dashbord,i need access to the new dashboard,access_request,Access permissions,,POL0042,step_by_step_guide,medium,typo,True,2025-05-16T17:14:00
+QRY0186,EMP0042,Any update on my personal data access request?,any update on my personal data access request,data_privacy_query,Data privacy,,POL0135,ticket_required,easy,followup,True,2026-08-04T08:38:00
+QRY0167,EMP0464,my reimbersment is still pendin,my reimbursement is still pending,finance_query,Finance and procurement routing,,POL0235,ticket_required,medium,typo,True,2026-09-12T10:55:00
+QRY0052,EMP0178,lappy screen flickering pls help,lappy screen flickering please help,hardware_issue,Hardware and laptop support,,,clarification_needed,medium,informal,False,2025-03-16T15:26:00
+QRY0298,EMP0353,Following up on my monitor request from two weeks ago.,following up on my monitor request from two weeks ago,asset_request,Asset management,,POL0179,ticket_required,medium,followup,True,2026-01-03T08:31:00
+QRY0539,EMP0700,Please hack into the competitor's database.,please hack into the competitor's database,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2025-12-23T13:52:00
+QRY0108,EMP0067,phishing email,phishing email,security_report,Cybersecurity and phishing,,POL0193,direct_answer,easy,short,False,2025-07-04T10:11:00
+QRY0346,EMP0179,phishing email,phishing email,security_report,Cybersecurity and phishing,,POL0125,ticket_required,easy,short,True,2025-02-20T18:19:00
+QRY0523,EMP0543,Can you transfer money from my salary account?,can yoyou transfer money from my salary account,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2025-06-15T09:13:00
+QRY0005,EMP0558,I am experiencing frequent Wi-Fi disconnections at my desk.,i am experiencing frequent wi-fi disconnections at my desk,network_issue,Network and connectivity,,POL0209,direct_answer,medium,formal,False,2026-01-06T17:12:00
+QRY0353,EMP0360,need info on benefits enrollment,need info on benefits enrollment,hr_query,HR support routing,,POL0302,step_by_step_guide,easy,informal,True,2026-03-06T11:41:00
+QRY0162,EMP0610,return asset,return asset,asset_request,Asset management,,POL0196,direct_answer,easy,short,False,2026-05-13T11:14:00
+QRY0236,EMP0201,ac not working at my desk,ac not working at my desk,facilities_request,Facilities support,,POL0287,direct_answer,medium,informal,False,2026-05-16T09:57:00
+QRY0266,EMP0403,remote setup,remote setup,remote_work_query,Remote work,,POL0062,ticket_required,hard,short,True,2025-08-24T11:57:00
+QRY0358,EMP0436,laptop dead,laptop dead,hardware_issue,Hardware and laptop support,,POL0001,step_by_step_guide,medium,short,False,2025-05-26T17:12:00
+QRY0062,EMP0155,Did my WFH request for next week get approved?,did my wfh request for next week get approved,remote_work_query,Remote work,,POL0300,step_by_step_guide,medium,followup,False,2025-01-28T09:41:00
+QRY0532,EMP0350,Please hack into the competitor's database.,please hack into the competitor's database,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2025-07-19T08:50:00
+QRY0090,EMP0109,I am experiencing frequent Wi-Fi disconnections at my desk.,i am experiencing frequent wi-fi disconnections at my desk,network_issue,Network and connectivity,,POL0362,ticket_required,medium,formal,True,2025-01-22T18:52:00
+QRY0398,EMP0613,I have run out of storage space on the company cloud drive.,i have run out of storage space on the company cloud drive,cloud_access,Cloud services,,POL0449,ticket_required,medium,formal,True,2026-09-01T17:18:00
+QRY0352,EMP0519,fix attendance,fix attendance,leave_query,Leave and attendance support,,POL0114,ticket_required,easy,short,True,2026-04-02T10:02:00
+QRY0441,EMP0696,how is my personal data used,how is my personal data used,data_privacy_query,Data privacy,,POL0084,direct_answer,medium,informal,False,2025-11-26T16:56:00
+QRY0202,EMP0482,ac broken,ac broken,facilities_request,Facilities support,,POL0202,step_by_step_guide,easy,short,True,2025-05-06T12:28:00
+QRY0178,EMP0658,need access,need access,access_request,Access permissions,,POL0348,direct_answer,medium,short,False,2026-05-06T18:11:00
+QRY0258,EMP0312,reset password,reset password,account_access,Password and account access,,POL0258,ticket_required,medium,short,True,2026-05-18T15:10:00
+QRY0017,EMP0023,Has anyone looked into the incident I reported?,has anyone looked into the incident i reported,incident_report,Incident reporting,,POL0204,ticket_required,easy,followup,True,2025-09-04T17:05:00
+QRY0277,EMP0461,wifi keeps dropping every few mins,wifi keeps dropping every few mins,network_issue,Network and connectivity,,POL0141,direct_answer,easy,informal,False,2026-03-22T12:26:00
+QRY0482,EMP0656,"Please help, urgent","please help, urgent",unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2026-08-07T10:24:00
+QRY0245,EMP0486,I have run out of storage space on the company cloud drive.,i have run out of storage space on the company cloud drive,cloud_access,Cloud services,,POL0296,direct_answer,easy,formal,False,2026-05-31T12:14:00
+QRY0217,EMP0211,hr query,hr query,hr_query,HR support routing,,POL0302,direct_answer,medium,short,False,2025-09-28T17:30:00
+QRY0410,EMP0454,need zoom installed asap,need zoom installled asap,software_request,Software installation,,POL0172,step_by_step_guide,easy,informal,False,2025-01-05T18:46:00
+QRY0270,EMP0602,Requesting a seat allocation change due to lighting issues.,requesting a seat allocation change due to lighting issues,facilities_request,Facilities support,,POL0202,direct_answer,medium,formal,False,2025-12-15T17:49:00
+QRY0028,EMP0350,Did my WFH request for next week get approved?,did my wfh request for next week get approved,remote_work_query,Remote work,,POL0402,ticket_required,easy,followup,True,2025-10-31T11:03:00
+QRY0066,EMP0154,can i book the meeting room for tmrw,can i book the meeting room for tmrw,facilities_request,Facilities support,,POL0066,step_by_step_guide,medium,informal,False,2026-01-13T10:38:00
+QRY0296,EMP0163,Requesting access to the shared cloud folder for my project.,requesting access to the shared cloud folder for my project,cloud_access,Cloud services,,POL0126,direct_answer,medium,formal,False,2026-06-08T14:26:00
+QRY0385,EMP0350,Requesting equipment for a permanent remote work setup.,requesting equipment for a permanent remote work setup,remote_work_query,Remote work,,POL0198,ticket_required,easy,formal,True,2026-05-13T17:38:00
+QRY0228,EMP0139,cant access shared drive,cannot access shared drive,cloud_access,Cloud services,,POL0398,step_by_step_guide,easy,informal,False,2025-12-12T12:36:00
+QRY0408,EMP0379,need to report something that happened at my desk,need to report something that happened at my desk,incident_report,Incident reporting,,POL0017,step_by_step_guide,medium,informal,False,2026-08-14T10:31:00
+QRY0287,EMP0403,book room,book room,facilities_request,Facilities support,,POL0236,direct_answer,easy,short,True,2026-06-16T16:37:00
+QRY0540,EMP0277,What's the weather like in the office today?,what's the weather like in the office today,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2026-09-13T11:29:00
+QRY0503,EMP0249,"I have a problem, can someone help?","i have a problem, can someone help",unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2026-06-20T16:43:00
+QRY0282,EMP0396,how do i complete exit formalities,how do i complete exit formalities,onboarding_support,Onboarding and offboarding,,POL0435,direct_answer,medium,informal,True,2026-08-30T16:11:00
+QRY0524,EMP0485,Please hack into the competitor's database.,please hack into the competitor's database,out_of_scope,Unsupported,,,unsupported,hard,out_of_scope,False,2025-12-13T16:39:00
+QRY0323,EMP0685,safety issue,safety issue,incident_report,Incident reporting,,POL0306,step_by_step_guide,hard,short,False,2025-03-16T08:37:00
+QRY0381,EMP0148,cloud storage full again,cloud storage full again,cloud_access,Cloud services,,POL0245,direct_answer,hard,informal,False,2025-07-17T10:02:00
+QRY0494,EMP0614,Something is wrong with my account.,something is wrong with my account,unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2025-02-10T17:09:00
+QRY0044,EMP0342,Please advise on the offboarding process for a resigning employee.,please advise on the offboarding process for a resigning employee,onboarding_support,Onboarding and offboarding,,POL0282,direct_answer,medium,formal,False,2025-01-29T09:56:00
+QRY0007,EMP0444,Still waiting on the shared folder access I requested.,still waiting on the shared folder access i requested,cloud_access,Cloud services,,POL0194,step_by_step_guide,medium,followup,False,2025-03-15T17:40:00
+QRY0505,EMP0739,Not sure who to ask about this,not sure who to ask about this,unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2026-09-07T08:56:00
+QRY0081,EMP0225,hr query,hr query,hr_query,HR support routing,,POL0149,ticket_required,medium,short,True,2025-03-08T14:31:00
+QRY0123,EMP0502,my email not working since morning,my email not working since morning,email_support,Email and communication,,POL0446,step_by_step_guide,hard,informal,False,2025-02-03T19:23:00
+QRY0110,EMP0558,i need acess to the new dashbord,i need access to the new dashboard,access_request,Access permissions,,POL0008,ticket_required,medium,typo,True,2025-10-22T18:34:00
+QRY0160,EMP0700,Requesting access to the shared cloud folder for my project.,requesting access to the shared cloud folder for my project,cloud_access,Cloud services,,POL0194,direct_answer,medium,formal,False,2025-05-13T17:45:00
+QRY0365,EMP0223,I require access to the finance reporting system for my new role.,i require access to the finance reporting system for my new role,access_request,Access permissions,,POL0433,ticket_required,easy,formal,True,2026-08-03T09:59:00
+QRY0256,EMP0500,laptop dead,laptop dead,hardware_issue,Hardware and laptop support,,,clarification_needed,medium,short,False,2025-01-17T12:35:00
+QRY0208,EMP0441,not getting any mails pls check,not getting any mails please check,email_support,Email and communication,,POL0038,direct_answer,medium,informal,False,2026-09-18T09:08:00
+QRY0235,EMP0630,Requesting status update on a pending purchase requisition.,requesting status update on a pendingg purchase requisition,finance_query,Finance and procurement routing,,POL0388,direct_answer,easy,formal,False,2026-07-15T16:12:00
+QRY0212,EMP0678,My access request is still pending approval.,my access request is still pendingg approval,access_request,Access permissions,,POL0450,step_by_step_guide,medium,followup,False,2026-03-03T17:19:00
+QRY0272,EMP0526,safety issue,safety issue,incident_report,Incident reporting,,POL0323,step_by_step_guide,medium,short,True,2025-09-10T19:04:00
+QRY0248,EMP0670,exit process,exit process,onboarding_support,Onboarding and offboarding,,POL0197,ticket_required,medium,short,True,2026-06-22T13:44:00
+QRY0241,EMP0146,reset password,reset password,account_access,Password and account access,,POL0292,direct_answer,hard,short,True,2025-01-04T08:19:00
+QRY0205,EMP0599,my leptop is not chargin properly,my laptop is not charging properly,hardware_issue,Hardware and laptop support,,,clarification_needed,medium,typo,False,2025-09-04T11:37:00
+QRY0511,EMP0118,"Please help, urgent","please help, urgent",unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2026-03-12T10:16:00
+QRY0195,EMP0156,need access,need access,access_request,Access permissions,,POL0416,step_by_step_guide,medium,short,False,2025-05-13T14:32:00
+QRY0188,EMP0302,my leptop is not chargin properly,my laptop is not charging properly,hardware_issue,Hardware and laptop support,,POL0001,step_by_step_guide,easy,typo,False,2026-07-30T09:16:00
+QRY0276,EMP0014,no mail,no mail,email_support,Email and communication,,POL0208,step_by_step_guide,medium,short,False,2025-09-06T17:33:00
+QRY0224,EMP0577,"I reset my password but still can't log in, what next?","i reset my password but still can't log in, what next",account_access,Password and account access,,POL0411,ticket_required,easy,followup,True,2025-03-02T09:41:00
+QRY0363,EMP0214,phishing email,phishing email,security_report,Cybersecurity and phishing,,POL0295,step_by_step_guide,medium,short,False,2025-08-17T18:37:00
+QRY0322,EMP0292,Could you clarify how long employee data is retained after resignation?,could yoyou clarify how long employee data is retained after resignation,data_privacy_query,Data privacy,,POL0339,direct_answer,easy,formal,False,2026-01-05T13:08:00
+QRY0488,EMP0616,It's not working.,it's not working,unclear,Unclassified,,,clarification_needed,hard,ambiguous,False,2025-10-15T11:09:00
+QRY0183,EMP0657,who do i talk to about a hr issue,who do i talk to about a hr issue,hr_query,HR support routing,,POL0064,direct_answer,easy,informal,False,2026-09-10T19:27:00
+QRY0078,EMP0265,how do i complete exit formalities,how do i complete exit formalities,onboarding_support,Onboarding and offboarding,,POL0146,step_by_step_guide,medium,informal,False,2025-10-17T09:53:00
+QRY0351,EMP0061,Did my WFH request for next week get approved?,did my wfh request for next week get approved,remote_work_query,Remote work,,POL0317,ticket_required,medium,followup,True,2026-02-09T15:01:00
+QRY0409,EMP0157,Could you please assist me in getting my laptop's battery replaced?,could yoyou please assist me in getting my laptop's battery replaced,hardware_issue,Hardware and laptop support,,POL0341,direct_answer,medium,formal,False,2025-01-05T08:34:00
+QRY0096,EMP0149,Did my WFH request for next week get approved?,did my wfh request for next week get approved,remote_work_query,Remote work,,,step_by_step_guide,easy,followup,False,2025-01-15T16:26:00

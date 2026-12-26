@@ -1,0 +1,206 @@
+{
+  "generated_at": "2026-10-03T12:09:23",
+  "policies_indexed": 450,
+  "embedding_backend": "lsa",
+  "chosen_weights": {
+    "lexical": 0.2,
+    "semantic": 0.2,
+    "meta": 0.3
+  },
+  "chosen_params": {
+    "answer_threshold": 0.35,
+    "unsupported_conf": 0.5,
+    "clarify_conf": 0.6,
+    "min_informative_tokens": 2
+  },
+  "sizes": {
+    "train": 385,
+    "validation": 85,
+    "test": 80
+  },
+  "splits": {
+    "validation": {
+      "retrieval": {
+        "lexical": {
+          "n_queries": 63,
+          "n_distinct_texts": 17,
+          "top1_accuracy": 0.0,
+          "top3_accuracy": 0.06349206349206349,
+          "top5_accuracy": 0.09523809523809523,
+          "mrr": 0.06091803671496396,
+          "precision@5": 0.019047619047619046,
+          "recall@5": 0.09523809523809523,
+          "category_top1_accuracy": 0.5873015873015873,
+          "category_hit@3": 0.6984126984126984,
+          "category_mrr": 0.6428571428571429,
+          "chance_ceiling_top1": 0.037737982182426626,
+          "chance_ceiling_top5": 0.1886899109121331
+        },
+        "semantic": {
+          "n_queries": 63,
+          "n_distinct_texts": 17,
+          "top1_accuracy": 0.0,
+          "top3_accuracy": 0.07936507936507936,
+          "top5_accuracy": 0.12698412698412698,
+          "mrr": 0.07977645297894308,
+          "precision@5": 0.025396825396825397,
+          "recall@5": 0.12698412698412698,
+          "category_top1_accuracy": 0.6349206349206349,
+          "category_hit@3": 0.8571428571428571,
+          "category_mrr": 0.7275132275132276,
+          "chance_ceiling_top1": 0.037737982182426626,
+          "chance_ceiling_top5": 0.1886899109121331
+        },
+        "hybrid": {
+          "n_queries": 63,
+          "n_distinct_texts": 17,
+          "top1_accuracy": 0.031746031746031744,
+          "top3_accuracy": 0.06349206349206349,
+          "top5_accuracy": 0.09523809523809523,
+          "mrr": 0.11100136999524783,
+          "precision@5": 0.019047619047619046,
+          "recall@5": 0.09523809523809523,
+          "category_top1_accuracy": 0.746031746031746,
+          "category_hit@3": 0.746031746031746,
+          "category_mrr": 0.7738095238095238,
+          "chance_ceiling_top1": 0.037737982182426626,
+          "chance_ceiling_top5": 0.1886899109121331
+        }
+      },
+      "decision": {
+        "n": 85,
+        "n_distinct_texts": 22,
+        "scope": {
+          "accuracy": 0.9294117647058824,
+          "majority_baseline": 0.788235294117647,
+          "macro_f1": 0.884375,
+          "per_class": {
+            "unsupported": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "clarify": {
+              "precision": 0.5384615384615384,
+              "recall": 1.0,
+              "f1": 0.7
+            },
+            "in_scope": {
+              "precision": 1.0,
+              "recall": 0.9104477611940298,
+              "f1": 0.953125
+            }
+          },
+          "distribution": {
+            "clarify": 7,
+            "in_scope": 67,
+            "unsupported": 11
+          }
+        },
+        "answer_reliability": {
+          "balanced_accuracy": 0.81,
+          "n_in_scope": 67,
+          "share_top1_category_correct": 0.746268656716418,
+          "share_answered": 0.4626865671641791
+        },
+        "noisy_4way_outcome_accuracy": 0.4823529411764706,
+        "noisy_4way_majority_baseline": 0.5882352941176471
+      },
+      "router": {
+        "category_accuracy": 0.5882352941176471,
+        "scope_accuracy": 0.788235294117647
+      }
+    },
+    "test": {
+      "retrieval": {
+        "lexical": {
+          "n_queries": 66,
+          "n_distinct_texts": 21,
+          "top1_accuracy": 0.0,
+          "top3_accuracy": 0.07575757575757576,
+          "top5_accuracy": 0.09090909090909091,
+          "mrr": 0.06194850902259136,
+          "precision@5": 0.01818181818181818,
+          "recall@5": 0.09090909090909091,
+          "category_top1_accuracy": 0.5454545454545454,
+          "category_hit@3": 0.5454545454545454,
+          "category_mrr": 0.5454545454545454,
+          "chance_ceiling_top1": 0.037835621168954496,
+          "chance_ceiling_top5": 0.1891781058447725
+        },
+        "semantic": {
+          "n_queries": 66,
+          "n_distinct_texts": 21,
+          "top1_accuracy": 0.030303030303030304,
+          "top3_accuracy": 0.045454545454545456,
+          "top5_accuracy": 0.13636363636363635,
+          "mrr": 0.08472865206709322,
+          "precision@5": 0.02727272727272727,
+          "recall@5": 0.13636363636363635,
+          "category_top1_accuracy": 0.7424242424242424,
+          "category_hit@3": 0.7424242424242424,
+          "category_mrr": 0.7575757575757576,
+          "chance_ceiling_top1": 0.037835621168954496,
+          "chance_ceiling_top5": 0.1891781058447725
+        },
+        "hybrid": {
+          "n_queries": 66,
+          "n_distinct_texts": 21,
+          "top1_accuracy": 0.030303030303030304,
+          "top3_accuracy": 0.045454545454545456,
+          "top5_accuracy": 0.13636363636363635,
+          "mrr": 0.10761889982605655,
+          "precision@5": 0.02727272727272727,
+          "recall@5": 0.13636363636363635,
+          "category_top1_accuracy": 0.7424242424242424,
+          "category_hit@3": 0.7424242424242424,
+          "category_mrr": 0.7424242424242424,
+          "chance_ceiling_top1": 0.037835621168954496,
+          "chance_ceiling_top5": 0.1891781058447725
+        }
+      },
+      "decision": {
+        "n": 80,
+        "n_distinct_texts": 23,
+        "scope": {
+          "accuracy": 0.975,
+          "majority_baseline": 0.975,
+          "macro_f1": 0.4936708860759494,
+          "per_class": {
+            "unsupported": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "clarify": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "in_scope": {
+              "precision": 0.975,
+              "recall": 1.0,
+              "f1": 0.9873417721518988
+            }
+          },
+          "distribution": {
+            "in_scope": 78,
+            "unsupported": 2
+          }
+        },
+        "answer_reliability": {
+          "balanced_accuracy": 0.6086206896551725,
+          "n_in_scope": 78,
+          "share_top1_category_correct": 0.7435897435897436,
+          "share_answered": 0.46153846153846156
+        },
+        "noisy_4way_outcome_accuracy": 0.5,
+        "noisy_4way_majority_baseline": 0.6875
+      },
+      "router": {
+        "category_accuracy": 0.725,
+        "scope_accuracy": 0.975
+      }
+    }
+  }
+}

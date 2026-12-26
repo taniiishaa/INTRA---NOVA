@@ -1,0 +1,23 @@
+{
+  "imported": {
+    "employees": 750,
+    "admins": 40,
+    "supervisors": 1,
+    "policies": 450,
+    "policies_changed_in_source_not_applied": 0,
+    "project_seed_policies": 40,
+    "review_flags_created": 1739,
+    "queries_train": 385,
+    "queries_validation": 85,
+    "queries_test": 80,
+    "query_policy_mappings": 985,
+    "credentials_file": "/home/claude/e2e_final/instance/initial_credentials.csv"
+  },
+  "policy_drift": [],
+  "kb_audit_summary": {
+    "policy_records": 450,
+    "records_flagged_for_review": 449,
+    "conflicting_scenario_groups": 68,
+    "exact_duplicate_record_groups": 0
+  }
+}

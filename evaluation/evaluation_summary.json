@@ -1,0 +1,61 @@
+{
+  "mapping_investigation": {
+    "open_rows": 201,
+    "distinct_texts": 67,
+    "texts_whose_source_labels_point_to_one_scenario": 7,
+    "text_candidate_vs_source_majority_comparable": 14,
+    "text_candidate_agrees_with_source_majority": 3,
+    "conclusion": "source mapping labels do not corroborate the text-based candidates, so none can be corrected on reliable evidence; they stay in review until a person labels them"
+  },
+  "human_review_errors": [],
+  "human_verified_texts": 0,
+  "original_query_rows": 550,
+  "distinct_texts": 149,
+  "texts_in_multiple_splits": 0,
+  "label_tiers": {
+    "reliable": 74,
+    "quarantined": 52,
+    "provisional": 23
+  },
+  "expected_outcomes": {
+    "ANSWER": 64,
+    "NEEDS_REVIEW": 52,
+    "TICKET": 12,
+    "CLARIFY": 12,
+    "UNSUPPORTED": 9
+  },
+  "status_style_questions_labelled_answer": 2,
+  "answer_texts_with_candidate_only": 32,
+  "answer_texts_with_clear_scenario": 14,
+  "answer_texts_total": 64,
+  "texts_needing_human_review": 103,
+  "issues": {
+    "POSITIVE_ON_TICKET_REQUIRED": {
+      "total": 101,
+      "resolved": 101,
+      "remaining": 0
+    },
+    "ANSWERABLE_WITHOUT_POLICY": {
+      "total": 4,
+      "resolved": 4,
+      "remaining": 0
+    },
+    "SUSPECT_POLICY_MAPPING": {
+      "total": 249,
+      "resolved": 48,
+      "remaining": 201
+    },
+    "CONFLICTING_LABELS": {
+      "total": 349,
+      "resolved": 34,
+      "remaining": 315
+    },
+    "REPEATED_TEXT": {
+      "total": 537,
+      "resolved": 537,
+      "remaining": 0
+    }
+  },
+  "suspect_mapping_rows": 249,
+  "all_human_verified": false
+}

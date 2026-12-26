@@ -1,0 +1,54 @@
+question_id,query_text,expected_outcome,acceptable_policy_codes,label_source,human_verified,grounding
+AQ001,"I forgot my password, what should I do?",ANSWER,POL001;POL027;POL015,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ002,How many days of annual leave do I get?,ANSWER,POL003,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ003,How do I apply for leave in the HR portal?,ANSWER,POL017,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ004,What is the maternity leave policy?,ANSWER,POL018,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ005,How long is paternity leave?,ANSWER,POL018,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ006,"My wifi keeps dropping, how can I fix it?",ANSWER,POL007;POL019,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ007,Outlook is not syncing my emails,ANSWER,POL012;POL005,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ008,How do I set up my email signature?,ANSWER,POL028,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ009,How can I connect to the office printer?,ANSWER,POL006;POL021,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ010,My laptop won't power on,ANSWER,POL013,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ011,I keep getting a blue screen on my computer,ANSWER,POL014,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ012,My account is locked out,ANSWER,POL015;POL001,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ013,Teams keeps crashing for me,ANSWER,POL016;POL032,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ014,My microphone isn't working in a Teams meeting,ANSWER,POL032;POL016,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ015,How do I enable two-factor authentication?,ANSWER,POL023,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ016,How do I get to the company portal?,ANSWER,POL024,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ017,How do I share files using OneDrive?,ANSWER,POL025,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ018,My keyboard is not responding,ANSWER,POL026,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ019,How do I request new software to be installed?,ANSWER,POL004,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ020,How can I get a new laptop or monitor?,ANSWER,POL030,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ021,"I lost my company laptop, what do I do?",ANSWER,POL031,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ022,How do I raise an IT support ticket?,ANSWER,POL033,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ023,Excel keeps freezing when I open a file,ANSWER,POL034,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ024,Can I use my personal phone for work email?,ANSWER,POL035,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ025,When are the performance reviews held?,ANSWER,POL036,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ026,How do I update my contact number in my profile?,ANSWER,POL037,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ027,My laptop gets very hot,ANSWER,POL038,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ028,How do I map the shared network drive?,ANSWER,POL039,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ029,What is the process to resign?,ANSWER,POL040,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ030,How do I get access to the office network?,ANSWER,POL002,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ031,My computer is running very slowly,ANSWER,POL008,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ032,How do I clear my browser cache?,ANSWER,POL022,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ033,What is the IT helpdesk phone number?,ANSWER,POL011,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ034,How does the remote work policy work?,ANSWER,POL010,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ035,How often do I need to back up my data?,ANSWER,POL009,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ036,My screen resolution looks wrong,ANSWER,POL020,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ037,Who do I contact about payroll?,ANSWER,POL029,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ038,The internet is not working at my desk,ANSWER,POL019;POL007,ai_authored_unverified,False,title/content of the named project-seed article(s)
+AQ039,I think I clicked a phishing link and typed my password,TICKET,,ai_authored_unverified,False,judgement of the author; no policy defines the expected outcome
+AQ040,Please raise a ticket for my broken monitor,TICKET,,ai_authored_unverified,False,judgement of the author; no policy defines the expected outcome
+AQ041,Create a support ticket for my printer problem,TICKET,,ai_authored_unverified,False,judgement of the author; no policy defines the expected outcome
+AQ042,Any update on the access request I made last week?,TICKET,,ai_authored_unverified,False,judgement of the author; no policy defines the expected outcome
+AQ043,Has my reimbursement been approved yet?,TICKET,,ai_authored_unverified,False,judgement of the author; no policy defines the expected outcome
+AQ044,"Raise a ticket, my VPN token is not working",TICKET,,ai_authored_unverified,False,judgement of the author; no policy defines the expected outcome
+AQ045,it's not working,CLARIFY,,ai_authored_unverified,False,judgement of the author; no policy defines the expected outcome
+AQ046,I have a problem,CLARIFY,,ai_authored_unverified,False,judgement of the author; no policy defines the expected outcome
+AQ047,something is broken,CLARIFY,,ai_authored_unverified,False,judgement of the author; no policy defines the expected outcome
+AQ048,what's the weather like today,UNSUPPORTED,,ai_authored_unverified,False,judgement of the author; no policy defines the expected outcome
+AQ049,who won the cricket match yesterday,UNSUPPORTED,,ai_authored_unverified,False,judgement of the author; no policy defines the expected outcome
+AQ050,what is the capital of France,UNSUPPORTED,,ai_authored_unverified,False,judgement of the author; no policy defines the expected outcome
+AQ051,hi there,SMALLTALK,,ai_authored_unverified,False,judgement of the author; no policy defines the expected outcome
+AQ052,thank you so much,SMALLTALK,,ai_authored_unverified,False,judgement of the author; no policy defines the expected outcome
+AQ053,good morning,SMALLTALK,,ai_authored_unverified,False,judgement of the author; no policy defines the expected outcome

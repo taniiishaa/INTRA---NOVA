@@ -1,0 +1,6 @@
+{
+  "name": "intra-js-tests",
+  "private": true,
+  "description": "jsdom tests for the admin Knowledge Quality screen. Run: npm install && node kb_quality.test.js <pages-dir>",
+  "devDependencies": { "jsdom": "^24.0.0" }
+}
